@@ -1,0 +1,3113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>三八线 · 1950 朝鲜战争卡牌</title>
+<style>
+/* ===== 美术定稿 · 三套免费中文字体（按字符分片，缺字自动回退系统字体） ===== */
+@font-face{font-family:'HTitle';src:url('fonts/HTitle_00.woff2') format('woff2');font-display:swap;unicode-range:U+20,U+30-39,U+41-5A,U+B7,U+2014,U+3001-3002,U+300C-300F,U+4E00,U+4E03,U+4E09-4E0B,U+4E0D-4E0E,U+4E13-4E14,U+4E1C,U+4E22,U+4E24,U+4E2A,U+4E2D,U+4E3A-4E3B,U+4E45,U+4E49,U+4E4B,U+4E5D,U+4E5F,U+4E66,U+4E86,U+4E89,U+4E8B-4E8C,U+4E8E,U+4E91-4E92,U+4E94,U+4EA1,U+4EA4,U+4EA6,U+4EAE,U+4EBA,U+4EC5,U+4ECA,U+4ECD-4ECE,U+4ED6-4ED8,U+4EE3-4EE5,U+4EEC,U+4EF6,U+4EFB,U+4EFD,U+4F0A,U+4F0D,U+4F0F,U+4F18,U+4F1A,U+4F20,U+4F24,U+4F34,U+4F46,U+4F4D-4F4F,U+4F53,U+4F59,U+4F5C,U+4F60,U+4F69,U+4F7F,U+4F8B,U+4F9D,U+4FA6-4FA7,U+4FBF,U+4FC3,U+4FDD,U+4FE1,U+4FEE,U+500D,U+5012,U+5019,U+503C,U+505C,U+507F,U+50AC,U+50CF,U+50DA,U+513F,U+5143,U+5145,U+5148-5149,U+514B,U+514D,U+5165,U+5168,U+516B;}
+@font-face{font-family:'HTitle';src:url('fonts/HTitle_01.woff2') format('woff2');font-display:swap;unicode-range:U+516C-516D,U+5171,U+5173-5178,U+5185,U+518D,U+5199,U+519B,U+51AC,U+51B0,U+51B2,U+51B5,U+51B7,U+51BB,U+51C6,U+51CF,U+51D1,U+51E0,U+51FA-51FB,U+5200,U+5206-5207,U+5212,U+5217,U+5219,U+521D,U+5224,U+5229,U+522B,U+5230,U+5236,U+523A-523B,U+524D,U+5269-526A,U+529B,U+529E,U+52A0-52A1,U+52A8,U+52B3,U+52BF,U+52E4,U+5305,U+5316-5317,U+533A,U+5341,U+534A,U+534F,U+5355,U+5357,U+5360-5361,U+536B,U+5370,U+5373,U+5377,U+5386,U+538B,U+539F,U+53BB,U+53C2,U+53C8,U+53CC-53CD,U+53D1,U+53D6-53D8,U+53E3,U+53E5,U+53EA-53EB,U+53EF-53F0,U+53F2-53F3,U+5404,U+5408,U+540C-540E,U+5411,U+5427-5428,U+542C,U+5439,U+544A,U+5458,U+5473,U+547C-547D,U+548C,U+54C1,U+54CD,U+54E8,U+55B7,U+566A,U+56DB,U+56DE,U+56E2,U+56FA,U+56FD-56FE,U+5708,U+571F,U+5728,U+5730,U+573A,U+5747,U+574F-5751,U+5757,U+575A,U+5766,U+578B,U+57DF,U+57FA,U+5806,U+585E,U+586B,U+5883,U+589E,U+58D5,U+58F0,U+58F3,U+58F6,U+5904,U+5907,U+590D,U+5916;}
+@font-face{font-family:'HTitle';src:url('fonts/HTitle_02.woff2') format('woff2');font-display:swap;unicode-range:U+591A,U+591C,U+591F,U+5927,U+5929-592A,U+5931,U+5934,U+5939-593A,U+5957,U+597D,U+59B9,U+59CB,U+5A18,U+5B50,U+5B57-5B58,U+5B63,U+5B83,U+5B88-5B89,U+5B8C,U+5B9A,U+5B9E,U+5BAA,U+5BB3,U+5BB6,U+5BB9,U+5BC4,U+5BC6,U+5BD2,U+5BDF,U+5BF8-5BF9,U+5BFC,U+5C01,U+5C04,U+5C0F,U+5C11,U+5C14,U+5C18,U+5C31,U+5C3A,U+5C3E,U+5C40,U+5C42,U+5C4F,U+5C55,U+5C5E,U+5C65,U+5C71,U+5CAD,U+5DE5-5DE6,U+5DEE,U+5DF1-5DF2,U+5E03,U+5E08,U+5E1C,U+5E26-5E27,U+5E38,U+5E3D,U+5E55,U+5E73-5E74,U+5E76,U+5E8F,U+5E93-5E95,U+5E97,U+5EA6,U+5EFA,U+5F00,U+5F03,U+5F0F,U+5F15,U+5F17,U+5F20,U+5F39-5F3A,U+5F52-5F53,U+5F55,U+5F62,U+5F71,U+5F79,U+5F80,U+5F84-5F85,U+5F88,U+5F97,U+5FC3,U+5FC5,U+5FD7,U+6001,U+6015,U+6025,U+6027,U+604B,U+60AC,U+60B2,U+60BC,U+60C5,U+60CA,U+60E6,U+60F3,U+610F,U+613F,U+6162,U+6210-6212,U+6216,U+6218,U+622A,U+6240,U+624B,U+624D,U+6253,U+6258,U+6263,U+6267,U+6270,U+6279,U+627F,U+6284,U+628A,U+6295,U+6297-6298,U+62A2,U+62A4-62A5,U+62AC,U+62B5,U+62BD;}
+@font-face{font-family:'HTitle';src:url('fonts/HTitle_03.woff2') format('woff2');font-display:swap;unicode-range:U+62C5-62C6,U+62C9,U+62CD,U+62D6,U+62E2,U+62E9,U+62FD-62FE,U+6301-6302,U+6307,U+6309,U+630E,U+6316,U+6324-6325,U+632A,U+635F,U+6362,U+636E,U+6389,U+638C,U+6392,U+6398,U+63A0,U+63A2,U+63A5,U+63A7-63A9,U+63CF-63D0,U+63D2,U+63E1,U+63E3,U+63F4,U+642C,U+643A,U+6446,U+644A,U+6491-6492,U+6495,U+64A4,U+64AD,U+64CD-64CE,U+652F,U+6536,U+6539,U+653B,U+653E-653F,U+6548,U+654C,U+6563,U+656C,U+6570,U+6574,U+6587,U+6597,U+65AD,U+65B0,U+65B9,U+65BD,U+65C1,U+65CB,U+65D7,U+65E0,U+65E5,U+65E7,U+65E9,U+65F6,U+660E,U+661F,U+6625,U+662F,U+663C,U+663E,U+665A,U+666E,U+6682,U+6696,U+66F3-66F4,U+66FC,U+66FE-6700,U+6708-6709,U+670D,U+671D,U+671F,U+672A-672C,U+673A,U+6740,U+6742-6743,U+6750,U+675F,U+6761,U+6765,U+677E-677F,U+6781,U+6784,U+679C,U+67AA,U+67B6,U+67D3,U+67E5,U+6807,U+680F,U+6838,U+683C,U+6846,U+6848,U+684C,U+6863,U+6865,U+6881,U+68C9,U+68F1,U+695A,U+69B4,U+6A21,U+6A2A,U+6B21,U+6B63-6B65,U+6B7B,U+6BB5,U+6BC1,U+6BCF,U+6BD4;}
+@font-face{font-family:'HTitle';src:url('fonts/HTitle_04.woff2') format('woff2');font-display:swap;unicode-range:U+6BD5,U+6BEB,U+6C11,U+6C14,U+6C34,U+6C42,U+6C5F,U+6C99,U+6CA1,U+6CB3,U+6CBB,U+6CBF,U+6CD5,U+6CE8,U+6D25,U+6D3B,U+6D41,U+6D47,U+6D4B,U+6D6E,U+6D77,U+6D88,U+6DE1,U+6DF1,U+6E05,U+6E17,U+6E21,U+6E29,U+6E32,U+6E38,U+6E56,U+6E7F,U+6E83,U+6E90,U+6EE1,U+6EF4,U+6F14,U+6F58,U+6F5C,U+6FD2,U+704C,U+706B,U+706D,U+706F,U+7092,U+70AE,U+70B8-70B9,U+70DB,U+70DF,U+70ED,U+7136,U+7167,U+7184,U+719F,U+722C,U+7248,U+724C,U+7279,U+7281,U+72B6,U+72F1,U+7387,U+73A9,U+73AF-73B0,U+73ED,U+7518,U+751F,U+7528,U+7531-7532,U+7535,U+753B,U+7559,U+75B2,U+75D5,U+767B,U+767D,U+7684,U+76AE,U+76CF,U+76D6,U+76EE,U+76F4,U+76F8,U+770B,U+773C,U+7740,U+77ED,U+77F3,U+7801,U+7834,U+786C,U+786E,U+793A,U+79BB,U+79CB,U+79CD,U+79D2,U+79EF,U+79FB,U+7A00,U+7A0B,U+7A33,U+7A7A,U+7A7F,U+7A81,U+7ACB,U+7AEF,U+7B11,U+7B14,U+7B26,U+7B2C,U+7B49,U+7B51,U+7B54,U+7B79,U+7B7E,U+7B97,U+7BA1,U+7BAD,U+7BB1,U+7C27,U+7C73,U+7C89,U+7CAE,U+7CBE,U+7CCA,U+7CFB,U+7D20,U+7D27,U+7D2F,U+7EA2,U+7EA7,U+7EB5,U+7EB8,U+7EBF,U+7EC4,U+7EC8;}
+@font-face{font-family:'HTitle';src:url('fonts/HTitle_05.woff2') format('woff2');font-display:swap;unicode-range:U+7ECF,U+7ED1,U+7ED3,U+7ED5,U+7ED8-7ED9,U+7EDD-7EDF,U+7EE7,U+7EE9,U+7EED,U+7EFF,U+7F16,U+7F1D,U+7F51,U+7F6E,U+7F72,U+7F8E,U+7FA4,U+7FFB-7FFC,U+8001,U+8005,U+800C,U+8010,U+8017,U+8033,U+8054,U+809A,U+80DC,U+80FD,U+8109-810A,U+811A,U+8131,U+819D,U+81EA,U+81F3-81F4,U+822A,U+8272,U+8282,U+82B1,U+82CF,U+82F1,U+8303,U+836F,U+83B7,U+8425,U+843D,U+853D,U+8584,U+85CF,U+8721,U+87BA,U+8840,U+884C,U+8863,U+8865,U+888B,U+88AB,U+88AD,U+88C1,U+88C5,U+897F,U+8981,U+8986,U+89C1-89C2,U+89C4,U+89C6,U+89C8,U+89D2,U+89E3,U+89E6,U+8B66,U+8BA1,U+8BA4,U+8BA9,U+8BB0,U+8BB8,U+8BBE,U+8BC1,U+8BC6,U+8BC9,U+8BCD,U+8BD1,U+8BDD,U+8BE2,U+8BE5-8BE6,U+8BF4,U+8BF7-8BF8,U+8C01,U+8C03,U+8C08,U+8C0B,U+8C22,U+8C37,U+8D25,U+8D34,U+8D39,U+8D44,U+8D56,U+8D70,U+8D76-8D77,U+8D81,U+8D85,U+8D8A,U+8DB3,U+8DC3,U+8DDD,U+8DEF,U+8DF3,U+8EAB,U+8F66,U+8F6C,U+8F6E,U+8F70,U+8F7B,U+8F83,U+8FB9,U+8FBE,U+8FC2,U+8FC7,U+8FD0-8FD1,U+8FD4,U+8FD8-8FD9,U+8FDB-8FDC,U+8FDE,U+8FEB,U+8FF9,U+8FFD,U+9001;}
+@font-face{font-family:'HTitle';src:url('fonts/HTitle_06.woff2') format('woff2');font-display:swap;unicode-range:U+9002,U+9009,U+900F-9010,U+9012,U+901A,U+901F-9020,U+904D,U+9053,U+906E,U+907F,U+90A3,U+90BB,U+90E8,U+90FD,U+914D,U+91C7,U+91CC-91CF,U+949D,U+949F,U+94AE,U+94C1,U+94C5,U+94FE,U+9500-9501,U+9510,U+952E,U+955C,U+957F,U+95E8,U+95ED,U+95F4,U+9600,U+961F,U+9632,U+9635,U+9644-9646,U+9650,U+9664,U+968F-9690,U+96BE,U+96C6,U+96EA,U+96F6-96F7,U+96FE,U+9700,U+9759,U+9760,U+9762,U+978B,U+97E9,U+97F3,U+9875-9876,U+987A-987B,U+9884,U+9886,U+9891,U+9898,U+989D,U+98CE,U+98D8,U+98DE,U+996E,U+9996,U+9A6C,U+9A6E,U+9A91,U+9AA1,U+9AD8,U+9C9C,U+9E2D,U+9EA6,U+9ED1,U+9ED8,U+9F50,U+FF01,U+FF08-FF09,U+FF0C,U+FF0E,U+FF1A-FF1B,U+FF1F;}
+@font-face{font-family:'HSerif';src:url('fonts/HSerif_00.woff2') format('woff2');font-display:swap;unicode-range:U+20,U+30-39,U+41-5A,U+B7,U+2014,U+3001-3002,U+300C-300F,U+4E00,U+4E03,U+4E09-4E0B,U+4E0D-4E0E,U+4E13-4E14,U+4E1C,U+4E22,U+4E24,U+4E2A,U+4E2D,U+4E3A-4E3B,U+4E45,U+4E49,U+4E4B,U+4E5D,U+4E5F,U+4E66,U+4E86,U+4E89,U+4E8B-4E8C,U+4E8E,U+4E91-4E92,U+4E94,U+4EA1,U+4EA4,U+4EA6,U+4EAE,U+4EBA,U+4EC5,U+4ECA,U+4ECD-4ECE,U+4ED6-4ED8,U+4EE3-4EE5,U+4EEC,U+4EF6,U+4EFB,U+4EFD,U+4F0A,U+4F0D,U+4F0F,U+4F18,U+4F1A,U+4F20,U+4F24,U+4F34,U+4F46,U+4F4D-4F4F,U+4F53,U+4F59,U+4F5C,U+4F60,U+4F69,U+4F7F,U+4F8B,U+4F9D,U+4FA6-4FA7,U+4FBF,U+4FC3,U+4FDD,U+4FE1,U+4FEE,U+500D,U+5012,U+5019,U+503C,U+505C,U+507F,U+50AC,U+50CF,U+50DA,U+513F,U+5143,U+5145,U+5148-5149,U+514B,U+514D,U+5165,U+5168,U+516B;}
+@font-face{font-family:'HSerif';src:url('fonts/HSerif_01.woff2') format('woff2');font-display:swap;unicode-range:U+516C-516D,U+5171,U+5173-5178,U+5185,U+518D,U+5199,U+519B,U+51AC,U+51B0,U+51B2,U+51B5,U+51B7,U+51BB,U+51C6,U+51CF,U+51D1,U+51E0,U+51FA-51FB,U+5200,U+5206-5207,U+5212,U+5217,U+5219,U+521D,U+5224,U+5229,U+522B,U+5230,U+5236,U+523A-523B,U+524D,U+5269-526A,U+529B,U+529E,U+52A0-52A1,U+52A8,U+52B3,U+52BF,U+52E4,U+5305,U+5316-5317,U+533A,U+5341,U+534A,U+534F,U+5355,U+5357,U+5360-5361,U+536B,U+5370,U+5373,U+5377,U+5386,U+538B,U+539F,U+53BB,U+53C2,U+53C8,U+53CC-53CD,U+53D1,U+53D6-53D8,U+53E3,U+53E5,U+53EA-53EB,U+53EF-53F0,U+53F2-53F3,U+5404,U+5408,U+540C-540E,U+5411,U+5427-5428,U+542C,U+5439,U+544A,U+5458,U+5473,U+547C-547D,U+548C,U+54C1,U+54CD,U+54E8,U+55B7,U+566A,U+56DB,U+56DE,U+56E2,U+56FA,U+56FD-56FE,U+5708,U+571F,U+5728,U+5730,U+573A,U+5747,U+574F-5751,U+5757,U+575A,U+5766,U+578B,U+57DF,U+57FA,U+5806,U+585E,U+586B,U+5883,U+589E,U+58D5,U+58F0,U+58F3,U+58F6,U+5904,U+5907,U+590D,U+5916;}
+@font-face{font-family:'HSerif';src:url('fonts/HSerif_02.woff2') format('woff2');font-display:swap;unicode-range:U+591A,U+591C,U+591F,U+5927,U+5929-592A,U+5931,U+5934,U+5939-593A,U+5957,U+597D,U+59B9,U+59CB,U+5A18,U+5B50,U+5B57-5B58,U+5B63,U+5B83,U+5B88-5B89,U+5B8C,U+5B9A,U+5B9E,U+5BAA,U+5BB3,U+5BB6,U+5BB9,U+5BC4,U+5BC6,U+5BD2,U+5BDF,U+5BF8-5BF9,U+5BFC,U+5C01,U+5C04,U+5C0F,U+5C11,U+5C14,U+5C18,U+5C31,U+5C3A,U+5C3E,U+5C40,U+5C42,U+5C4F,U+5C55,U+5C5E,U+5C65,U+5C71,U+5CAD,U+5DE5-5DE6,U+5DEE,U+5DF1-5DF2,U+5E03,U+5E08,U+5E1C,U+5E26-5E27,U+5E38,U+5E3D,U+5E55,U+5E73-5E74,U+5E76,U+5E8F,U+5E93-5E95,U+5E97,U+5EA6,U+5EFA,U+5F00,U+5F03,U+5F0F,U+5F15,U+5F17,U+5F20,U+5F39-5F3A,U+5F52-5F53,U+5F55,U+5F62,U+5F71,U+5F79,U+5F80,U+5F84-5F85,U+5F88,U+5F97,U+5FC3,U+5FC5,U+5FD7,U+6001,U+6015,U+6025,U+6027,U+604B,U+60AC,U+60B2,U+60BC,U+60C5,U+60CA,U+60E6,U+60F3,U+610F,U+613F,U+6162,U+6210-6212,U+6216,U+6218,U+622A,U+6240,U+624B,U+624D,U+6253,U+6258,U+6263,U+6267,U+6270,U+6279,U+627F,U+6284,U+628A,U+6295,U+6297-6298,U+62A2,U+62A4-62A5,U+62AC,U+62B5,U+62BD;}
+@font-face{font-family:'HSerif';src:url('fonts/HSerif_03.woff2') format('woff2');font-display:swap;unicode-range:U+62C5-62C6,U+62C9,U+62CD,U+62D6,U+62E2,U+62E9,U+62FD-62FE,U+6301-6302,U+6307,U+6309,U+630E,U+6316,U+6324-6325,U+632A,U+635F,U+6362,U+636E,U+6389,U+638C,U+6392,U+6398,U+63A0,U+63A2,U+63A5,U+63A7-63A9,U+63CF-63D0,U+63D2,U+63E1,U+63E3,U+63F4,U+642C,U+643A,U+6446,U+644A,U+6491-6492,U+6495,U+64A4,U+64AD,U+64CD-64CE,U+652F,U+6536,U+6539,U+653B,U+653E-653F,U+6548,U+654C,U+6563,U+656C,U+6570,U+6574,U+6587,U+6597,U+65AD,U+65B0,U+65B9,U+65BD,U+65C1,U+65CB,U+65D7,U+65E0,U+65E5,U+65E7,U+65E9,U+65F6,U+660E,U+661F,U+6625,U+662F,U+663C,U+663E,U+665A,U+666E,U+6682,U+6696,U+66F3-66F4,U+66FC,U+66FE-6700,U+6708-6709,U+670D,U+671D,U+671F,U+672A-672C,U+673A,U+6740,U+6742-6743,U+6750,U+675F,U+6761,U+6765,U+677E-677F,U+6781,U+6784,U+679C,U+67AA,U+67B6,U+67D3,U+67E5,U+6807,U+680F,U+6838,U+683C,U+6846,U+6848,U+684C,U+6863,U+6865,U+6881,U+68C9,U+68F1,U+695A,U+69B4,U+6A21,U+6A2A,U+6B21,U+6B63-6B65,U+6B7B,U+6BB5,U+6BC1,U+6BCF,U+6BD4;}
+@font-face{font-family:'HSerif';src:url('fonts/HSerif_04.woff2') format('woff2');font-display:swap;unicode-range:U+6BD5,U+6BEB,U+6C11,U+6C14,U+6C34,U+6C42,U+6C5F,U+6C99,U+6CA1,U+6CB3,U+6CBB,U+6CBF,U+6CD5,U+6CE8,U+6D25,U+6D3B,U+6D41,U+6D47,U+6D4B,U+6D6E,U+6D77,U+6D88,U+6DE1,U+6DF1,U+6E05,U+6E17,U+6E21,U+6E29,U+6E32,U+6E38,U+6E56,U+6E7F,U+6E83,U+6E90,U+6EE1,U+6EF4,U+6F14,U+6F58,U+6F5C,U+6FD2,U+704C,U+706B,U+706D,U+706F,U+7092,U+70AE,U+70B8-70B9,U+70DB,U+70DF,U+70ED,U+7136,U+7167,U+7184,U+719F,U+722C,U+7248,U+724C,U+7279,U+7281,U+72B6,U+72F1,U+7387,U+73A9,U+73AF-73B0,U+73ED,U+7518,U+751F,U+7528,U+7531-7532,U+7535,U+753B,U+7559,U+75B2,U+75D5,U+767B,U+767D,U+7684,U+76AE,U+76CF,U+76D6,U+76EE,U+76F4,U+76F8,U+770B,U+773C,U+7740,U+77ED,U+77F3,U+7801,U+7834,U+786C,U+786E,U+793A,U+79BB,U+79CB,U+79CD,U+79D2,U+79EF,U+79FB,U+7A00,U+7A0B,U+7A33,U+7A7A,U+7A7F,U+7A81,U+7ACB,U+7AEF,U+7B11,U+7B14,U+7B26,U+7B2C,U+7B49,U+7B51,U+7B54,U+7B79,U+7B7E,U+7B97,U+7BA1,U+7BAD,U+7BB1,U+7C27,U+7C73,U+7C89,U+7CAE,U+7CBE,U+7CCA,U+7CFB,U+7D20,U+7D27,U+7D2F,U+7EA2,U+7EA7,U+7EB5,U+7EB8,U+7EBF,U+7EC4,U+7EC8;}
+@font-face{font-family:'HSerif';src:url('fonts/HSerif_05.woff2') format('woff2');font-display:swap;unicode-range:U+7ECF,U+7ED1,U+7ED3,U+7ED5,U+7ED8-7ED9,U+7EDD-7EDF,U+7EE7,U+7EE9,U+7EED,U+7EFF,U+7F16,U+7F1D,U+7F51,U+7F6E,U+7F72,U+7F8E,U+7FA4,U+7FFB-7FFC,U+8001,U+8005,U+800C,U+8010,U+8017,U+8033,U+8054,U+809A,U+80DC,U+80FD,U+8109-810A,U+811A,U+8131,U+819D,U+81EA,U+81F3-81F4,U+822A,U+8272,U+8282,U+82B1,U+82CF,U+82F1,U+8303,U+836F,U+83B7,U+8425,U+843D,U+853D,U+8584,U+85CF,U+8721,U+87BA,U+8840,U+884C,U+8863,U+8865,U+888B,U+88AB,U+88AD,U+88C1,U+88C5,U+897F,U+8981,U+8986,U+89C1-89C2,U+89C4,U+89C6,U+89C8,U+89D2,U+89E3,U+89E6,U+8B66,U+8BA1,U+8BA4,U+8BA9,U+8BB0,U+8BB8,U+8BBE,U+8BC1,U+8BC6,U+8BC9,U+8BCD,U+8BD1,U+8BDD,U+8BE2,U+8BE5-8BE6,U+8BF4,U+8BF7-8BF8,U+8C01,U+8C03,U+8C08,U+8C0B,U+8C22,U+8C37,U+8D25,U+8D34,U+8D39,U+8D44,U+8D56,U+8D70,U+8D76-8D77,U+8D81,U+8D85,U+8D8A,U+8DB3,U+8DC3,U+8DDD,U+8DEF,U+8DF3,U+8EAB,U+8F66,U+8F6C,U+8F6E,U+8F70,U+8F7B,U+8F83,U+8FB9,U+8FBE,U+8FC2,U+8FC7,U+8FD0-8FD1,U+8FD4,U+8FD8-8FD9,U+8FDB-8FDC,U+8FDE,U+8FEB,U+8FF9,U+8FFD,U+9001;}
+@font-face{font-family:'HSerif';src:url('fonts/HSerif_06.woff2') format('woff2');font-display:swap;unicode-range:U+9002,U+9009,U+900F-9010,U+9012,U+901A,U+901F-9020,U+904D,U+9053,U+906E,U+907F,U+90A3,U+90BB,U+90E8,U+90FD,U+914D,U+91C7,U+91CC-91CF,U+949D,U+949F,U+94AE,U+94C1,U+94C5,U+94FE,U+9500-9501,U+9510,U+952E,U+955C,U+957F,U+95E8,U+95ED,U+95F4,U+9600,U+961F,U+9632,U+9635,U+9644-9646,U+9650,U+9664,U+968F-9690,U+96BE,U+96C6,U+96EA,U+96F6-96F7,U+96FE,U+9700,U+9759,U+9760,U+9762,U+978B,U+97E9,U+97F3,U+9875-9876,U+987A-987B,U+9884,U+9886,U+9891,U+9898,U+989D,U+98CE,U+98D8,U+98DE,U+996E,U+9996,U+9A6C,U+9A6E,U+9A91,U+9AA1,U+9AD8,U+9C9C,U+9E2D,U+9EA6,U+9ED1,U+9ED8,U+9F50,U+FF01,U+FF08-FF09,U+FF0C,U+FF0E,U+FF1A-FF1B,U+FF1F;}
+@font-face{font-family:'HHand';src:url('fonts/HHand_00.woff2') format('woff2');font-display:swap;unicode-range:U+20,U+30-39,U+41-5A,U+B7,U+2014,U+3001-3002,U+300C-300F,U+4E00,U+4E03,U+4E09-4E0B,U+4E0D-4E0E,U+4E13-4E14,U+4E1C,U+4E22,U+4E24,U+4E2A,U+4E2D,U+4E3A-4E3B,U+4E45,U+4E49,U+4E4B,U+4E5D,U+4E5F,U+4E66,U+4E86,U+4E89,U+4E8B-4E8C,U+4E8E,U+4E91-4E92,U+4E94,U+4EA1,U+4EA4,U+4EA6,U+4EAE,U+4EBA,U+4EC5,U+4ECA,U+4ECD-4ECE,U+4ED6-4ED8,U+4EE3-4EE5,U+4EEC,U+4EF6,U+4EFB,U+4EFD,U+4F0A,U+4F0D,U+4F0F,U+4F18,U+4F1A,U+4F20,U+4F24,U+4F34,U+4F46,U+4F4D-4F4F,U+4F53,U+4F59,U+4F5C,U+4F60,U+4F69,U+4F7F,U+4F8B,U+4F9D,U+4FA6-4FA7,U+4FBF,U+4FC3,U+4FDD,U+4FE1,U+4FEE,U+500D,U+5012,U+5019,U+503C,U+505C,U+507F,U+50AC,U+50CF,U+50DA,U+513F,U+5143,U+5145,U+5148-5149,U+514B,U+514D,U+5165,U+5168,U+516B;}
+@font-face{font-family:'HHand';src:url('fonts/HHand_01.woff2') format('woff2');font-display:swap;unicode-range:U+516C-516D,U+5171,U+5173-5178,U+5185,U+518D,U+5199,U+519B,U+51AC,U+51B0,U+51B2,U+51B5,U+51B7,U+51BB,U+51C6,U+51CF,U+51D1,U+51E0,U+51FA-51FB,U+5200,U+5206-5207,U+5212,U+5217,U+5219,U+521D,U+5224,U+5229,U+522B,U+5230,U+5236,U+523A-523B,U+524D,U+5269-526A,U+529B,U+529E,U+52A0-52A1,U+52A8,U+52B3,U+52BF,U+52E4,U+5305,U+5316-5317,U+533A,U+5341,U+534A,U+534F,U+5355,U+5357,U+5360-5361,U+536B,U+5370,U+5373,U+5377,U+5386,U+538B,U+539F,U+53BB,U+53C2,U+53C8,U+53CC-53CD,U+53D1,U+53D6-53D8,U+53E3,U+53E5,U+53EA-53EB,U+53EF-53F0,U+53F2-53F3,U+5404,U+5408,U+540C-540E,U+5411,U+5427-5428,U+542C,U+5439,U+544A,U+5458,U+5473,U+547C-547D,U+548C,U+54C1,U+54CD,U+54E8,U+55B7,U+566A,U+56DB,U+56DE,U+56E2,U+56FA,U+56FD-56FE,U+5708,U+571F,U+5728,U+5730,U+573A,U+5747,U+574F-5751,U+5757,U+575A,U+5766,U+578B,U+57DF,U+57FA,U+5806,U+585E,U+586B,U+5883,U+589E,U+58D5,U+58F0,U+58F3,U+58F6,U+5904,U+5907,U+590D,U+5916;}
+@font-face{font-family:'HHand';src:url('fonts/HHand_02.woff2') format('woff2');font-display:swap;unicode-range:U+591A,U+591C,U+591F,U+5927,U+5929-592A,U+5931,U+5934,U+5939-593A,U+5957,U+597D,U+59B9,U+59CB,U+5A18,U+5B50,U+5B57-5B58,U+5B63,U+5B83,U+5B88-5B89,U+5B8C,U+5B9A,U+5B9E,U+5BAA,U+5BB3,U+5BB6,U+5BB9,U+5BC4,U+5BC6,U+5BD2,U+5BDF,U+5BF8-5BF9,U+5BFC,U+5C01,U+5C04,U+5C0F,U+5C11,U+5C14,U+5C18,U+5C31,U+5C3A,U+5C3E,U+5C40,U+5C42,U+5C4F,U+5C55,U+5C5E,U+5C65,U+5C71,U+5CAD,U+5DE5-5DE6,U+5DEE,U+5DF1-5DF2,U+5E03,U+5E08,U+5E1C,U+5E26-5E27,U+5E38,U+5E3D,U+5E55,U+5E73-5E74,U+5E76,U+5E8F,U+5E93-5E95,U+5E97,U+5EA6,U+5EFA,U+5F00,U+5F03,U+5F0F,U+5F15,U+5F17,U+5F20,U+5F39-5F3A,U+5F52-5F53,U+5F55,U+5F62,U+5F71,U+5F79,U+5F80,U+5F84-5F85,U+5F88,U+5F97,U+5FC3,U+5FC5,U+5FD7,U+6001,U+6015,U+6025,U+6027,U+604B,U+60AC,U+60B2,U+60BC,U+60C5,U+60CA,U+60E6,U+60F3,U+610F,U+613F,U+6162,U+6210-6212,U+6216,U+6218,U+622A,U+6240,U+624B,U+624D,U+6253,U+6258,U+6263,U+6267,U+6270,U+6279,U+627F,U+6284,U+628A,U+6295,U+6297-6298,U+62A2,U+62A4-62A5,U+62AC,U+62B5,U+62BD;}
+@font-face{font-family:'HHand';src:url('fonts/HHand_03.woff2') format('woff2');font-display:swap;unicode-range:U+62C5-62C6,U+62C9,U+62CD,U+62D6,U+62E2,U+62E9,U+62FD-62FE,U+6301-6302,U+6307,U+6309,U+630E,U+6316,U+6324-6325,U+632A,U+635F,U+6362,U+636E,U+6389,U+638C,U+6392,U+6398,U+63A0,U+63A2,U+63A5,U+63A7-63A9,U+63CF-63D0,U+63D2,U+63E1,U+63E3,U+63F4,U+642C,U+643A,U+6446,U+644A,U+6491-6492,U+6495,U+64A4,U+64AD,U+64CD-64CE,U+652F,U+6536,U+6539,U+653B,U+653E-653F,U+6548,U+654C,U+6563,U+656C,U+6570,U+6574,U+6587,U+6597,U+65AD,U+65B0,U+65B9,U+65BD,U+65C1,U+65CB,U+65D7,U+65E0,U+65E5,U+65E7,U+65E9,U+65F6,U+660E,U+661F,U+6625,U+662F,U+663C,U+663E,U+665A,U+666E,U+6682,U+6696,U+66F3-66F4,U+66FC,U+66FE-6700,U+6708-6709,U+670D,U+671D,U+671F,U+672A-672C,U+673A,U+6740,U+6742-6743,U+6750,U+675F,U+6761,U+6765,U+677E-677F,U+6781,U+6784,U+679C,U+67AA,U+67B6,U+67D3,U+67E5,U+6807,U+680F,U+6838,U+683C,U+6846,U+6848,U+684C,U+6863,U+6865,U+6881,U+68C9,U+68F1,U+695A,U+69B4,U+6A21,U+6A2A,U+6B21,U+6B63-6B65,U+6B7B,U+6BB5,U+6BC1,U+6BCF,U+6BD4;}
+@font-face{font-family:'HHand';src:url('fonts/HHand_04.woff2') format('woff2');font-display:swap;unicode-range:U+6BD5,U+6BEB,U+6C11,U+6C14,U+6C34,U+6C42,U+6C5F,U+6C99,U+6CA1,U+6CB3,U+6CBB,U+6CBF,U+6CD5,U+6CE8,U+6D25,U+6D3B,U+6D41,U+6D47,U+6D4B,U+6D6E,U+6D77,U+6D88,U+6DE1,U+6DF1,U+6E05,U+6E17,U+6E21,U+6E29,U+6E32,U+6E38,U+6E56,U+6E7F,U+6E83,U+6E90,U+6EE1,U+6EF4,U+6F14,U+6F58,U+6F5C,U+6FD2,U+704C,U+706B,U+706D,U+706F,U+7092,U+70AE,U+70B8-70B9,U+70DB,U+70DF,U+70ED,U+7136,U+7167,U+7184,U+719F,U+722C,U+7248,U+724C,U+7279,U+7281,U+72B6,U+72F1,U+7387,U+73A9,U+73AF-73B0,U+73ED,U+7518,U+751F,U+7528,U+7531-7532,U+7535,U+753B,U+7559,U+75B2,U+75D5,U+767B,U+767D,U+7684,U+76AE,U+76CF,U+76D6,U+76EE,U+76F4,U+76F8,U+770B,U+773C,U+7740,U+77ED,U+77F3,U+7801,U+7834,U+786C,U+786E,U+793A,U+79BB,U+79CB,U+79CD,U+79D2,U+79EF,U+79FB,U+7A00,U+7A0B,U+7A33,U+7A7A,U+7A7F,U+7A81,U+7ACB,U+7AEF,U+7B11,U+7B14,U+7B26,U+7B2C,U+7B49,U+7B51,U+7B54,U+7B79,U+7B7E,U+7B97,U+7BA1,U+7BAD,U+7BB1,U+7C27,U+7C73,U+7C89,U+7CAE,U+7CBE,U+7CCA,U+7CFB,U+7D20,U+7D27,U+7D2F,U+7EA2,U+7EA7,U+7EB5,U+7EB8,U+7EBF,U+7EC4,U+7EC8;}
+@font-face{font-family:'HHand';src:url('fonts/HHand_05.woff2') format('woff2');font-display:swap;unicode-range:U+7ECF,U+7ED1,U+7ED3,U+7ED5,U+7ED8-7ED9,U+7EDD-7EDF,U+7EE7,U+7EE9,U+7EED,U+7EFF,U+7F16,U+7F1D,U+7F51,U+7F6E,U+7F72,U+7F8E,U+7FA4,U+7FFB-7FFC,U+8001,U+8005,U+800C,U+8010,U+8017,U+8033,U+8054,U+809A,U+80DC,U+80FD,U+8109-810A,U+811A,U+8131,U+819D,U+81EA,U+81F3-81F4,U+822A,U+8272,U+8282,U+82B1,U+82CF,U+82F1,U+8303,U+836F,U+83B7,U+8425,U+843D,U+853D,U+8584,U+85CF,U+8721,U+87BA,U+8840,U+884C,U+8863,U+8865,U+888B,U+88AB,U+88AD,U+88C1,U+88C5,U+897F,U+8981,U+8986,U+89C1-89C2,U+89C4,U+89C6,U+89C8,U+89D2,U+89E3,U+89E6,U+8B66,U+8BA1,U+8BA4,U+8BA9,U+8BB0,U+8BB8,U+8BBE,U+8BC1,U+8BC6,U+8BC9,U+8BCD,U+8BD1,U+8BDD,U+8BE2,U+8BE5-8BE6,U+8BF4,U+8BF7-8BF8,U+8C01,U+8C03,U+8C08,U+8C0B,U+8C22,U+8C37,U+8D25,U+8D34,U+8D39,U+8D44,U+8D56,U+8D70,U+8D76-8D77,U+8D81,U+8D85,U+8D8A,U+8DB3,U+8DC3,U+8DDD,U+8DEF,U+8DF3,U+8EAB,U+8F66,U+8F6C,U+8F6E,U+8F70,U+8F7B,U+8F83,U+8FB9,U+8FBE,U+8FC2,U+8FC7,U+8FD0-8FD1,U+8FD4,U+8FD8-8FD9,U+8FDB-8FDC,U+8FDE,U+8FEB,U+8FF9,U+8FFD,U+9001;}
+@font-face{font-family:'HHand';src:url('fonts/HHand_06.woff2') format('woff2');font-display:swap;unicode-range:U+9002,U+9009,U+900F-9010,U+9012,U+901A,U+901F-9020,U+904D,U+9053,U+906E,U+907F,U+90A3,U+90BB,U+90E8,U+90FD,U+914D,U+91C7,U+91CC-91CF,U+949D,U+949F,U+94AE,U+94C1,U+94C5,U+94FE,U+9500-9501,U+9510,U+952E,U+955C,U+957F,U+95E8,U+95ED,U+95F4,U+9600,U+961F,U+9632,U+9635,U+9644-9646,U+9650,U+9664,U+968F-9690,U+96BE,U+96C6,U+96EA,U+96F6-96F7,U+96FE,U+9700,U+9759,U+9760,U+9762,U+978B,U+97E9,U+97F3,U+9875-9876,U+987A-987B,U+9884,U+9886,U+9891,U+9898,U+989D,U+98CE,U+98D8,U+98DE,U+996E,U+9996,U+9A6C,U+9A6E,U+9A91,U+9AA1,U+9AD8,U+9C9C,U+9E2D,U+9EA6,U+9ED1,U+9ED8,U+9F50,U+FF01,U+FF08-FF09,U+FF0C,U+FF0E,U+FF1A-FF1B,U+FF1F;}
+:root{
+  --ink:#080e13; --panel:rgba(11,20,27,.88); --panel2:rgba(17,28,36,.9);
+  --brass:#9fb8c4; --brass-l:#dce9ee; --brass-d:#4e6b78;
+  --paper:#e8dcbc; --paper-d:#c9b98f; --line:rgba(159,184,196,.28);
+  --red:#b53b30; --red-l:#e3685a; --blue:#6093b5; --green:#93b46b;
+  --txt:#e7dfc8; --dim:#9b9885;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-user-select:none;user-select:none}
+html,body{width:100%;height:100%;overflow:hidden;background:#050806;color:var(--txt);
+  font-family:"Microsoft YaHei","PingFang SC","Segoe UI",sans-serif}
+#stage{position:absolute;left:50%;top:50%;width:1600px;height:900px;transform-origin:center center;
+  background:var(--ink);overflow:hidden;box-shadow:0 0 120px #000 inset}
+#bg{position:absolute;inset:-12px;background:url("art/bg_final.webp") center 42%/cover no-repeat;
+  filter:brightness(.84) saturate(.9) contrast(1.08)}
+#bg::after{content:"";position:absolute;inset:0;background:
+  linear-gradient(180deg,rgba(3,8,12,.45) 0%,rgba(3,8,12,.06) 34%,rgba(3,8,12,.1) 66%,rgba(3,8,12,.62) 100%),
+  linear-gradient(90deg,rgba(5,10,14,.86) 0%,rgba(5,10,14,.4) 30%,rgba(5,10,14,.2) 68%,rgba(5,10,14,.76) 100%)}
+#grain{position:absolute;inset:0;pointer-events:none;opacity:.16;mix-blend-mode:overlay;
+  background:url("art/noise.png") 0 0/128px 128px repeat}
+#vignette{position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(ellipse at 50% 50%,transparent 40%,rgba(0,0,0,.42) 82%,rgba(0,0,0,.8) 100%)}
+
+/* ---------- top bar ---------- */
+#topbar{position:absolute;left:0;top:0;width:1600px;height:56px;z-index:6;
+  display:flex;align-items:center;padding:0 22px;gap:26px;
+  background:linear-gradient(180deg,rgba(9,13,10,.96),rgba(9,13,10,.72));
+  border-bottom:1px solid var(--line);box-shadow:0 3px 18px rgba(0,0,0,.55)}
+.logo{font-family:"Microsoft YaHei","PingFang SC",sans-serif;font-size:26px;font-weight:900;letter-spacing:5px;color:#e6f1f5;
+  text-shadow:0 2px 0 #172b36,0 0 20px rgba(159,184,196,.4);line-height:1}
+.logo small{display:block;font-family:"Microsoft YaHei";font-size:9px;letter-spacing:3px;color:var(--dim);font-weight:400;margin-top:2px}
+.turnbox{display:flex;align-items:center;gap:14px;margin-left:10px}
+.turnbadge{padding:5px 16px;border:1px solid var(--brass-d);border-radius:3px;background:rgba(201,169,97,.1);
+  font-size:13px;letter-spacing:2px;color:var(--brass-l)}
+#turnWho{font-size:15px;font-weight:700;letter-spacing:1px}
+#turnWho.enemy{color:var(--red-l)}
+#frontStatus{font-size:12px;color:var(--dim);letter-spacing:1px;border-left:1px solid var(--line);padding-left:16px}
+#frontStatus b{color:var(--brass)}
+#talkStatus{font-size:12px;color:var(--dim);letter-spacing:1px;border-left:1px solid var(--line);padding-left:16px}
+#talkStatus b{color:var(--brass-l);font-family:Impact,sans-serif;font-size:16px;letter-spacing:1px}
+#talkStatus .cap{color:#c98a76;font-weight:700}
+.topright{margin-left:auto;display:flex;gap:9px}
+.tbtn{height:30px;padding:0 13px;border:1px solid var(--brass-d);background:rgba(10,14,11,.7);color:var(--brass-l);
+  font-size:11px;letter-spacing:1px;border-radius:3px;cursor:pointer;transition:.18s}
+.tbtn:hover{background:rgba(201,169,97,.2);border-color:var(--brass)}
+
+/* ---------- left rail ---------- */
+#rail{position:absolute;left:0;top:56px;width:206px;height:844px;z-index:5;padding:14px 12px;
+  background:linear-gradient(90deg,rgba(8,12,9,.94),rgba(8,12,9,.68));border-right:1px solid var(--line)}
+.rail-h{font-size:11px;letter-spacing:3px;color:var(--brass);border-bottom:1px solid var(--line);padding-bottom:8px;margin-bottom:10px}
+#log{height:508px;overflow:hidden;display:flex;flex-direction:column;gap:0;font-size:11px;line-height:1.5}
+.logrow{padding:5px 6px;border-bottom:1px dashed rgba(201,169,97,.1);color:#c6c2ad}
+.logrow b{color:var(--brass-l)}
+.logrow.hit b{color:var(--red-l)}
+.logrow.good b{color:var(--green)}
+.logrow .rnd{color:#6a6a5b;font-size:9px;margin-right:5px}
+.logcard{color:var(--brass-l);border-bottom:1px dotted rgba(232,207,146,.55);cursor:help;transition:.15s}
+.logrow.hit .logcard{color:#e0a494;border-bottom-color:rgba(224,164,148,.55)}
+.logrow.good .logcard{color:#a8d0a0;border-bottom-color:rgba(168,208,160,.55)}
+.logcard:hover{color:#fff0c8;background:rgba(232,207,146,.16)}
+.logrow i.logred{font-style:normal;color:#9fc4d6;font-size:10px}
+.legend{margin-top:12px;border-top:1px solid var(--line);padding-top:10px}
+.legend .rail-h{border:0;margin-bottom:6px;padding:0}
+.lg{font-size:10px;color:var(--dim);line-height:1.75}
+.lg em{font-style:normal;color:var(--brass-l);font-weight:700}
+@keyframes fadeIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+
+/* ---------- board ---------- */
+#board{position:absolute;left:206px;top:56px;width:1394px;height:600px;z-index:4}
+#field{position:absolute;left:14px;top:10px;width:1120px;height:580px;border:1px solid rgba(201,169,97,.26);
+  border-radius:6px;background:
+  repeating-linear-gradient(0deg,transparent 0 39px,rgba(201,169,97,.045) 39px 40px),
+  repeating-linear-gradient(90deg,transparent 0 39px,rgba(201,169,97,.045) 39px 40px),
+  radial-gradient(ellipse at 50% 48%,rgba(201,169,97,.055),transparent 70%),
+  linear-gradient(180deg,rgba(10,15,11,.58),rgba(10,15,11,.26) 45%,rgba(10,15,11,.6));
+  box-shadow:0 0 60px rgba(0,0,0,.5) inset}
+.mapmark{position:absolute;font-family:Impact,sans-serif;font-size:11px;letter-spacing:3px;color:rgba(201,169,97,.32);
+  pointer-events:none;z-index:1}
+#markA{left:26px;top:20px}#markB{right:26px;bottom:18px}
+#markC{left:26px;bottom:18px;font-size:9px;letter-spacing:2px;color:rgba(201,169,97,.22)}
+#field::before,#field::after{content:"";position:absolute;width:14px;height:14px;border:2px solid var(--brass-d);opacity:.6}
+#field::before{left:5px;top:5px;border-right:0;border-bottom:0}
+#field::after{right:5px;bottom:5px;border-left:0;border-top:0}
+.row{position:absolute;left:84px;width:1000px;height:162px;display:flex;align-items:center;justify-content:center;gap:16px}
+#rowEnemy{top:34px}
+#rowFront{top:214px}
+#rowSelf{top:394px}
+.rowband{position:absolute;left:14px;width:1120px;height:180px;pointer-events:none;border-top:1px solid rgba(201,169,97,.09);border-bottom:1px solid rgba(201,169,97,.09)}
+#bandE{top:16px}#bandF{top:196px}#bandS{top:376px}
+#bandF{background:linear-gradient(90deg,transparent,rgba(181,59,48,.07),rgba(201,169,97,.08),rgba(181,59,48,.07),transparent);
+  border-top:1px dashed rgba(201,169,97,.28);border-bottom:1px dashed rgba(201,169,97,.28)}
+.rowlabel{position:absolute;left:16px;width:60px;text-align:center;font-size:11px;letter-spacing:2px;color:#8b8a76;line-height:1.7;writing-mode:vertical-rl}
+#labE{top:74px}#labF{top:250px;color:var(--brass)}#labS{top:434px}
+.frontflag{position:absolute;left:50%;top:-9px;transform:translateX(-50%);padding:2px 14px;font-size:10px;letter-spacing:3px;
+  background:rgba(10,14,11,.94);border:1px solid var(--brass-d);color:var(--brass);border-radius:2px;z-index:2}
+.frontflag.enemy{color:var(--red-l);border-color:rgba(181,59,48,.7)}
+.frontflag.player{color:var(--green);border-color:rgba(147,180,107,.6)}
+
+.slot{width:118px;height:162px;flex:0 0 auto;border-radius:7px;position:relative;
+  border:1px dashed rgba(201,169,97,.2);background:rgba(0,0,0,.2);cursor:default;transition:.16s}
+.slot.hostile{border-color:rgba(181,59,48,.22)}
+.slot.empty-hint::after{content:"✚";position:absolute;inset:14px;border:1px dashed rgba(201,169,97,.15);
+  border-radius:5px;display:flex;align-items:center;justify-content:center;font-size:21px;
+  color:rgba(201,169,97,.16);background:radial-gradient(circle,rgba(201,169,97,.045),transparent 70%)}
+.slot.droppable{border-color:var(--green);background:rgba(147,180,107,.13);box-shadow:0 0 18px rgba(147,180,107,.3);cursor:pointer}
+.slot.droppable:hover{background:rgba(147,180,107,.25)}
+.slot.aim{border-color:var(--red-l)!important;box-shadow:0 0 0 2px rgba(227,104,90,.55),0 0 24px rgba(227,104,90,.45);cursor:crosshair}
+.slot.aim .card{box-shadow:0 0 0 2px rgba(227,104,90,.9),0 0 22px rgba(227,104,90,.6)}
+.slot.aim:hover{filter:brightness(1.3)}
+.slot.selected{outline:2px solid var(--brass-l);outline-offset:2px}
+.slot .card{zoom:.84;position:absolute;left:0;top:0}
+.slot.pulse .card{animation:deploy .42s cubic-bezier(.2,1.5,.4,1)}
+@keyframes deploy{from{transform:scale(.55) rotate(-7deg);opacity:0}to{transform:none;opacity:1}}
+.slot.attacking .card{animation:lunge .38s ease}
+@keyframes lunge{0%{transform:none}45%{transform:translateY(-16px) scale(1.08)}100%{transform:none}}
+.slot.hit .card{animation:hit .4s ease}
+@keyframes hit{0%,100%{filter:none}25%{filter:brightness(2) sepia(1) saturate(4) hue-rotate(-30deg)}60%{filter:brightness(.55)}}
+.slot.dying .card{animation:die .42s forwards}
+@keyframes die{to{transform:scale(.7) rotate(8deg);opacity:0;filter:grayscale(1) brightness(.3)}}
+
+/* HQ + enemy info */
+#enemyPanel{position:absolute;left:1152px;top:14px;width:236px;height:150px;padding:12px;
+  background:var(--panel);border:1px solid rgba(181,59,48,.4);border-radius:6px}
+#selfPanel{position:absolute;left:1152px;top:410px;width:236px;height:160px;padding:12px;
+  background:var(--panel);border:1px solid rgba(201,169,97,.4);border-radius:6px}
+.panel-title{font-size:10px;letter-spacing:3px;color:var(--dim);margin-bottom:9px}
+.hqrow{display:flex;align-items:center;gap:11px}
+.hqmark{width:52px;height:52px;border-radius:50%;flex:0 0 auto;display:flex;align-items:center;justify-content:center;
+  font-family:Impact,sans-serif;font-size:17px;letter-spacing:1px;color:#f0e6c8;border:3px solid #4a4330;
+  box-shadow:0 3px 10px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.12) inset;position:relative}
+.hqmark.pva{background:radial-gradient(circle at 35% 30%,#3e6570,#16262e 70%)}
+.hqmark.us{background:radial-gradient(circle at 35% 30%,#8a7a58,#3a3120 70%)}
+.hqmark::after{content:"";position:absolute;inset:6px;border-radius:50%;border:1px solid rgba(255,255,255,.18)}
+.hqmeta{flex:1}
+.hqname{font-size:13px;font-weight:700;letter-spacing:1px;color:var(--brass-l)}
+.hpshell{margin-top:6px;height:13px;border:1px solid #4a4330;border-radius:2px;background:#0b0e0b;overflow:hidden;position:relative}
+.hpfill{height:100%;background:linear-gradient(180deg,#d24c3c,#7e231b);transition:width .35s}
+.hpfill.self{background:linear-gradient(180deg,#8fb06a,#4a6b32)}
+.hpnum{position:absolute;inset:0;text-align:center;font-size:9px;line-height:12px;color:#fff;text-shadow:0 1px 2px #000;font-weight:700}
+.hqstat{display:flex;justify-content:space-between;margin-top:10px;font-size:10px;color:var(--dim)}
+.hqstat b{color:var(--paper)}
+#enemyHandStack{position:absolute;left:1152px;top:180px;width:236px;height:106px;display:flex;align-items:center;justify-content:center;gap:0}
+.cardback{width:52px;height:72px;margin-left:-16px;border-radius:4px;border:2px solid #4b3f2a;
+  background:repeating-linear-gradient(45deg,#20271f 0 6px,#2a3327 6px 12px);box-shadow:2px 3px 8px rgba(0,0,0,.6);position:relative}
+.cardback:first-child{margin-left:0}
+.cardback::after{content:"✠";position:absolute;inset:8px;border:1px solid rgba(201,169,97,.5);border-radius:50%;
+  display:flex;align-items:center;justify-content:center;color:var(--brass);font-size:20px}
+#enemyCount{position:absolute;left:1152px;top:290px;width:236px;text-align:center;font-size:11px;color:var(--dim);letter-spacing:1px}
+#boardTip{position:absolute;left:1152px;top:316px;width:236px;height:78px;padding:9px 11px;font-size:10px;line-height:1.7;
+  color:var(--dim);background:rgba(0,0,0,.28);border-left:2px solid var(--brass-d);border-radius:2px}
+#boardTip b{color:var(--brass-l)}
+
+/* ---------- dock ---------- */
+#dock{position:absolute;left:206px;top:656px;width:1394px;height:244px;z-index:5;
+  background:linear-gradient(180deg,rgba(7,11,8,.88),rgba(7,11,8,.97));border-top:1px solid var(--line)}
+#hand{position:absolute;left:130px;top:22px;width:1008px;height:206px;display:flex;align-items:flex-end;justify-content:center;gap:8px}
+#hand::before{content:"";position:absolute;left:-110px;right:0;bottom:-16px;height:206px;pointer-events:none;
+  background:linear-gradient(180deg,transparent,rgba(201,169,97,.055) 55%,rgba(0,0,0,.32));
+  border-bottom:1px solid rgba(201,169,97,.16);border-radius:0 0 8px 8px}
+#pile{position:absolute;left:24px;top:66px;width:100px;height:140px;display:flex;flex-direction:column;align-items:center;gap:7px}
+#pile .cardback{margin:0;width:58px;height:82px;box-shadow:3px 3px 0 #10140f,5px 5px 0 #2b2618,8px 10px 18px rgba(0,0,0,.7)}
+#pile .plabel{font-size:10px;letter-spacing:2px;color:var(--dim)}
+#pile .plabel b{color:var(--brass-l);font-family:Impact,sans-serif;font-size:15px;letter-spacing:1px}
+#hand .card{cursor:pointer;transition:transform .16s,filter .16s;transform-origin:bottom center}
+#hand .card:hover{transform:translateY(-24px) scale(1.09);z-index:20;filter:brightness(1.12)}
+#hand .card.picked{transform:translateY(-30px) scale(1.11);z-index:22;box-shadow:0 0 0 2px var(--brass-l),0 12px 32px rgba(0,0,0,.8)}
+#hand .card.disabled{filter:grayscale(.7) brightness(.55)}
+#handEmpty{position:absolute;left:0;width:100%;top:88px;text-align:center;font-size:12px;color:var(--dim);letter-spacing:2px}
+#ctrl{position:absolute;left:1152px;top:12px;width:236px;height:220px;padding:10px 12px;
+  background:var(--panel);border:1px solid var(--line);border-radius:6px;display:flex;flex-direction:column}
+#kredits{display:flex;align-items:center;gap:5px;flex-wrap:wrap;margin:2px 0 8px;min-height:26px}
+.kdot{width:17px;height:17px;border-radius:50%;border:1px solid #5b4a26;
+  background:radial-gradient(circle at 33% 28%,#f0d890,#a07c34 65%,#4d3a17);box-shadow:0 0 7px rgba(230,190,100,.45)}
+.kdot.off{background:#20251d;box-shadow:none;border-color:#3a4034;opacity:.55}
+#kNum{font-family:Impact,sans-serif;font-size:19px;color:var(--brass-l);margin-left:6px;letter-spacing:1px}
+#kCap{font-size:10px;color:var(--dim);letter-spacing:1px;margin-bottom:6px}
+#endBtn{margin-top:auto;height:52px;border:1px solid #e0c078;border-radius:4px;cursor:pointer;
+  background:linear-gradient(180deg,#9db8c6,#4a6b7a);color:#0b1720;font-size:16px;font-weight:800;letter-spacing:4px;
+  font-family:"Microsoft YaHei";box-shadow:0 4px 0 #243f4d,0 8px 18px rgba(0,0,0,.5);transition:.14s}
+#endBtn:hover:not(:disabled){filter:brightness(1.14);transform:translateY(-2px)}
+#endBtn:active:not(:disabled){transform:translateY(2px);box-shadow:0 1px 0 #243f4d}
+#endBtn:disabled{filter:grayscale(.8) brightness(.5);cursor:not-allowed}
+#deckInfo{display:flex;justify-content:space-between;font-size:10px;color:var(--dim);margin-bottom:8px}
+#deckInfo b{color:var(--paper);font-size:12px}
+
+/* ---------- cards ---------- */
+.card{width:140px;height:192px;position:relative;flex:0 0 auto;border-radius:9px;padding:5px;
+  background:linear-gradient(160deg,#efe3c4,#d3c39d 62%,#b9a77d);border:2px solid #26261d;
+  box-shadow:0 4px 10px rgba(0,0,0,.65),0 0 0 1px rgba(255,255,255,.18) inset;overflow:hidden}
+.card::before{content:"";position:absolute;inset:2px;border:1px solid rgba(70,58,34,.45);border-radius:6px;pointer-events:none;z-index:5}
+.card.nat-pva{--nc:#2c4650;--nl:#7fa8b8}
+.card.nat-kpa{--nc:#354a3d;--nl:#86a889}
+.card.nat-us{--nc:#3d4632;--nl:#b5a67a}
+.card.nat-rok{--nc:#4a3c3c;--nl:#b58c7a}
+.card .cost{position:absolute;left:3px;top:2px;width:29px;height:29px;border-radius:50%;z-index:6;
+  background:radial-gradient(circle at 32% 28%,#f5dea0,#b18c3d 62%,#5d451b);border:2px solid #3a2f16;
+  box-shadow:0 2px 5px rgba(0,0,0,.65);display:flex;align-items:center;justify-content:center;
+  font-family:Impact,sans-serif;font-size:18px;color:#241a09;text-shadow:0 1px 0 rgba(255,255,255,.35)}
+.card .art{position:absolute;left:8px;right:8px;top:9px;height:91px;background-size:cover;background-position:center;
+  border:2px solid #3c3524;border-radius:50% 50% 5px 5px / 34% 34% 5px 5px;
+  box-shadow:0 2px 6px rgba(0,0,0,.5),0 0 14px rgba(0,0,0,.35) inset}
+.card .artmask{position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(20,18,10,.4));border-radius:inherit}
+.card .artflag{position:absolute;left:7px;bottom:-7px;width:22px;height:22px;border-radius:50%;z-index:6;
+  background:var(--nc);border:2px solid #e8dcbc;display:flex;align-items:center;justify-content:center;
+  font-family:Impact,sans-serif;font-size:8px;color:#f1e6c6;box-shadow:0 2px 4px rgba(0,0,0,.6)}
+.card .typeicon{position:absolute;right:5px;top:5px;z-index:6;width:20px;height:20px;border-radius:3px;
+  background:rgba(12,16,12,.82);border:1px solid var(--brass-d);display:flex;align-items:center;justify-content:center;
+  font-size:11px;color:var(--brass-l)}
+.card .namebar{position:absolute;left:7px;right:7px;top:101px;height:22px;z-index:6;
+  background:linear-gradient(180deg,var(--nc),#151a14);border:1px solid rgba(0,0,0,.7);border-left:4px solid var(--nl);
+  display:flex;align-items:center;justify-content:center;border-radius:2px}
+.card .cname{font-size:12.5px;font-weight:800;letter-spacing:1px;color:#f0e7cd;text-shadow:0 1px 2px #000;white-space:nowrap}
+.card .rar{position:absolute;right:10px;top:105px;z-index:7;width:9px;height:9px;transform:rotate(45deg);
+  background:#8e8e86;border:1px solid #333}
+.card.rar-rare .rar{background:#5b9fd0;box-shadow:0 0 6px #5b9fd0}
+.card.rar-elite .rar{background:#d9ab45;box-shadow:0 0 6px #d9ab45}
+.card .textbox{position:absolute;left:8px;right:8px;top:126px;height:48px;z-index:6;
+  background:linear-gradient(180deg,rgba(247,239,215,.96),rgba(222,208,172,.96));border:1px solid #8b7a52;border-radius:3px;
+  padding:5px 7px;font-size:10.2px;line-height:1.4;color:#34301f;overflow:hidden}
+.card .textbox em{font-style:normal;font-weight:800;color:#7c2b23}
+.card .kwline{font-size:8.5px;color:#6e5a33;letter-spacing:.5px;margin-top:2px}
+.card .atk,.card .def{position:absolute;bottom:3px;width:30px;height:30px;z-index:7;display:flex;align-items:center;justify-content:center;
+  font-family:Impact,sans-serif;font-size:19px;color:#fff;text-shadow:0 1px 2px #000;border:2px solid #2a2417}
+.card .atk{left:4px;background:radial-gradient(circle at 33% 28%,#d47a49,#8a3b1c);border-radius:50% 50% 50% 12%}
+.card .def{right:4px;background:radial-gradient(circle at 33% 28%,#7d9c60,#3c5a2c);border-radius:50%}
+.card .op{position:absolute;left:50%;bottom:6px;transform:translateX(-50%);z-index:7;font-size:9px;color:#4a4029;
+  background:rgba(232,220,188,.9);border:1px solid #8b7a52;padding:1px 5px;border-radius:6px;white-space:nowrap}
+.card .actedStamp{position:absolute;inset:0;z-index:8;background:rgba(10,14,10,.42);pointer-events:none}
+.card .actedStamp::after{content:"已行动";position:absolute;left:50%;top:52%;transform:translate(-50%,-50%) rotate(-14deg);
+  font-size:15px;font-weight:800;letter-spacing:2px;color:rgba(255,235,190,.92);border:2px solid rgba(255,235,190,.7);padding:3px 8px}
+.card .tired{position:absolute;inset:0;z-index:8;background:rgba(12,20,28,.36);pointer-events:none}
+.card .tired::after{content:"待命中";position:absolute;left:50%;top:52%;transform:translate(-50%,-50%) rotate(-14deg);
+  font-size:13px;font-weight:800;letter-spacing:2px;color:rgba(190,215,235,.9);border:2px solid rgba(190,215,235,.6);padding:3px 7px}
+.card .orderflag{position:absolute;left:50%;top:60px;transform:translateX(-50%);z-index:7;padding:2px 8px;
+  background:rgba(20,24,18,.9);border:1px solid var(--brass);color:var(--brass-l);font-size:9px;letter-spacing:3px;border-radius:2px}
+.card .selGlow{position:absolute;inset:0;z-index:9;box-shadow:0 0 0 3px var(--brass-l),0 0 22px rgba(232,211,154,.7) inset;pointer-events:none;border-radius:7px}
+
+/* ---------- fx ---------- */
+.floatdmg{position:absolute;z-index:60;font-family:Impact,sans-serif;font-size:34px;color:#ff6b52;
+  text-shadow:0 2px 0 #3a0c07,0 0 14px rgba(255,80,50,.9);pointer-events:none;animation:floatUp .85s ease-out forwards}
+.floatdmg.heal{color:#a8e07a;text-shadow:0 2px 0 #183a0c,0 0 14px rgba(140,220,90,.8)}
+@keyframes floatUp{0%{opacity:0;transform:translate(-50%,0) scale(.6)}20%{opacity:1;transform:translate(-50%,-12px) scale(1.2)}100%{opacity:0;transform:translate(-50%,-70px) scale(1)}}
+
+/* ---------- overlays ---------- */
+.overlay{position:absolute;inset:0;z-index:80;display:flex;align-items:center;justify-content:center;flex-direction:column}
+#intro{background:linear-gradient(90deg,rgba(5,8,6,.93) 0%,rgba(5,8,6,.68) 45%,rgba(5,8,6,.42) 100%),url("art/cover_final.jpg") center/cover no-repeat}
+#intro::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 28% 50%,rgba(201,169,97,.12),transparent 60%);pointer-events:none}
+.introwrap{position:relative;z-index:2;width:760px;margin-left:-300px;text-align:left}
+#intro h1{font-family:"Microsoft YaHei","PingFang SC",sans-serif;font-weight:900;font-size:106px;letter-spacing:12px;line-height:1;color:#eaf3f7;
+  text-shadow:0 6px 0 #162a35,0 12px 40px rgba(0,0,0,.9),0 0 70px rgba(170,205,225,.35)}
+#intro .sub{font-size:17px;letter-spacing:7px;color:#a9c6d3;margin-top:12px}
+#intro .letterhead{font-size:12px;letter-spacing:6px;color:#9fb8c4;margin-bottom:12px}
+#intro .epigraph{margin-top:18px;font-size:14px;letter-spacing:2px;color:#cfdadb;font-style:italic}
+#intro .rule{width:430px;margin-top:34px;padding:16px 20px;background:rgba(8,12,9,.72);border-left:3px solid var(--brass);
+  font-size:13px;line-height:2;color:#d3cdb7}
+#intro .rule b{color:var(--brass-l)}
+#startBtn{margin-top:34px;width:260px;height:58px;border:2px solid #e8cf92;border-radius:3px;cursor:pointer;
+  background:linear-gradient(180deg,rgba(157,184,198,.96),rgba(74,107,122,.96));color:#0b1720;font-size:19px;font-weight:800;letter-spacing:6px;
+  box-shadow:0 6px 0 #243f4d,0 14px 34px rgba(0,0,0,.6);transition:.16s}
+#startBtn:hover{filter:brightness(1.15);transform:translateY(-3px)}
+#startBtn:active{transform:translateY(3px);box-shadow:0 2px 0 #243f4d}
+/* 封面战役入口：让「每幕任务卡」有明确的进入路径 */
+#intro .campEntry{margin-top:16px;display:flex;flex-direction:column;align-items:flex-start;gap:9px}
+#intro .campBtn2{padding:10px 28px;border:1px solid rgba(232,207,146,.85);border-radius:2px;
+  background:rgba(232,207,146,.18);color:#ffe9b5;font-size:13px;letter-spacing:4px;cursor:pointer}
+#intro .campBtn2:hover{background:rgba(232,207,146,.32);color:#fff6d8}
+#intro .campHint{font-size:10px;letter-spacing:1px;color:#b6ccd5}
+#intro .credit{position:absolute;left:32px;bottom:26px;font-size:10px;color:#8e8b78;letter-spacing:2px;z-index:2}
+#result{background:rgba(5,8,6,.94);display:none}
+#result.show{display:flex}
+#result h2{font-family:Impact,sans-serif;font-size:92px;letter-spacing:14px;color:var(--brass-l);text-shadow:0 6px 0 #3a2c14,0 0 50px rgba(201,169,97,.4)}
+#result h2.lose{color:#d06a5c;text-shadow:0 6px 0 #3a1410,0 0 50px rgba(181,59,48,.5)}
+#result .rstats{margin-top:20px;display:flex;gap:44px;font-size:13px;color:var(--dim);letter-spacing:1px}
+#result .rstats b{display:block;font-family:Impact,sans-serif;font-size:36px;color:var(--paper);letter-spacing:2px}
+#resultNote{margin-top:22px;text-align:center;font-size:13px;letter-spacing:2px;color:#b9c7cc;line-height:2}
+#againBtn{margin-top:40px;padding:14px 44px;border:1px solid var(--brass);border-radius:3px;background:rgba(201,169,97,.14);
+  color:var(--brass-l);font-size:15px;letter-spacing:4px;cursor:pointer}
+#againBtn:hover{background:rgba(201,169,97,.3)}
+#help{background:rgba(5,8,6,.9);display:none;z-index:90}
+#help.show{display:flex}
+.helpcard{width:760px;padding:30px 36px;background:var(--panel2);border:1px solid var(--brass-d);border-radius:6px;
+  box-shadow:0 20px 70px rgba(0,0,0,.7)}
+.helpcard h3{font-size:22px;letter-spacing:4px;color:var(--brass-l);margin-bottom:18px}
+.helpcard .hgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px 28px;font-size:12px;line-height:1.8;color:#c9c4ae}
+.helpcard .hgrid b{color:var(--brass-l)}
+.helpcard .close{margin-top:24px;padding:9px 28px;border:1px solid var(--brass-d);background:transparent;color:var(--brass-l);cursor:pointer;letter-spacing:2px}
+#tooltip{position:absolute;z-index:70;display:none;width:268px;padding:10px 12px;background:rgba(9,13,10,.97);
+  border:1px solid var(--brass-d);border-radius:4px;box-shadow:0 8px 24px rgba(0,0,0,.7);font-size:11px;line-height:1.65;color:#c9c4ae;pointer-events:none}
+#tooltip b{color:var(--brass-l)}
+.hidden{display:none!important}
+
+/* ===== 4 动态开场 ===== */
+#intro::before{content:"";position:absolute;inset:-4%;z-index:0;
+  background:linear-gradient(90deg,rgba(5,8,6,.92) 0%,rgba(5,8,6,.56) 46%,rgba(5,8,6,.3) 100%),url("art/cover_final.jpg") center/cover no-repeat;
+  filter:saturate(.92);animation:kenburns 30s ease-in-out infinite alternate}
+@keyframes kenburns{from{transform:scale(1) translate(0,0)}to{transform:scale(1.09) translate(-1.3%,-1.1%)}}
+#snowCanvas{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none;opacity:.8}
+#introCaption{position:absolute;right:7%;bottom:19%;width:370px;z-index:3;min-height:72px;
+  padding-left:18px;border-left:2px solid rgba(159,184,196,.65);
+  font-size:15px;letter-spacing:2px;line-height:2;color:#e6f1f5;text-shadow:0 2px 8px #000;
+  background:rgba(5,10,14,.62);padding:10px 16px;border-radius:2px;
+  opacity:0;transition:opacity .9s}
+#introCaption.show{opacity:1}
+#introCaption .cap-tag{display:block;font-size:10px;letter-spacing:4px;color:#8faebb;margin-bottom:6px}
+#intro .introwrap{z-index:3}
+#intro .credit{z-index:3}
+/* ===== 5 战场演出 ===== */
+.hq-hit{animation:hqShake .5s ease}
+@keyframes hqShake{0%,100%{transform:none;filter:none}20%{transform:translateX(-5px);filter:brightness(1.9) drop-shadow(0 0 18px #cfe6f2)}45%{transform:translateX(5px)}70%{transform:translateX(-2px);filter:brightness(1.3)}}
+#frontFlash{position:absolute;left:0;right:0;top:196px;height:180px;z-index:3;pointer-events:none;opacity:0;
+  background:radial-gradient(ellipse at 50% 50%,rgba(226,242,250,.5),rgba(180,214,232,.12) 45%,transparent 72%)}
+#frontFlash.on{animation:frontGlow .8s ease-out}
+@keyframes frontGlow{0%{opacity:0}25%{opacity:1}100%{opacity:0}}
+.snowpuff{position:absolute;inset:0;pointer-events:none;z-index:9;border-radius:8px;
+  background:radial-gradient(circle at 50% 85%,rgba(232,244,250,.75),transparent 62%);animation:puff .7s ease-out forwards}
+@keyframes puff{from{opacity:.9;transform:scale(.7)}to{opacity:0;transform:scale(1.3)}}
+.tracer{position:absolute;height:2px;transform-origin:0 50%;pointer-events:none;
+  background:linear-gradient(90deg,transparent,#ffd9a0 40%,#fff5dc 75%,transparent);
+  box-shadow:0 0 12px #ffcf8a;animation:tracerFade .3s ease-out forwards}
+@keyframes tracerFade{from{opacity:1}to{opacity:0}}
+/* ===== 6 环境换皮 ===== */
+#contour{position:absolute;inset:0;pointer-events:none;z-index:0;opacity:.17;
+  background:repeating-radial-gradient(ellipse 330px 170px at 36% 44%,transparent 0 20px,rgba(159,184,196,.5) 20px 21px,transparent 21px 43px)}
+.cardback{background:repeating-linear-gradient(180deg,#ddd7c2 0 9px,#cbc4ab 9px 10px)!important;border-color:#8a8064!important}
+.cardback::after{content:"· — ·   — — ·";inset:7px!important;border:1px solid rgba(90,78,54,.55)!important;
+  border-radius:2px!important;color:#5d5238!important;font-size:9px!important;background:rgba(255,255,255,.12)}
+#result::after{content:"停 战\A存 档";white-space:pre;position:absolute;right:11%;bottom:15%;width:100px;height:100px;
+  border:3px double rgba(168,60,52,.55);border-radius:50%;display:flex;align-items:center;justify-content:center;
+  transform:rotate(-13deg);color:rgba(168,60,52,.6);font-size:15px;letter-spacing:2px;text-align:center;line-height:1.6;pointer-events:none}
+/* ===== 7 拖拽连线 ===== */
+#linkLayer{position:absolute;inset:0;width:1600px;height:900px;z-index:64;pointer-events:none}
+#linkPath{fill:none;stroke:#e8cf92;stroke-width:2.5;stroke-dasharray:7 5;filter:drop-shadow(0 0 6px rgba(232,207,146,.8))}
+#dragGhost{position:absolute;z-index:66;pointer-events:none;padding:7px 14px;background:rgba(20,34,42,.94);
+  border:1px solid #9fb8c4;border-radius:3px;color:#e6f1f5;font-size:12px;letter-spacing:2px;
+  box-shadow:0 8px 20px rgba(0,0,0,.65);transform:translate(-50%,-50%)}
+/* ===== 8 伤害预览 ===== */
+#previewTip{position:absolute;z-index:72;display:none;min-width:196px;padding:9px 12px;
+  background:rgba(8,16,22,.96);border:1px solid var(--brass-d);border-left:3px solid #c98a76;border-radius:3px;
+  box-shadow:0 8px 24px rgba(0,0,0,.7);font-size:11px;line-height:1.7;color:#d6e2e7;pointer-events:none}
+#previewTip b{color:#e8d39a;font-size:13px}
+#undoBtn.armed{background:rgba(159,184,196,.22);border-color:var(--brass)}
+/* ===== 9 首局引导 ===== */
+#guide{position:absolute;inset:0;z-index:120;display:none}
+#guide.show{display:block}
+#guideSpot{position:absolute;border:2px solid #dce9ee;border-radius:8px;
+  box-shadow:0 0 0 9999px rgba(3,8,12,.8),0 0 28px rgba(159,184,196,.55);transition:all .35s ease;pointer-events:none}
+#guideCard{position:absolute;left:50%;top:11%;transform:translateX(-50%);width:580px;padding:20px 26px;
+  background:rgba(10,20,27,.97);border:1px solid var(--brass-d);border-radius:5px;box-shadow:0 14px 44px rgba(0,0,0,.7)}
+#guideCard .gstep{font-size:10px;letter-spacing:4px;color:#8faebb;margin-bottom:8px}
+#guideCard h4{font-size:19px;letter-spacing:3px;color:#e6f1f5;margin-bottom:9px}
+#guideCard p{font-size:13px;line-height:1.9;color:#c3d2d8}
+#guideBtns{margin-top:16px;display:flex;gap:10px;justify-content:flex-end}
+.gbtn{padding:8px 20px;border:1px solid var(--brass-d);background:rgba(159,184,196,.12);color:#dce9ee;
+  letter-spacing:2px;font-size:12px;cursor:pointer;border-radius:3px}
+.gbtn.primary{background:rgba(159,184,196,.3);border-color:var(--brass)}
+/* ===== 10 家书集 ===== */
+#letters{position:absolute;inset:0;z-index:115;display:none;background:rgba(4,9,13,.94);align-items:center;justify-content:center}
+#letters.show{display:flex}
+.letterswrap{width:820px;max-height:680px;overflow:auto;padding:26px 32px}
+.letterswrap h3{font-size:24px;letter-spacing:6px;color:#e6f1f5;margin-bottom:6px}
+.letterswrap .lsub{font-size:11px;letter-spacing:2px;color:#8faebb;margin-bottom:22px}
+.letter{border-left:2px solid rgba(159,184,196,.4);padding:12px 18px;margin-bottom:14px;
+  background:rgba(159,184,196,.05);border-radius:0 4px 4px 0}
+.letter .lt{font-size:14px;letter-spacing:2px;color:#dce9ee;margin-bottom:8px}
+.letter .lb{font-size:12px;line-height:2;color:#c3d2d8;white-space:pre-line}
+.letter.locked{opacity:.35}
+.letter.locked .lb{color:#7b8b93}
+/* ===== 11 敌方电文 ===== */
+#radio{position:absolute;left:50%;top:66px;transform:translateX(-50%);z-index:68;
+  display:none;padding:8px 20px;background:rgba(28,18,14,.92);border:1px solid rgba(200,138,118,.55);
+  border-radius:2px;box-shadow:0 6px 22px rgba(0,0,0,.6);font-size:12px;letter-spacing:2px;color:#e3c3b2}
+#radio.show{display:block;animation:radioIn .35s ease}
+#radio::before{content:"敌 台 · ";color:#c98a76;font-size:10px;letter-spacing:3px}
+@keyframes radioIn{from{opacity:0;transform:translate(-50%,-10px)}to{opacity:1;transform:translate(-50%,0)}}
+
+/* ===== 12 卡牌 tips / 攻击分段演出 / 首次登卡 CG / 目标红边 ===== */
+#tooltip .kwbox{margin:7px 0 2px;padding:7px 9px;border-left:2px solid var(--brass-d);
+  background:rgba(159,184,196,.1);border-radius:0 3px 3px 0;line-height:1.6}
+#tooltip .kwline{color:#c9d6db}
+#tooltip .kwline b{color:#e8d39a}
+#tooltip .tipstat{display:block;margin-top:5px;font-size:10px;letter-spacing:1px;color:#9fb8c4}
+#tooltip .tipflavor{color:#9fb8c4}
+.hqrow.aim{border:1px solid var(--red-l);border-radius:4px;padding:3px;cursor:crosshair;
+  background:rgba(181,59,48,.22);box-shadow:0 0 0 2px rgba(227,104,90,.55),0 0 24px rgba(227,104,90,.45)}
+/* 两块 HQ 面板保持原 absolute 定位；absolute 元素本身即可作为角标定位基准 */
+#enemyPanel.targetable,#selfPanel.targetable{border-color:rgba(227,104,90,.75);
+  box-shadow:0 0 0 1px rgba(227,104,90,.35),0 0 20px rgba(227,104,90,.22)}
+#enemyPanel.aim,#selfPanel.aim{border-color:var(--red-l)!important;
+  box-shadow:0 0 0 2px rgba(227,104,90,.55),0 0 24px rgba(227,104,90,.45)}
+#enemyPanel.aim::after,#selfPanel.aim::after{content:"可 攻 击";position:absolute;right:9px;top:-10px;
+  padding:1px 8px;background:#8f2f28;color:#ffe6df;font-size:9px;letter-spacing:2px;border-radius:2px}
+.fxTag{position:absolute;transform:translate(-50%,-100%);z-index:62;white-space:nowrap;
+  padding:3px 9px;border-radius:3px;font-size:11px;letter-spacing:1px;pointer-events:none;
+  box-shadow:0 4px 14px rgba(0,0,0,.7);animation:tagPop .72s ease-out forwards}
+@keyframes tagPop{0%{opacity:0;transform:translate(-50%,-70%) scale(.8)}
+  18%{opacity:1;transform:translate(-50%,-100%) scale(1)}76%{opacity:1}
+  100%{opacity:0;transform:translate(-50%,-130%) scale(1)}}
+.fxTag.tag-att{background:rgba(30,66,80,.96);border:1px solid #9fd0e8;color:#e6f6ff}
+.fxTag.tag-hit{background:rgba(96,28,22,.96);border:1px solid #e3685a;color:#ffe3dc}
+.fxTag.tag-back{background:rgba(80,42,20,.96);border:1px solid #e8c07a;color:#fff0d2}
+.tracer.impact{background:linear-gradient(90deg,transparent,#e3685a 40%,#ffd9c0 75%,transparent);
+  box-shadow:0 0 14px #e3685a}
+.tracer.back{background:linear-gradient(90deg,transparent,#a9d8ef 40%,#e8f7ff 75%,transparent);
+  box-shadow:0 0 12px #9fd0e8}
+#clashBanner{position:absolute;left:50%;top:602px;transform:translate(-50%,10px);z-index:76;
+  min-width:720px;height:50px;padding:0 22px;display:flex;align-items:center;justify-content:center;gap:18px;
+  background:linear-gradient(90deg,rgba(8,16,22,.15),rgba(8,16,22,.96) 10%,rgba(8,16,22,.96) 90%,rgba(8,16,22,.15));
+  border-top:1px solid rgba(227,104,90,.85);border-bottom:1px solid rgba(227,104,90,.85);
+  box-shadow:0 8px 30px rgba(0,0,0,.7),0 0 26px rgba(227,104,90,.22);
+  opacity:0;pointer-events:none;transition:opacity .18s,transform .18s}
+#clashBanner.show{opacity:1;transform:translate(-50%,0)}
+#clashBanner .cb-tag{font-size:11px;letter-spacing:3px;font-weight:700;color:#ffdca0;
+  white-space:nowrap;text-shadow:0 0 12px rgba(255,200,120,.5)}
+#clashBanner.theirs .cb-tag{color:#e8a294}
+#clashBanner .cb-line{font-size:19px;font-weight:700;letter-spacing:1px;color:#f2f9fc;white-space:nowrap}
+#clashBanner .cb-line b{color:#fff;text-shadow:0 0 14px rgba(220,240,250,.5)}
+#clashBanner .cb-line i{font-style:normal;color:#ff8170;margin:0 13px;font-size:22px}
+#clashBanner .cb-sub{font-size:12px;letter-spacing:1px;color:#c5dbe4;white-space:nowrap}
+#clashBanner.impact .cb-sub{color:#ffb9ad}
+#clashBanner.counter{border-color:#e8c07a}
+#clashBanner.counter .cb-tag{color:#ffd28a}
+#clashBanner.counter .cb-line i{color:#e8c07a}
+#clashBanner.counter .cb-sub{color:#f0d9a8}
+#cgLayer{position:absolute;inset:0;z-index:78;pointer-events:none;opacity:0;
+  background:radial-gradient(ellipse at 50% 50%,rgba(8,18,26,.68),rgba(3,6,9,.88));
+  transition:opacity .28s}
+#cgLayer.show{opacity:1;pointer-events:auto;cursor:pointer}
+#cgLayer .cgHint{position:absolute;right:26px;bottom:15px;
+  font-size:13px;letter-spacing:4px;color:#f0f8fb;text-shadow:0 2px 10px #000;
+  padding:8px 20px;border:1px solid rgba(159,184,196,.7);border-radius:2px;
+  background:rgba(8,18,26,.86);white-space:nowrap;
+  animation:cgHintPulse 1.8s ease-in-out infinite}
+@keyframes cgHintPulse{0%,100%{opacity:.55}50%{opacity:1}}
+#cgLayer .cgFrame{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) scale(1);
+  width:940px;height:460px;display:flex;opacity:1;overflow:hidden;
+  border:1px solid rgba(159,184,196,.62);
+  background:linear-gradient(105deg,rgba(10,22,30,.97),rgba(18,36,47,.97));
+  box-shadow:0 0 0 6px rgba(8,16,22,.7),0 30px 80px rgba(0,0,0,.8),0 0 70px rgba(120,180,210,.18)}
+#cgLayer.show .cgFrame{animation:cgIn .34s cubic-bezier(.2,.9,.3,1) forwards}
+#cgLayer .cgFrame::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;z-index:2;
+  background:linear-gradient(180deg,transparent,#9fd0e8,transparent);opacity:.75}
+@keyframes cgIn{from{opacity:.35;transform:translate(-50%,-50%) scale(.94)}
+  to{opacity:1;transform:translate(-50%,-50%) scale(1)}}
+#cgLayer .cgArt{width:460px;height:460px;flex:0 0 auto;background-size:cover;background-position:center;
+  filter:brightness(1.16) saturate(1.03) contrast(1.06);
+  border-right:1px solid rgba(159,184,196,.4);position:relative}
+#cgLayer .cgArt::after{content:"";position:absolute;inset:0;
+  background:linear-gradient(90deg,transparent 55%,rgba(7,14,20,.95))}
+#cgLayer .cgCopy{flex:1;padding:34px 36px 70px;
+  background:radial-gradient(ellipse at 18% 42%,rgba(110,175,205,.14),transparent 72%)}
+#cgLayer .cgTag{font-size:12px;letter-spacing:5px;color:#c9e0ec;margin-bottom:16px;
+  text-shadow:0 0 14px rgba(159,200,220,.55)}
+#cgLayer .cgName{font-size:42px;font-weight:900;letter-spacing:5px;color:#f4fafc;line-height:1.25;
+  text-shadow:0 3px 22px rgba(140,200,230,.55)}
+#cgLayer .cgMeta{margin-top:14px;font-size:13px;letter-spacing:2px;color:#d3e6ee}
+#cgLayer .cgFlavor{margin-top:12px;padding-left:14px;border-left:2px solid rgba(159,184,196,.75);
+  font-size:15px;line-height:1.7;color:#e6f1f5}
+#cgLayer .cgScan{position:absolute;inset:0;pointer-events:none;opacity:.14;
+  background:repeating-linear-gradient(0deg,transparent 0 3px,rgba(159,184,196,.35) 3px 4px)}
+
+/* ===== 15 三幕战役 / 7 季节推进 ===== */
+#seasonTint{position:absolute;inset:0;z-index:1;pointer-events:none;opacity:.55;
+  transition:background 1.6s ease,opacity 1.6s ease}
+#seasonTint.season-1{background:radial-gradient(ellipse at 50% 40%,rgba(90,150,190,.14),rgba(4,12,20,.42) 72%)}
+#seasonTint.season-2{background:radial-gradient(ellipse at 50% 45%,rgba(180,110,60,.3),rgba(38,20,12,.62) 74%);opacity:.72}
+#seasonTint.season-3{background:radial-gradient(ellipse at 50% 38%,rgba(180,220,225,.22),rgba(12,32,40,.34) 72%);opacity:.5}
+#seasonFx{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden}
+#seasonFx i{position:absolute;top:-14px;width:5px;height:5px;border-radius:50%;opacity:0;
+  background:rgba(228,242,250,.85);box-shadow:0 0 7px rgba(228,242,250,.6);animation:seasonFall linear infinite}
+#seasonFx.season-2 i{background:rgba(214,156,104,.75);box-shadow:0 0 8px rgba(230,140,70,.6);
+  width:4px;height:4px;animation-name:seasonEmber}
+#seasonFx.season-3 i{background:rgba(240,250,252,.9);box-shadow:0 0 8px rgba(200,235,240,.7);
+  width:6px;height:6px;animation-name:seasonPetal}
+@keyframes seasonFall{0%{opacity:0;transform:translate(0,0)}12%{opacity:.8}
+  88%{opacity:.7}100%{opacity:0;transform:translate(48px,920px)}}
+@keyframes seasonEmber{0%{opacity:0;transform:translate(0,920px)}15%{opacity:.75}
+  85%{opacity:.55}100%{opacity:0;transform:translate(-36px,-20px)}}
+@keyframes seasonPetal{0%{opacity:0;transform:translate(0,0) rotate(0)}15%{opacity:.85}
+  100%{opacity:0;transform:translate(90px,920px) rotate(220deg)}}
+#seasonTag{font-size:11px;letter-spacing:2px;color:#a8c6d6;border-left:1px solid var(--line);padding-left:14px}
+#actBar{position:absolute;left:220px;top:60px;z-index:7;
+  font-size:11px;letter-spacing:1px;display:none;align-items:center;gap:6px;
+  padding:4px 10px;border-radius:3px;white-space:nowrap}
+#actBar.on{display:flex;background:rgba(159,184,196,.15);border:1px solid rgba(159,184,196,.5);color:#dce9ee}
+#actIntro{position:absolute;inset:0;z-index:105;display:none;align-items:center;justify-content:center;
+  background:radial-gradient(ellipse at 50% 50%,rgba(8,20,28,.86),rgba(2,6,10,.97));pointer-events:none}
+#actIntro.show{display:flex;animation:actFade .4s ease}
+@keyframes actFade{from{opacity:0}to{opacity:1}}
+#actIntro .aiWrap{text-align:center}
+#actIntro .aiNo{font-size:11px;letter-spacing:8px;color:#8faebb;margin-bottom:18px}
+#actIntro .aiName{font-size:46px;font-weight:900;letter-spacing:8px;color:#eef6fa;
+  text-shadow:0 4px 30px rgba(140,200,230,.45)}
+#actIntro .aiSub{margin-top:14px;font-size:14px;letter-spacing:4px;color:#a9c3cf}
+#actIntro .aiGoal{margin-top:26px;padding:9px 26px;display:inline-block;font-size:13px;letter-spacing:2px;
+  color:#e8d9b8;border:1px solid rgba(200,169,110,.55);border-radius:2px;background:rgba(20,28,32,.7)}
+/* ===== 5 阵营色调分级：40 张卡共用同一套冷暖分级，不动原图 ===== */
+.card.nat-pva .art{filter:saturate(.8) hue-rotate(-8deg) contrast(1.05) brightness(.97)}
+.card.nat-kpa .art{filter:saturate(.88) hue-rotate(6deg) contrast(1.02) brightness(.99)}
+.card.nat-us  .art{filter:saturate(1.06) sepia(.15) contrast(1.03) brightness(1.04)}
+.card.nat-rok .art{filter:saturate(.94) sepia(.2) hue-rotate(-6deg) brightness(1.01)}
+.card::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;z-index:6;pointer-events:none;
+  background:linear-gradient(90deg,transparent,var(--nl),transparent);opacity:.9}
+.card .artflag{border-color:var(--nl)}
+/* ===== 7 阵亡剪影淡出 + 雪尘 ===== */
+.deathGhost{position:absolute;pointer-events:none;border-radius:9px;overflow:hidden;
+  background-size:cover;background-position:center;
+  filter:grayscale(1) brightness(.3) contrast(1.35);
+  box-shadow:0 0 26px rgba(170,210,230,.3);animation:deathFade .95s ease-out forwards}
+.deathGhost::after{content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(10,20,28,.25),rgba(4,9,13,.78))}
+.deathDust{position:absolute;pointer-events:none;width:5px;height:5px;border-radius:50%;
+  background:#dbeaf2;box-shadow:0 0 8px #cfe3ee;animation:dustFall .9s ease-out forwards}
+@keyframes deathFade{0%{opacity:.9;transform:scale(1)}35%{opacity:.55}
+  100%{opacity:0;transform:scale(.9) translateY(16px)}}
+@keyframes dustFall{0%{opacity:.9;transform:translate(0,0)}100%{opacity:0;transform:translate(var(--dx),42px)}}
+/* ===== 8 HQ 受击全屏冷光脉冲：低亮度、短促、不刺眼 ===== */
+#hqPulse{position:absolute;inset:0;z-index:61;pointer-events:none;opacity:0;
+  background:radial-gradient(ellipse at 50% 48%,rgba(150,205,235,.2),rgba(80,140,180,.06) 55%,transparent 78%);
+  box-shadow:inset 0 0 130px rgba(150,205,235,.28)}
+#hqPulse.hurt{background:radial-gradient(ellipse at 50% 48%,rgba(220,125,105,.2),rgba(150,60,45,.06) 55%,transparent 78%);
+  box-shadow:inset 0 0 130px rgba(210,110,90,.28)}
+#hqPulse.on{animation:hqPulseAnim .62s ease-out forwards}
+@keyframes hqPulseAnim{0%{opacity:0}18%{opacity:1}100%{opacity:0}}
+/* ===== 13 部署台词字幕 ===== */
+#lineBox{position:absolute;left:50%;top:625px;transform:translateX(-50%);z-index:69;display:none;
+  padding:9px 24px;background:rgba(8,20,28,.92);border:1px solid rgba(159,184,196,.5);
+  border-left:3px solid #9fd0e8;border-right:3px solid #9fd0e8;
+  box-shadow:0 6px 22px rgba(0,0,0,.6);font-size:13px;letter-spacing:2px;color:#dceaf1;white-space:nowrap}
+#lineBox::before{content:"电 台 · ";color:#8fb8cc;font-size:10px;letter-spacing:3px}
+#lineBox.us{border-left-color:#c98a76;border-right-color:#c98a76;color:#f0d6c7}
+#lineBox.us::before{content:"敌 台 · ";color:#c98a76}
+#lineBox.show{display:block;animation:lineIn .3s ease}
+@keyframes lineIn{from{opacity:0;transform:translate(-50%,10px)}to{opacity:1;transform:translate(-50%,0)}}
+/* ===== 16 每幕任务卡 / 19 地狱标识 / 14 悼词分区 ===== */
+#actIntro{pointer-events:auto;cursor:pointer}
+#actIntro .aiRule{margin-top:18px;font-size:13px;letter-spacing:1.5px;color:#bcd6df}
+#actIntro .aiClose{margin-top:18px;font-size:10px;letter-spacing:4px;color:#e8cf92;opacity:.9}
+#actBar.hellMode{background:rgba(150,50,38,.2);border:1px solid rgba(210,110,90,.6);color:#ffd8ca}
+.hellTag{display:inline-block;padding:1px 7px;margin-right:8px;border-radius:2px;
+  background:rgba(180,55,42,.55);color:#ffe0d3;font-size:10px;letter-spacing:2px}
+.elegyHead{margin:26px 0 14px;padding-top:16px;border-top:1px dashed rgba(201,169,97,.35);
+  font-size:13px;letter-spacing:4px;color:var(--brass-l)}
+#tooltip .tipblock{margin-top:8px;padding:7px 9px;border-left:2px solid #c98a76;
+  background:rgba(181,59,48,.18);color:#f0c9be;font-size:11px;line-height:1.55;border-radius:0 3px 3px 0}
+.letterUnlock{margin-top:18px;padding-top:14px;border-top:1px solid rgba(159,184,196,.25);
+  font-size:12px;line-height:2;color:#9fb8c4}
+.letterUnlock b{color:#dce9ee;font-size:13px}
+.letterUnlock .luText{color:#b9c7cc;font-size:12px}
+#radio.mood-push{border-color:rgba(227,104,90,.85);color:#ffd9c9;background:rgba(70,24,18,.94)}
+#radio.mood-urgent{border-color:rgba(232,192,122,.85);color:#ffe9c2;background:rgba(60,40,18,.94)}
+/* ===== 6 CG 阵营分镜 + 卡牌内容 ===== */
+#cgLayer.side-cn .cgFrame{border-color:rgba(140,195,220,.62);
+  box-shadow:0 0 0 6px rgba(8,20,28,.7),0 30px 80px rgba(0,0,0,.8),0 0 80px rgba(90,160,200,.28)}
+#cgLayer.side-us .cgFrame{border-color:rgba(220,160,100,.62);
+  background:linear-gradient(105deg,rgba(30,22,17,.97),rgba(46,30,20,.97));
+  box-shadow:0 0 0 6px rgba(24,14,10,.7),0 30px 80px rgba(0,0,0,.8),0 0 80px rgba(220,130,60,.28)}
+#cgLayer.side-us .cgArt{filter:brightness(1.08) saturate(1.12) sepia(.18)}
+#cgLayer.side-us .cgTag{color:#f0c99a}
+#cgLayer.side-cn .cgFrame::before{background:linear-gradient(180deg,transparent,#9fd0e8,transparent)}
+#cgLayer.side-us .cgFrame::before{background:linear-gradient(180deg,transparent,#e8a45e,transparent)}
+.cgStats{display:flex;gap:10px;margin-top:14px}
+.cgStat{min-width:88px;padding:7px 12px;background:rgba(159,184,196,.11);
+  border:1px solid rgba(159,184,196,.32);border-radius:3px;display:flex;flex-direction:column;gap:2px}
+#cgLayer.side-us .cgStat{background:rgba(220,160,100,.11);border-color:rgba(220,160,100,.35)}
+.cgStat i{font-style:normal;font-size:9px;letter-spacing:2px;color:#9fb8c4}
+.cgStat b{font-size:22px;line-height:1.1;color:#f4fafc;font-family:Impact,sans-serif;letter-spacing:1px}
+.cgStat:first-child b{font-size:15px;font-family:inherit}
+.cgRules{margin-top:12px;padding:9px 12px;border-left:2px solid rgba(159,184,196,.6);
+  background:rgba(8,18,26,.4);font-size:12px;line-height:1.8;color:#d3e6ee;max-width:430px}
+.cgRules b{color:#e8d39a}
+#cgLayer.side-us .cgRules{border-color:rgba(220,160,100,.65);background:rgba(30,18,12,.42)}
+#cgLayer .cgFlavor{margin-top:12px}
+.cgParticles{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.cgParticles i{position:absolute;top:-12px;width:4px;height:4px;border-radius:50%;opacity:0;
+  background:rgba(226,242,250,.8);box-shadow:0 0 8px rgba(200,230,245,.7);animation:cgSnow linear infinite}
+#cgLayer.side-us .cgParticles i{background:rgba(255,178,96,.85);box-shadow:0 0 9px rgba(240,140,50,.8);
+  animation-name:cgSpark}
+@keyframes cgSnow{0%{opacity:0;transform:translate(0,0)}15%{opacity:.75}85%{opacity:.5}
+  100%{opacity:0;transform:translate(26px,420px)}}
+@keyframes cgSpark{0%{opacity:0;transform:translate(0,420px)}15%{opacity:.8}85%{opacity:.5}
+  100%{opacity:0;transform:translate(-18px,-10px)}}
+/* ===== 关闭 CG 后的卡牌落地演出 ===== */
+@keyframes cardLand{
+  0%{transform:translateY(-28px) scale(.86);opacity:.2;filter:brightness(2.4)}
+  55%{transform:translateY(4px) scale(1.05);opacity:1;filter:brightness(1.45)}
+  100%{transform:none;opacity:1;filter:none}}
+.slot.landing .card{animation:cardLand .62s cubic-bezier(.2,.9,.3,1) both}
+.slot.landing{box-shadow:0 0 0 2px rgba(159,208,232,.72),0 0 28px rgba(120,190,225,.55);border-radius:4px}
+
+/* ===== 6 稀有度卡框 ===== */
+.card.rar-common{--rar:#9aa7a9}
+.card.rar-rare{--rar:#79b6e0;border-color:rgba(121,182,224,.85)!important;
+  box-shadow:0 0 0 1px rgba(121,182,224,.35),0 0 16px rgba(90,160,210,.38),0 6px 14px rgba(0,0,0,.6)}
+.card.rar-elite{--rar:#e3bb62;border-color:rgba(227,187,98,.95)!important;
+  box-shadow:0 0 0 1px rgba(227,187,98,.5),0 0 22px rgba(220,170,70,.5),0 6px 16px rgba(0,0,0,.65)}
+.card.rar-rare .rar,.card.rar-elite .rar{box-shadow:0 0 9px var(--rar)}
+.card.rar-elite .rar{width:11px;height:11px}
+.card.rar-rare .namebar{background:linear-gradient(90deg,rgba(24,52,72,.95),rgba(18,34,46,.9))}
+.card.rar-elite .namebar{background:linear-gradient(90deg,rgba(68,50,18,.95),rgba(30,30,28,.9))}
+.card.rar-elite .cost{background:linear-gradient(140deg,#d9ab45,#8d6420);color:#1b1509;border-color:#f0d28a}
+/* ===== 3 老兵 ===== */
+.card.veteran{outline:1px solid rgba(232,207,146,.7);outline-offset:-2px}
+.vetBadge{position:absolute;left:4px;top:4px;z-index:9;padding:2px 6px;border-radius:2px;
+  background:rgba(30,28,18,.92);border:1px solid rgba(232,207,146,.75);color:#f0dda8;
+  font-size:9px;letter-spacing:1px;pointer-events:none}
+/* ===== 11 结算预览 ===== */
+#previewTip .pvnote{color:#9fd0e8}
+#previewTip .pvwarn{margin-top:4px;color:#f0c39a;font-size:11px}
+.tiphist{margin-top:7px;padding:6px 8px;border-left:2px solid rgba(159,184,196,.5);
+  background:rgba(159,184,196,.07);color:#a9bdc7;font-size:10px;line-height:1.7}
+.tipvet{margin-top:6px;color:#f0dda8;font-size:11px}
+#tooltip .tiplog{margin-top:8px;padding-top:7px;border-top:1px dashed rgba(201,169,97,.3);
+  font-size:10px;letter-spacing:1px;color:#8fa3ac}
+/* ===== 1 起手调度 ===== */
+#mulligan{position:absolute;inset:0;z-index:112;display:none;align-items:center;justify-content:center;
+  background:rgba(4,9,13,.95)}
+#mulligan.show{display:flex}
+.mgWrap{width:800px;padding:28px 34px;background:rgba(10,22,30,.97);border:1px solid var(--brass-d);border-radius:5px;
+  box-shadow:0 20px 60px rgba(0,0,0,.8);text-align:center}
+.mgTag{font-size:10px;letter-spacing:5px;color:#8faebb;margin-bottom:10px}
+.mgWrap h3{font-size:24px;letter-spacing:5px;color:#e6f1f5;margin-bottom:8px}
+.mgWrap p{font-size:12px;color:#b9c7cc;line-height:1.9}
+.mgCards{display:flex;justify-content:center;gap:14px;margin:22px 0 18px}
+.mgCard{cursor:pointer;border-radius:4px;transition:transform .18s,filter .18s;filter:grayscale(.15)}
+.mgCard.picked{transform:translateY(-12px);filter:none;outline:2px solid #e8cf92;outline-offset:3px}
+.mgBtns{display:flex;justify-content:center;gap:12px}
+/* ===== 19 难度档 & 23 导出按钮 ===== */
+.introOpts{margin:18px 0 6px;display:flex;justify-content:center;align-items:center;gap:10px;color:#8faebb;font-size:11px;letter-spacing:2px}
+.dbtn{padding:6px 16px;border:1px solid rgba(159,184,196,.45);background:rgba(159,184,196,.08);
+  color:#c3d2d8;font-size:11px;letter-spacing:2px;cursor:pointer;border-radius:2px}
+.dbtn.on{background:rgba(232,207,146,.22);border-color:var(--brass);color:#f0e7cd}
+.dbtn.hell{border-color:rgba(200,105,90,.6);color:#e0a494;background:rgba(120,40,32,.14)}
+.dbtn.hell.on{background:rgba(170,55,42,.36);border-color:#d1786a;color:#ffd8ca}
+.rbtns{display:flex;gap:14px;margin-top:40px}
+#exportBtn{padding:14px 30px;border:1px solid rgba(159,184,196,.6);border-radius:3px;background:rgba(159,184,196,.1);
+  color:#dce9ee;font-size:14px;letter-spacing:3px;cursor:pointer}
+#exportBtn:hover{background:rgba(159,184,196,.22)}
+
+/* ===== 2 压制印记 ===== */
+.card .suppressStamp{position:absolute;inset:0;z-index:8;background:rgba(10,32,42,.5);pointer-events:none}
+.card .suppressStamp::after{content:"压 制";position:absolute;left:50%;top:48%;
+  transform:translate(-50%,-50%) rotate(-9deg);color:#d5edf6;font-size:15px;font-weight:800;
+  letter-spacing:4px;text-shadow:0 2px 8px #000;border:2px solid rgba(190,225,240,.75);
+  padding:3px 8px;border-radius:2px}
+/* ===== 6 指挥部受击三档 ===== */
+#hqPulse.lv1{background:radial-gradient(ellipse at 50% 48%,rgba(150,205,235,.14),rgba(80,140,180,.04) 55%,transparent 78%);
+  box-shadow:inset 0 0 90px rgba(150,205,235,.18)}
+#hqPulse.lv2{background:radial-gradient(ellipse at 50% 48%,rgba(150,205,235,.28),rgba(80,140,180,.1) 55%,transparent 80%);
+  box-shadow:inset 0 0 160px rgba(150,205,235,.42)}
+#hqPulse.lv3{background:radial-gradient(ellipse at 50% 48%,rgba(175,220,245,.4),rgba(80,150,195,.16) 55%,transparent 84%);
+  box-shadow:inset 0 0 230px rgba(170,215,240,.65);border:3px solid rgba(180,225,245,.3)}
+#hqPulse.hurt.lv1{background:radial-gradient(ellipse at 50% 48%,rgba(220,125,105,.14),rgba(150,60,45,.04) 55%,transparent 78%);
+  box-shadow:inset 0 0 90px rgba(210,110,90,.2)}
+#hqPulse.hurt.lv2{background:radial-gradient(ellipse at 50% 48%,rgba(225,120,100,.28),rgba(150,55,40,.1) 55%,transparent 80%);
+  box-shadow:inset 0 0 160px rgba(215,105,85,.45)}
+#hqPulse.hurt.lv3{background:radial-gradient(ellipse at 50% 48%,rgba(240,130,105,.42),rgba(160,50,35,.18) 55%,transparent 84%);
+  box-shadow:inset 0 0 230px rgba(220,95,75,.7);border:3px solid rgba(240,150,125,.35)}
+#hqPulse.lv2.on{animation:hqPulseAnim2 .82s ease-out forwards}
+#hqPulse.lv3.on{animation:hqPulseAnim3 1.08s ease-out forwards}
+@keyframes hqPulseAnim2{0%{opacity:0}14%{opacity:1}55%{opacity:.82}100%{opacity:0}}
+@keyframes hqPulseAnim3{0%{opacity:0}9%{opacity:1}28%{opacity:.92}44%{opacity:.3}60%{opacity:.95}100%{opacity:0}}
+.hq-hit2{animation:hqShake2 .7s ease}
+.hq-hit3{animation:hqShake3 .9s ease}
+@keyframes hqShake2{0%,100%{transform:none;filter:none}18%{transform:translateX(-8px) scale(1.03);filter:brightness(2.1) drop-shadow(0 0 22px #cfe6f2)}45%{transform:translateX(8px)}70%{transform:translateX(-3px);filter:brightness(1.4)}}
+@keyframes hqShake3{0%,100%{transform:none;filter:none}12%{transform:translateX(-12px) scale(1.06);filter:brightness(2.5) drop-shadow(0 0 30px #e6f4fb)}30%{transform:translateX(12px) rotate(1deg)}48%{transform:translateX(-9px)}66%{transform:translateX(6px);filter:brightness(1.6)}84%{transform:translateX(-3px)}}
+/* ===== 7 指令牌：电报纸横版 ===== */
+.card.isOrder{background:linear-gradient(165deg,#f3ecd4,#e3d7b6 55%,#cbb98f);
+  border:2px solid #5b4c30;border-radius:4px}
+.card.isOrder::before{border:1px dashed rgba(80,66,40,.7);border-radius:3px}
+.card.isOrder::after{background:repeating-linear-gradient(90deg,#8b7a52 0 4px,transparent 4px 9px);height:2px;opacity:.65}
+.card.isOrder .art{top:30px;height:36px;left:10px;right:10px;opacity:.24;
+  filter:grayscale(1) sepia(.35) contrast(1.25);border:1px solid rgba(60,52,36,.5);
+  border-radius:2px;box-shadow:none}
+.card.isOrder .artmask,.card.isOrder .artflag,.card.isOrder .typeicon{display:none}
+.card.isOrder .orderflag{left:auto;right:8px;top:8px;transform:rotate(-7deg);
+  background:transparent;border:1.5px solid #8a3327;color:#8a3327;
+  font-size:8px;letter-spacing:1px;padding:1px 5px;border-radius:2px;opacity:.9}
+.card.isOrder .namebar{top:70px;background:linear-gradient(180deg,#efe4c5,#dccaa3);
+  border:1px solid #8b7a52;border-left:3px double #8a3327;border-radius:1px}
+.card.isOrder .cname{font-family:"Courier New",monospace;color:#33291a;text-shadow:none;letter-spacing:2px}
+.card.isOrder .textbox{top:96px;height:76px;border:1px dashed #8b7a52;border-radius:2px;
+  font-family:"Courier New",monospace;font-size:9.6px;line-height:1.5;color:#2f2a1c;
+  background:repeating-linear-gradient(180deg,rgba(247,240,219,.97),rgba(247,240,219,.97) 15px,rgba(214,199,161,.55) 16px)}
+.card.isOrder .textbox em{color:#8a3327;font-family:"Microsoft YaHei",sans-serif}
+.card.isOrder .op{font-family:"Courier New",monospace;letter-spacing:1px}
+/* ===== 10 拖拽连线旁的结算预告 ===== */
+#linkLabel{position:absolute;z-index:67;display:none;padding:5px 11px;
+  background:rgba(8,16,22,.94);border:1px solid var(--brass-d);border-left:3px solid #c98a76;
+  border-radius:3px;color:#e6f1f5;font-size:11px;letter-spacing:1px;pointer-events:none;
+  box-shadow:0 6px 18px rgba(0,0,0,.7);white-space:nowrap}
+/* ===== 19 幕间三分镜 ===== */
+#actCut{position:absolute;inset:0;z-index:104;display:none;overflow:hidden;
+  background:#050b10;cursor:pointer}
+#actCut.show{display:block}
+#actCut .cutBg{position:absolute;inset:-5%;background-size:cover;opacity:.66;
+  filter:grayscale(.55) contrast(1.15) brightness(1.15);animation:cutPan 4.2s linear both}
+@keyframes cutPan{from{transform:scale(1.02) translateX(-1.5%)}to{transform:scale(1.09) translateX(1.5%)}}
+#actCut .cutShade{position:absolute;inset:0;
+  background:linear-gradient(90deg,rgba(4,9,13,.9),rgba(4,9,13,.5) 52%,rgba(4,9,13,.25)),
+    linear-gradient(0deg,rgba(4,9,13,.85),transparent 45%)}
+#actCut .cutNo{position:absolute;left:76px;top:96px;font-size:11px;letter-spacing:7px;color:#8faebb}
+#actCut .cutTitle{position:absolute;left:74px;top:172px;font-size:82px;font-weight:900;
+  letter-spacing:16px;color:#eef6fa;text-shadow:0 6px 40px rgba(140,200,230,.45)}
+#actCut .cutSub{position:absolute;left:78px;top:280px;font-size:14px;letter-spacing:5px;color:#d9bd84}
+#actCut .cutText{position:absolute;left:78px;top:330px;max-width:640px;font-size:15px;
+  line-height:2;letter-spacing:1px;color:#c3d6de}
+#actCut .cutWire{position:absolute;left:78px;bottom:104px;padding:9px 18px;
+  border-left:3px solid #c9a86a;background:rgba(12,24,30,.72);
+  font-size:13px;letter-spacing:2px;color:#e8d9b8}
+#actCut .cutHint{position:absolute;right:60px;bottom:54px;font-size:10px;letter-spacing:4px;color:#8fa3ac}
+
+
+/* ================= 美术定稿 · 真实扫描素材 ================= */
+/* 2 全卡统一铺真实纸纹 */
+.card{background:linear-gradient(160deg,rgba(239,227,196,.46),rgba(185,167,125,.52)),
+  url("art/paper_card.webp") center/cover no-repeat}
+.card .textbox{background-image:linear-gradient(180deg,rgba(247,239,215,.92),rgba(222,208,172,.94)),
+  url("art/paper_card.webp")}
+.card .textbox{background-size:auto,cover}
+/* 4 卡框磨损 / 划痕 / 污渍 */
+.card::before{background:url("art/grunge.webp") center/cover no-repeat;
+  opacity:.46;mix-blend-mode:multiply}
+/* 6 稀有度框：金属 / 珐琅扫描纹理 */
+.card.rar-rare::before{opacity:.78;border-color:rgba(121,182,224,.85);
+  background:linear-gradient(150deg,rgba(60,120,175,.26),rgba(16,36,58,.34)),
+    url("art/metal.webp") center/cover no-repeat}
+.card.rar-elite::before{opacity:.78;border-color:rgba(227,187,98,.9);
+  background:linear-gradient(150deg,rgba(190,150,60,.28),rgba(60,40,14,.34)),
+    url("art/metal.webp") center/cover no-repeat}
+/* 1 指令牌插画恢复彩色（浅色蒙版保文字） */
+.card.isOrder .art{opacity:.74;
+  filter:saturate(1.46) contrast(1.04) brightness(1.16) sepia(.04)}
+.card.isOrder .art::after{content:"";position:absolute;inset:0;pointer-events:none;border-radius:2px;
+  background:linear-gradient(180deg,rgba(246,236,206,.05),rgba(246,236,206,.2))}
+/* 5 指令牌换真实电报单底 */
+.card.isOrder{background:linear-gradient(165deg,rgba(243,236,212,.6),rgba(203,185,143,.68)),
+  url("art/paper_telegram.webp") center/cover no-repeat}
+.card.isOrder .textbox{
+  background-image:repeating-linear-gradient(180deg,rgba(247,240,219,.93),rgba(247,240,219,.93) 15px,rgba(214,199,161,.5) 16px),
+    url("art/paper_telegram.webp");
+  background-size:auto,cover}
+/* 3 / 9 战场扫描雪地，三幕各一套 */
+#bg{background-image:url("art/bg_final.webp")}
+#fieldTex{position:absolute;inset:0;z-index:0;pointer-events:none;border-radius:6px;
+  background:url("art/field_winter.webp") center/cover no-repeat;
+  opacity:.34;filter:saturate(.92) contrast(1.04)}
+#fieldTex.season-2{background-image:url("art/field_autumn.webp");opacity:.4;filter:saturate(1.05) sepia(.08)}
+#fieldTex.season-3{background-image:url("art/field_spring.webp");opacity:.34}
+/* 7 封面重做 */
+#intro{background-image:linear-gradient(90deg,rgba(5,8,6,.9) 0%,rgba(5,8,6,.6) 45%,rgba(5,8,6,.32) 100%),
+  url("art/cover_final.jpg")}
+#intro::before{background-image:linear-gradient(90deg,rgba(5,8,6,.88) 0%,rgba(5,8,6,.48) 46%,rgba(5,8,6,.22) 100%),
+  url("art/cover_final.jpg");will-change:transform}
+/* 18 定稿封面下载入口 */
+#intro .coverDl{margin-top:2px;font-size:10px;letter-spacing:2px;color:#cfe2ea;
+  text-decoration:none;border-bottom:1px dotted rgba(207,226,234,.6);padding-bottom:2px}
+#intro .coverDl:hover{color:#fff3cf;border-bottom-color:#fff3cf}
+#intro .guideBtn2{border-color:rgba(159,208,232,.9);color:#e2f4fb;
+  background:rgba(120,190,225,.2)}
+#intro .guideBtn2:hover{background:rgba(120,190,225,.36);color:#fff}
+#intro .guideHint{font-size:10px;letter-spacing:1px;color:#a9c6d3}
+/* 10 真实雪晶粒子图集 */
+#seasonFx.season-1 i{width:12px;height:12px;background-color:transparent;box-shadow:none;
+  background-image:url("art/snowflake.webp");background-size:200% 200%;background-repeat:no-repeat}
+#seasonFx.season-1 i:nth-child(4n+1){background-position:0 0}
+#seasonFx.season-1 i:nth-child(4n+2){background-position:100% 0}
+#seasonFx.season-1 i:nth-child(4n+3){background-position:0 100%}
+#seasonFx.season-1 i:nth-child(4n){background-position:100% 100%}
+/* 14 HQ 三档光效叠真实光晕 / 冲击波图集 */
+#hqPulse::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background:url("art/glow_cold.webp") center/78% 78% no-repeat;
+  opacity:.5;mix-blend-mode:screen}
+#hqPulse.hurt::before{background-image:url("art/glow_warm.webp");opacity:.62}
+#hqPulse.lv2::before{opacity:.72}
+#hqPulse.lv3::before{opacity:.95;background-size:96% 96%}
+/* 15 阵亡雪尘 + 分镜旧纸 */
+.deathDust{width:13px;height:13px;box-shadow:none;
+  background:url("art/snowflake.webp") 0 0/200% 200% no-repeat}
+.deathGhost::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background:url("art/death_snow.webp") center/cover no-repeat;
+  opacity:.26;mix-blend-mode:screen}
+#actCut .cutBg{opacity:.92;filter:grayscale(.16) contrast(1.04) brightness(1.24)}
+#actCut .cutShade{background:
+  linear-gradient(90deg,rgba(4,9,13,.82),rgba(4,9,13,.3) 55%,rgba(4,9,13,.06)),
+  linear-gradient(0deg,rgba(4,9,13,.7),transparent 52%)}
+#actCut .cutShade::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:url("art/paper_telegram.webp") center/cover no-repeat;
+  opacity:.17;mix-blend-mode:soft-light}
+/* 家书集：旧纸底 + 更清晰的信纸对比 */
+#letters{background:linear-gradient(rgba(4,9,13,.86),rgba(4,9,13,.92)),
+  url("art/paper_telegram.webp") center/cover no-repeat}
+.letterswrap{background:rgba(9,17,23,.6);border:1px solid rgba(159,184,196,.16);
+  border-radius:5px;box-shadow:0 20px 70px rgba(0,0,0,.6)}
+.letter{border-left-color:rgba(210,190,145,.55);background:rgba(232,220,188,.055)}
+.letter .lb{color:#e0ece7}
+.letter .lt{color:#f0f4ee}
+/* 16 曳光弹 / 炮口焰贴片 */
+.tracer::after{content:"";position:absolute;right:-15px;top:-14px;width:32px;height:32px;
+  background:url("art/muzzle.webp") center/contain no-repeat;
+  opacity:.86;mix-blend-mode:screen;pointer-events:none}
+.tracer.impact::after{filter:hue-rotate(-24deg) brightness(1.28)}
+.tracer.back::after{background-image:url("art/glow_cold.webp");opacity:.7;filter:none}
+.muzzleFlash{position:absolute;width:38px;height:38px;z-index:63;pointer-events:none;
+  background:url("art/muzzle.webp") center/contain no-repeat;mix-blend-mode:screen;
+  animation:muzzlePop .4s ease-out forwards}
+@keyframes muzzlePop{0%{opacity:0;transform:scale(.35) rotate(-12deg)}
+  22%{opacity:1;transform:scale(1.15) rotate(4deg)}100%{opacity:0;transform:scale(1.5) rotate(12deg)}}
+/* 11 标题字体 / 12 电文与家书字体 */
+#intro h1{font-family:'HTitle','Microsoft YaHei','PingFang SC',sans-serif}
+#result h2{font-family:'HTitle','Microsoft YaHei',sans-serif}
+.logo{font-family:'HSerif','Microsoft YaHei',serif}
+#actIntro .aiName,#actCut .cutTitle,.letterswrap h3,.helpcard h3{
+  font-family:'HSerif','Microsoft YaHei',serif}
+#radio,#lineBox{font-family:'HSerif','Microsoft YaHei',serif}
+#introCaption,.letter .lb,.letter .lt,#cgLayer .cgFlavor,
+.cutText,.cutWire,#tooltip .tipflavor{font-family:'HHand','Microsoft YaHei',cursive}
+#introCaption,.letter .lb,.cutText,.cutWire{font-size:15px;letter-spacing:1px}
+#intro .epigraph{font-family:'HSerif','Microsoft YaHei',serif;
+  font-size:15px;letter-spacing:2px;color:#dbe9ef;font-style:italic}
+/* 13 全局三档字重 / 字距规范 */
+:root{--fw-l:400;--fw-m:600;--fw-h:800;--ls-l:.4px;--ls-m:2px;--ls-h:5px}
+body{letter-spacing:var(--ls-l)}
+.rail-h,.panel-title,.cap-tag,.mgTag,.aiNo,.cutNo,.letterswrap .lsub,
+#intro .letterhead,.aiSub,.cutSub{font-weight:var(--fw-m);letter-spacing:var(--ls-m)}
+.logrow,.lg,.letter .lb,.helpcard .hgrid,#boardTip{font-weight:var(--fw-l);letter-spacing:var(--ls-l)}
+.turnbadge,.tbtn,.dbtn,#endBtn{cursor:pointer}
+
+/* ===== 性能：页面不可见时暂停常驻动画，减少后台合成开销 ===== */
+#stage.paused #seasonFx i,#stage.paused .cgParticles i,#stage.paused #intro::before,
+#stage.paused #cgLayer .cgHint{animation-play-state:paused!important}
+#intro::before{backface-visibility:hidden}
+
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="bg"></div><div id="seasonTint" class="season-1"></div><div id="seasonFx" class="season-1"></div>
+  <div id="grain"></div><div id="vignette"></div>
+
+  <header id="topbar">
+    <div class="logo">三八线<small>THE 38TH PARALLEL · 1950</small></div>
+    <div class="turnbox">
+      <div class="turnbadge" id="roundNum">第 1 回合</div>
+      <div id="turnWho">你的回合</div>
+      <div id="frontStatus">前线：<b>无人控制</b></div>
+      <div id="talkStatus">谈判筹码 我方 <b>0</b> / 敌方 <b>0</b> · 先到 <span class="cap">10</span> 触发停战</div>
+    </div>
+    <div class="topright">
+      <button class="tbtn" id="soundBtn">♪ 音效 开</button>
+      <button class="tbtn" id="helpBtn">? 规则</button>
+      <button class="tbtn" id="restartBtn">↻ 重开</button>
+    </div>
+  </header>
+  <div id="actBar"></div>
+
+  <aside id="rail">
+    <div class="rail-h">战 斗 记 录</div>
+    <div id="log"></div>
+    <div class="legend">
+      <div class="rail-h">关 键 词</div>
+      <div class="lg"><em>急行军</em> 抵达当回合即可行动<br>
+      <em>坑道</em> 交火 / 还击 / 炮击均 -1<br>
+      <em>阵地</em> 敌军必须先攻击它<br>
+      <em>炮兵 / 空军</em> 越过前线、不受反击，但高攻低生命<br>
+      <em>待命中</em> 新单位下回合才能行动<br>
+      <em>行动费用</em> 移动或攻击都消耗行动点<br>
+      <em>补给断绝</em> 牌库抽空后每抽 1 张，指挥部按 1/2/3… 递增扣血<br>
+      <em>谈判筹码</em> 控制前线每回合 +1，先到 10 停战<br>
+      <em>协同</em> 左右相邻有己方单位时攻击 +1（交火、还击都算）<br>
+      <em>压制</em> 被压制的单位下个回合不能行动<br>
+      <em>全体伤害</em> 打敌方前线 + 纵深所有单位，不打指挥部<br>
+      <em>排炮覆盖</em> 只打敌方纵深一排<br>
+      <em>掩护</em> 我方占据前线，纵深单位受伤 -1<br>
+      <em>老兵</em> 坚守 3 回合，攻击与生命各 +1</div>
+    </div>
+  </aside>
+
+  <main id="board">
+    <div id="field">
+      <div id="fieldTex" class="season-1"></div>
+      <div class="mapmark" id="markA">长津湖 · 1950 冬</div>
+      <div class="mapmark" id="markB">上甘岭 / 铁原 · 前线</div>
+      <div class="mapmark" id="markC">N 40°29′  ·  E 127°13′</div>
+      <div class="rowband" id="bandE"></div><div class="rowband" id="bandF"></div><div class="rowband" id="bandS"></div>
+      <div class="rowlabel" id="labE">敌方纵深</div>
+      <div class="rowlabel" id="labF">前线</div>
+      <div class="rowlabel" id="labS">我方纵深</div>
+      <div class="frontflag" id="frontFlag">— 三八线 · 前线无人控制 —</div>
+      <div class="row" id="rowEnemy"></div>
+      <div class="row" id="rowFront"></div>
+      <div class="row" id="rowSelf"></div>
+    </div>
+    <div id="enemyPanel">
+      <div class="panel-title">敌 方 指 挥 部</div>
+      <div class="hqrow" id="enemyHQ" data-ref="hq-a">
+        <div class="hqmark us">美韩</div>
+        <div class="hqmeta">
+          <div class="hqname">美韩联合指挥部</div>
+          <div class="hpshell"><div class="hpfill" id="enemyHP" style="width:100%"></div><div class="hpnum" id="enemyHPNum">30 / 30</div></div>
+        </div>
+      </div>
+      <div class="hqstat"><span>牌库 <b id="enemyDeck">0</b></span><span>手牌 <b id="enemyHandN">0</b></span><span>行动点 <b id="enemyK">0</b></span></div>
+    </div>
+    <div id="enemyHandStack"></div>
+    <div id="enemyCount">敌方手牌</div>
+    <div id="boardTip"><b>战场电报</b><br>控制前线可直取敌方指挥部，并每回合积累 1 点谈判筹码；敌方占据前线时，步兵与装甲须先清除当面之敌。炮兵、空军不受此限。</div>
+    <div id="selfPanel">
+      <div class="panel-title">我 方 指 挥 部</div>
+      <div class="hqrow" id="selfHQ" data-ref="hq-p">
+        <div class="hqmark pva">中朝</div>
+        <div class="hqmeta">
+          <div class="hqname">志愿军联合指挥部</div>
+          <div class="hpshell"><div class="hpfill self" id="selfHP" style="width:100%"></div><div class="hpnum" id="selfHPNum">30 / 30</div></div>
+        </div>
+      </div>
+      <div class="hqstat"><span>牌库 <b id="selfDeck">0</b></span><span>弃牌 <b id="selfDiscard">0</b></span><span>生命 <b id="selfHqMax">30</b></span></div>
+    </div>
+  </main>
+
+  <section id="dock">
+    <div id="pile"><div class="cardback"></div><div class="plabel">牌库 <b id="pileN">0</b></div></div>
+    <div id="hand"></div>
+    <div id="ctrl">
+      <div id="deckInfo"><span>牌库 <b id="deckN">0</b></span><span>弃牌 <b id="discardN">0</b></span></div>
+      <div id="kredits"></div>
+      <div id="kCap">行 动 点 / ACTION</div>
+      <button id="endBtn">结 束 回 合</button>
+    </div>
+  </section>
+
+  <div id="tooltip"></div>
+  <div id="fxLayer" style="position:absolute;inset:0;z-index:60;pointer-events:none"></div>
+
+  <div class="overlay" id="intro">
+    <div class="introwrap">
+      <div class="letterhead">一九五〇年冬 · 长津湖以北</div>
+      <h1>三八线</h1>
+      <div class="sub">THE 38TH PARALLEL · 1950—1953</div>
+      <div class="epigraph">「信写到一半，风把纸吹湿了。等这仗打完，再寄。」</div>
+      <div class="rule">
+        <b>【一】行动点</b>每回合增长，用来部署、推进与发动攻击。<br>
+        <b>【二】前线</b>只容一方立足。夺取它，才能直取敌方指挥部。<br>
+        <b>【三】炮兵与空军</b>可越过前线远程打击，但不能占领它。<br>
+        <b>【四】终局</b>敌方指挥部 30 点生命归零，或控制前线累计 <b>10 点谈判筹码</b>，即可停战。
+      </div>
+      <div class="introOpts"><span>难 度</span>
+        <button class="dbtn on" data-diff="historic">史 实</button>
+        <button class="dbtn" data-diff="easy">轻 松</button>
+        <button class="dbtn hell" data-diff="hell">☠ 地 狱</button>
+        <button class="dbtn" id="continueBtn" style="display:none">继 续 战 役</button>
+      </div>
+      <button id="startBtn">进 入 战 场</button>
+      <div class="campEntry">
+        <button class="campBtn2" id="campStartBtn">⚑ 三 幕 战 役</button>
+        <button class="campBtn2 guideBtn2" id="guideStartBtn">? 新 手 引 导</button>
+        <div class="guideHint">随时重看三步教学 · 不跳过也会自动出现一次</div>
+        <a class="coverDl" href="art/封面定稿.png" download>↓ 下 载 定 稿 封 面</a>
+        <div class="campHint">每幕开局显示任务卡 · 战役中可随时点顶栏「⚑ 三幕战役」重看本幕任务</div>
+      </div>
+    </div>
+    <div class="credit">历史题材 · 人文视角 · 不使用旗帜与政治标识 / 卡面插画为 AI 生成 · 玩法致敬 KARDS（1939 Games）</div>
+  </div>
+
+  <div class="overlay" id="result">
+    <h2 id="resultTitle">胜 利</h2>
+    <div class="rstats">
+      <div>相持回合<b id="statRound">0</b></div>
+      <div>战线压力<b id="statDmg">0</b></div>
+      <div>击溃敌军<b id="statKill">0</b></div>
+    </div>
+    <div id="resultNote"></div>
+    <div class="rbtns"><button id="againBtn">再 战 一 局</button><button id="exportBtn">导 出 战 报</button></div>
+  </div>
+
+  <div class="overlay" id="help">
+    <div class="helpcard">
+      <h3>战 场 规 则</h3>
+      <div class="hgrid">
+        <div><b>1 · 回合</b><br>回合开始抽 1 张牌，行动点上限 +1（最多 12）并回满。开局可替换任意张起手牌（仅一次）；单位坚守 3 回合成为老兵。</div>
+        <div><b>2 · 部署</b><br>点击手牌中的单位，再点击我方纵深空位部署。新单位处于「待命中」，下回合才能行动（急行军除外）。</div>
+        <div><b>3 · 行动</b><br>点击己方单位查看高亮目标。推进前线或发起攻击都要消耗卡牌上的「行动费用」行动点，每单位每回合行动一次。</div>
+        <div><b>4 · 前线</b><br>前线（三八线）只有一方能控制。敌方控制时，步兵与装甲必须先攻击当面之敌；炮兵、空军可越过前线任意打击，且不受反击。</div>
+        <div><b>5 · 战斗</b><br>攻击方与防守方互相造成各自攻击力的伤害（远程不受反击）。左右相邻有己方单位时攻击 +1（协同）；我方占据前线时纵深单位受伤 -1（掩护）；坑道再 -1。阵地单位强制敌方优先攻击。协同对攻击与还击都生效；被「压制」的单位下个回合不能行动。</div>
+        <div><b>6 · 终局</b><br>指挥部 30 点生命归零即败；或每回合控制前线累计 1 点谈判筹码，先到 10 点者掌握停战主动权、直接获胜。牌库抽空后每次抽牌会受到递增的疲劳伤害。全体伤害指令打敌方所有单位、不伤指挥部；「排炮覆盖」只打纵深一排。</div>
+      </div>
+      <button class="close" id="closeHelp">明 白 了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+/* ============ 卡牌数据库 ============ */
+const TYPE = {
+  infantry:{label:'步兵',icon:'⚔',text:'地面单位 · 可推进前线',flavor:'「雪没过膝盖，谁也没停下。」'},
+  tank:{label:'装甲',icon:'▣',text:'装甲单位 · 可推进前线',flavor:'「履带冻住了，用开水浇。」'},
+  artillery:{label:'炮兵',icon:'✷',text:'远程 · 越过前线，不受反击 · 高攻低生命',flavor:'「炮弹不多，每一发都要算准。」'},
+  aircraft:{label:'空军',icon:'✈',text:'远程 · 越过前线，不受反击 · 高攻低生命',flavor:'「云层很低，只能贴着山脊飞。」'}
+};
+const NAT = {pva:{n:'志愿军',c:'PV'},kpa:{n:'人民军',c:'KP'},us:{n:'美军',c:'US'},rok:{n:'韩军',c:'RO'}};
+const KW = {blitz:'急行军',heavy:'坑道',guard:'阵地',suppress:'压制'};
+const KW_DESC = {
+  blitz:'抵达当回合即可行动，不受「待命中」限制。',
+  heavy:'坑道工事：交火、还击、炮击、点名时，每次受到的伤害 -1（最低为 0）。',
+  guard:'阵地：敌方单位必须优先攻击它，无法绕开。',
+  suppress:'被压制的单位下个回合不能移动或攻击，状态在该回合结束时解除。'
+};
+
+/* 战场态势 / 史实事件已移除，只保留季节推进与三幕战役 */
+/* ===== 15 三幕战役 ===== */
+const ACTS = [
+  {name:'第一幕 · 长津湖', sub:'一九五〇年冬 · 坚守', goal:'撑过 8 个回合', kind:'survive', target:8,
+   hqP:25, hqA:30, talkMax:10, startK:1, season:1},
+  {name:'第二幕 · 上甘岭', sub:'一九五二年秋 · 消耗', goal:'击溃 6 个敌方单位', kind:'kill', target:6,
+   hqP:30, hqA:34, talkMax:10, startK:2, season:2},
+  {name:'第三幕 · 板门店', sub:'一九五三年春 · 谈判', goal:'谈判筹码先到 8 点', kind:'talk', target:8,
+   hqP:35, hqA:35, talkMax:8, startK:3, season:3}
+];
+
+/* ===== 19 战役存档与难度档 ===== */
+/* 19 难度档：p/a 双方 HQ 修正、k 我方起始点、ai 敌方起始点补偿、hk 敌方每回合额外行动点、
+   fat 我方疲劳倍率、hand 敌方额外抽牌。地狱档靠资源与耐久持续压制，不改单位规则。 */
+const DIFFS={
+  historic:{name:'史实',p:0,a:0,k:0,ai:0,hk:0,fat:1,hand:0,tag:''},
+  easy:{name:'轻松',p:8,a:-5,k:1,ai:1,hk:0,fat:1,hand:0,tag:''},
+  hell:{name:'地狱',p:-10,a:12,k:0,ai:0,hk:2,fat:2,hand:1,tag:'☠ 地狱'}
+};
+function loadDiff(){try{const d=localStorage.getItem('kards38_diff');return DIFFS[d]?d:'historic'}catch(e){return 'historic'}}
+function saveDiff(d){try{localStorage.setItem('kards38_diff',d)}catch(e){}}
+function loadCamp(){try{return Math.min(3,Math.max(1,parseInt(localStorage.getItem('kards38_campaign'),10)||1))}catch(e){return 1}}
+function saveCamp(n){try{localStorage.setItem('kards38_campaign',n)}catch(e){}}
+const SEASON_NAMES = ['长津湖 · 1950 冬','上甘岭 · 1952 秋','板门店 · 1953 春'];
+function deckFor(side, act){
+  const base = (side==='p'?PLAYER_DECK:AI_DECK).map(x=>x.slice());
+  const add = (k,n)=>{const r=base.find(x=>x[0]===k);if(r)r[1]+=n;else base.push([k,n])};
+  if(side==='p'){
+    if(act===1){add('pva_rifle',2);add('pva_tunnel',1);add('kpa_rifle',1)}
+    if(act===2){add('pva_mortar',1);add('pva_aa',1);add('kpa_bm13',1)}
+    if(act===3){add('o_nightraid',1);add('o_tunnelsupply',1);add('o_friedflour',1)}
+  }else{
+    if(act===1){add('us_rifle',2);add('rok_rifle',1)}
+    if(act===2){add('us_155',1);add('us_marine',1)}
+    if(act===3){add('o_recon',1);add('o_prep',1)}
+  }
+  return base;
+}
+function opCost(u){return u.op||0}
+function seasonOf(){
+  if(G&&G.campaign)return ACTS[G.campaign.act-1].season;
+  return !G||G.round<=6?1:G.round<=14?2:3;
+}
+function whyBlocked(ref){
+  if(!G||!G.sel||G.sel.kind!=='unit'||G.aim.includes(ref))return '';
+  const u=findByRef(G.sel.ref).u;if(!u)return '';
+  const en=enemyOf(u.side);
+  if(u.acted)return '该单位本回合已行动';
+  if(u.summoning)return '新单位待命中，下回合才能行动';
+  if(G[u.side].k<opCost(u))return '行动点不足（需要 '+opCost(u)+' 点）';
+  if(ref.indexOf('unit-'+en+'-')!==0&&ref!=='hq-'+en)return '';
+  const q=findByRef(ref);
+  if(q.u&&q.u.side===u.side)return '不能攻击己方单位';
+  const guards=allUnits(en).filter(x=>x.u.kw.includes('guard'));
+  if(guards.length&&!guards.some(x=>x.ref===ref))
+    return '阵地单位「'+guards[0].u.name+'」必须先被清除';
+  if(!isRanged(u)&&G.frontOwner===en&&allUnits(en).some(x=>x.line==='f')&&
+     (ref.indexOf('unit-'+en+'-s-')===0||ref.indexOf('hq-')===0))
+    return '敌方控制前线，须先清除当面之敌';
+  return '当前不在可攻击目标内';
+}
+const EFFECT = {
+  draw2:{name:'抽取 2 张牌',target:null,cost:2,desc:'「后方的棉衣，还得等两场雪。」'},
+  supply:{name:'+1 行动点 · 抽 1 张',target:null,cost:2,desc:'「炒面袋再紧一紧，路还长。」'},
+  bolt:{name:'指定敌军 4 点伤害',target:'enemyUnit',cost:3,desc:'「观测所报：坐标已定。」'},
+  strike:{name:'敌方指挥部 4 点伤害',target:null,cost:4,desc:'「电报只有六个字：正面，压上去。」'},
+  barrage:{name:'敌方所有单位 2 点伤害',target:null,cost:3,desc:'「山顶的雪，一夜之间黑了。」不打指挥部。'},
+  barrage3:{name:'敌方所有单位 3 点伤害',target:null,cost:4,desc:'「炮弹按吨算，不按发算。」不打指挥部。'},
+  medal:{name:'己方单位 +2 / +1',target:'allyUnit',cost:1,desc:'「这封信，替我交给班里最年轻的那个。」'},
+  /* 4 单解 / 群解；2 压制 */
+  snipe:{name:'消灭 1 个敌方远程单位',target:'enemyRanged',cost:3,desc:'「把观测所的坐标，回传给他们自己。」'},
+  sweep:{name:'敌方纵深一排 2 点伤害 · 压制',target:null,cost:4,desc:'「一排一排地犁过去，别急着抬头。」只打纵深。'},
+  jam:{name:'敌方所有单位 1 点伤害 · 压制',target:null,cost:3,desc:'「电台里只剩杂音，谁也别动。」'}
+};
+/* ================= 13 部署台词：40 张卡各一句，以电台字幕浮出 ================= */
+const DEPLOY_LINES={
+  pva_rifle:'一排人，沿着雪线散开。',pva_infil:'绕过去，别惊动哨位。',
+  pva_tunnel:'山肚子里，还留着一盏灯。',pva_assault:'口令是：不点灯。',
+  pva_mortar:'炮位架好，先测一次风。',pva_aa:'天亮前，把网撑起来。',
+  pva_mig:'云缝里有一道白线，追上去。',kpa_rifle:'队伍沿公路两侧展开。',
+  kpa_t34:'履带冻住了，用开水浇。',kpa_bm13:'装填完毕，等坐标。',
+  o_nightraid:'夜袭令：轻装，少说话。',o_friedflour:'炒面袋再紧一紧，路还长。',
+  o_tunnelsupply:'坑道里分到一壶热水。',o_aafire:'防空火力：对空警戒，别停。',
+  us_rifle:'电台：步兵班已进入指定位置。',us_marine:'陆战一师电：阵地已接收。',
+  us_pershing:'装甲报告：路面结冰，减速前进。',us_sherman:'谢尔曼分队：链条已装，等候命令。',
+  us_155:'炮兵观测：标尺已修正。',us_f86:'航空兵：云层已散，进入航线。',
+  us_b29:'轰炸机群：按第二方案进入目标区。',rok_rifle:'联队电：已就位。',
+  rok_capital:'石头又码了一遍。',o_vanfleet:'弹药按吨算，不按发算。',
+  o_airinterdict:'封锁路段，反复侦察。',o_prep:'坐标不变，再来一轮。',
+  o_recon:'先把山脊拍清楚。',pva_sniper:'一枪之后，换个地方。',
+  pva_engineer:'再往里挖三十米。',kpa_guerrilla:'天亮前必须回来。',
+  kpa_su100:'雪太深，先让工兵探路。',pva_fieldgun:'拆开，抬上去，再装起来。',
+  pva_il10:'贴着山脊，别拉高。',o_wintercoat:'冬装先给最前面那几个班。',
+  us_ranger:'山脊在天亮前要到。',rok_mountain:'棱线上的工事再加固。',
+  us_m41:'路面全是冰，慢点开。',us_8inch:'重炮营：坐标不变，装填。',
+  us_f80:'云缝只有一分钟。',o_airsupport:'等地面把烟点起来。',
+  o_snipe:'观测所：那门炮，坐标回传。',o_sweep:'炮群：按排装填，依次覆盖。',
+  o_jam:'电台：全程遮断，不许抬头。'
+};
+function deployLine(c){
+  const txt=DEPLOY_LINES[c.key];if(!txt)return;
+  let el=document.getElementById('lineBox');
+  if(!el){el=document.createElement('div');el.id='lineBox';
+    const st=document.getElementById('stage');if(st)st.appendChild(el)}
+  if(!el)return;
+  const cn=c.nat==='pva'||c.nat==='kpa';
+  el.className=cn?'':'us';el.textContent=txt;void el.offsetWidth;el.classList.add('show');
+  clearTimeout(deployLine._t);
+  deployLine._t=setTimeout(()=>el.classList.remove('show'),2600);
+}
+
+const DB = {
+  pva_rifle:{name:'志愿军步兵班',nat:'pva',type:'infantry',cost:1,atk:1,def:2,op:1,art:9,kw:[],rar:'common',fl:'「一排人，一条雪路，一句话也不说。」'},
+  pva_infil:{name:'穿插部队',nat:'pva',type:'infantry',cost:2,atk:2,def:2,op:1,art:18,kw:['blitz'],rar:'common',fl:'「绕过去，别惊动他们的哨位。」'},
+  pva_tunnel:{name:'坑道守备',nat:'pva',type:'infantry',cost:2,atk:1,def:4,op:1,art:12,kw:['guard','heavy'],rar:'common',fl:'「山肚子里，还亮着一盏灯。」'},
+  pva_assault:{name:'夜间突击队',nat:'pva',type:'infantry',cost:3,atk:3,def:2,op:1,art:19,kw:['blitz'],rar:'rare',fl:'「口令是：不点灯。」'},
+  pva_mortar:{name:'82 毫米迫击炮',nat:'pva',type:'artillery',cost:3,atk:3,def:2,op:2,art:20,kw:[],rar:'common'},
+  pva_aa:{name:'高射炮阵地',nat:'pva',type:'artillery',cost:3,atk:3,def:3,op:2,art:21,kw:[],rar:'rare',fl:'「天亮前，把网撑起来。」'},
+  pva_mig:{name:'米格-15',nat:'pva',type:'aircraft',cost:4,atk:4,def:2,op:2,art:11,kw:[],rar:'rare',fl:'「云缝里有一道白线，追上去。」'},
+  kpa_rifle:{name:'人民军步兵联队',nat:'kpa',type:'infantry',cost:1,atk:1,def:2,op:1,art:22,kw:[],rar:'common'},
+  kpa_t34:{name:'T-34-85',nat:'kpa',type:'tank',cost:4,atk:4,def:4,op:2,art:10,kw:[],rar:'common'},
+  kpa_bm13:{name:'BM-13 火箭炮',nat:'kpa',type:'artillery',cost:5,atk:4,def:2,op:2,art:13,kw:[],rar:'rare'},
+  o_nightraid:{name:'夜袭',nat:'pva',kind:'order',effect:'supply',cost:2,art:8,text:'',rar:'rare'},
+  o_friedflour:{name:'炒面加步枪',nat:'pva',kind:'order',effect:'medal',cost:1,art:26,text:'',rar:'common'},
+  o_tunnelsupply:{name:'坑道补给',nat:'kpa',kind:'order',effect:'draw2',cost:2,art:3,text:'',rar:'common'},
+  o_aafire:{name:'防空火力',nat:'pva',kind:'order',effect:'barrage',cost:3,art:7,text:'',rar:'common'},
+
+  us_rifle:{name:'美军步兵班',nat:'us',type:'infantry',cost:1,atk:1,def:2,op:1,art:4,kw:[],rar:'common'},
+  us_marine:{name:'陆战一师',nat:'us',type:'infantry',cost:3,atk:3,def:2,op:2,art:23,kw:[],rar:'common'},
+  us_pershing:{name:'M26 潘兴',nat:'us',type:'tank',cost:5,atk:4,def:5,op:3,art:14,kw:['heavy'],rar:'elite'},
+  us_sherman:{name:'M4A3E8',nat:'us',type:'tank',cost:4,atk:3,def:5,op:2,art:5,kw:[],rar:'common'},
+  us_155:{name:'155 毫米榴弹炮',nat:'us',type:'artillery',cost:4,atk:3,def:3,op:2,art:16,kw:[],rar:'common'},
+  us_f86:{name:'F-86 佩刀',nat:'us',type:'aircraft',cost:5,atk:4,def:2,op:2,art:17,kw:[],rar:'rare'},
+  us_b29:{name:'B-29 轰炸机',nat:'us',type:'aircraft',cost:6,atk:3,def:4,op:3,art:15,kw:[],rar:'elite'},
+  rok_rifle:{name:'韩军步兵联队',nat:'rok',type:'infantry',cost:1,atk:1,def:2,op:1,art:24,kw:[],rar:'common'},
+  rok_capital:{name:'首都师',nat:'rok',type:'infantry',cost:2,atk:1,def:3,op:1,art:25,kw:['guard'],rar:'common'},
+  o_vanfleet:{name:'范弗里特弹药量',nat:'us',kind:'order',effect:'barrage3',cost:4,art:28,text:'',rar:'rare'},
+  o_airinterdict:{name:'空中绞杀',nat:'us',kind:'order',effect:'strike',cost:3,art:6,text:'',rar:'rare'},
+  o_prep:{name:'火力准备',nat:'us',kind:'order',effect:'bolt',cost:3,art:27,text:'',rar:'common'},
+  o_recon:{name:'空中侦察',nat:'us',kind:'order',effect:'supply',cost:1,art:2,text:'',rar:'common'},
+  /* --- 新增 13 张 --- */
+  pva_sniper:{name:'冷枪组',nat:'pva',type:'infantry',cost:1,atk:2,def:1,op:1,art:29,kw:['blitz'],rar:'common',fl:'「一枪之后，换个地方。」'},
+  pva_engineer:{name:'坑道工兵',nat:'pva',type:'infantry',cost:2,atk:1,def:4,op:1,art:30,kw:['heavy'],rar:'common',fl:'「再往里挖三十米。」'},
+  kpa_guerrilla:{name:'敌后游击队',nat:'kpa',type:'infantry',cost:2,atk:2,def:2,op:1,art:31,kw:['blitz'],rar:'rare',fl:'「天亮前必须回来。」'},
+  kpa_su100:{name:'SU-100 自行火炮',nat:'kpa',type:'tank',cost:4,atk:4,def:4,op:2,art:32,kw:['heavy'],rar:'elite',fl:'「雪太深，先让工兵探路。」'},
+  pva_fieldgun:{name:'山炮连',nat:'pva',type:'artillery',cost:3,atk:2,def:2,op:2,art:33,kw:[],rar:'common',fl:'「拆开，抬上去，再装起来。」'},
+  pva_il10:{name:'伊尔-10 强击机',nat:'pva',type:'aircraft',cost:4,atk:3,def:3,op:2,art:34,kw:[],rar:'rare',fl:'「贴着山脊，别拉高。」'},
+  o_wintercoat:{name:'冬装前送',nat:'pva',kind:'order',effect:'supply',cost:2,art:35,text:'',rar:'common'},
+  us_ranger:{name:'游骑兵连',nat:'us',type:'infantry',cost:3,atk:3,def:2,op:2,art:36,kw:['blitz'],rar:'rare',fl:'「电台说，山脊在天亮前要到。」'},
+  rok_mountain:{name:'山地团',nat:'rok',type:'infantry',cost:2,atk:2,def:3,op:1,art:37,kw:['guard'],rar:'common',fl:'「石头又码了一遍。」'},
+  us_m41:{name:'M41 轻坦克',nat:'us',type:'tank',cost:3,atk:3,def:3,op:2,art:38,kw:[],rar:'common',fl:'「链条装上，路面全是冰。」'},
+  us_8inch:{name:'8 英寸榴弹炮',nat:'us',type:'artillery',cost:5,atk:5,def:2,op:3,art:39,kw:['heavy'],rar:'elite',fl:'「坐标不变，再来一轮。」'},
+  us_f80:{name:'F-80 流星',nat:'us',type:'aircraft',cost:4,atk:3,def:2,op:2,art:40,kw:[],rar:'rare',fl:'「云缝只有一分钟。」'},
+  o_airsupport:{name:'近距离空中支援',nat:'us',kind:'order',effect:'barrage',cost:3,art:41,text:'',rar:'rare'},
+  /* 新增 3 张指令：反炮兵单解 / 纵深群解 / 全体压制 */
+  o_snipe:{name:'反炮兵射击',nat:'pva',kind:'order',effect:'snipe',cost:3,art:7,text:'',rar:'rare',fl:'「先把那门炮的位置记下来。」'},
+  o_sweep:{name:'排炮覆盖',nat:'kpa',kind:'order',effect:'sweep',cost:4,art:27,text:'',rar:'rare',fl:'「一排一排地犁过去。」'},
+  o_jam:{name:'火力遮断',nat:'us',kind:'order',effect:'jam',cost:3,art:41,text:'',rar:'rare',fl:'「整条线静一静。」'}
+};
+const PLAYER_DECK = [
+  ['pva_rifle',3],['pva_infil',3],['pva_tunnel',3],['pva_assault',1],['pva_mortar',2],
+  ['pva_aa',2],['pva_mig',2],['kpa_rifle',3],['kpa_t34',2],['kpa_bm13',1],
+  ['o_nightraid',2],['o_friedflour',2],['o_tunnelsupply',2],['o_aafire',2],
+  ['pva_sniper',2],['pva_engineer',2],['kpa_guerrilla',2],['kpa_su100',1],
+  ['pva_fieldgun',2],['pva_il10',1],['o_wintercoat',2],
+  ['o_snipe',1],['o_sweep',1]
+];
+const AI_DECK = [
+  ['us_rifle',4],['us_marine',3],['us_pershing',2],['us_sherman',3],['us_155',3],
+  ['us_f86',2],['us_b29',1],['rok_rifle',3],['rok_capital',3],
+  ['o_vanfleet',1],['o_airinterdict',1],['o_prep',2],['o_recon',2],
+  ['us_ranger',2],['rok_mountain',2],['us_m41',2],['us_8inch',1],
+  ['us_f80',2],['o_airsupport',1],['o_jam',1]
+];
+
+/* ============ 状态 ============ */
+let G, UID=0, audioCtx=null, muted=false, cgQueue=[], cgBusy=false, cgAfter=[];
+const sleep = ms => new Promise(r=>setTimeout(r,ms));
+const rnd = a => a[Math.floor(Math.random()*a.length)];
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function mkCard(key,side){
+  const d=DB[key];
+  return {uid:++UID,key,side,name:d.name,nat:d.nat,type:d.type||null,kind:d.kind||'unit',
+    cost:d.cost,atk:d.atk||0,def:d.def||0,op:d.op||0,art:d.art,kw:(d.kw||[]).slice(),
+    rar:d.rar||'common',effect:d.effect||null,acted:false,summoning:true,vet:false,turns:0};
+}
+function buildDeck(list){const a=[];list.forEach(([k,n])=>{for(let i=0;i<n;i++)a.push(mkCard(k,'p'))});return shuffle(a)}
+function newGame(){
+  const camp=G?G.campaign:null;
+  const A=camp?ACTS[camp.act-1]:null;
+  const diff=loadDiff(),D=DIFFS[diff]||DIFFS.historic;
+  const hp=Math.max(12,(A?A.hqP:30)+D.p), ha=Math.max(12,(A?A.hqA:30)+D.a),
+    k0=Math.max(1,(A?A.startK:1)+D.k), ka=k0+1-D.ai+(D.hk||0);
+  G={gen:(G?G.gen+1:1),round:1,side:'p',busy:false,lock:false,over:false,front:[null,null,null,null,null],frontOwner:null,
+    talks:{p:0,a:0},TALK_MAX:A?A.talkMax:10,endReason:'hq',undo:[],cgSeen:{},
+    campaign:camp,actWin:false,hqMax:{p:hp,a:ha},diff:diff,elegyThisGame:0,
+    sel:null,aim:[],drop:[],log:[],stats:{dmg:0,kill:0,lost:0},
+    p:{hq:hp,k:k0,maxK:k0,deck:buildDeck(A?deckFor('p',camp.act):PLAYER_DECK),hand:[],discard:[],support:[null,null,null,null,null],fatigue:0},
+    a:{hq:ha,k:ka,maxK:ka,deck:buildDeck(A?deckFor('a',camp.act):AI_DECK),hand:[],discard:[],support:[null,null,null,null,null],fatigue:0}
+  };
+  cgQueue.length=0;cgBusy=false;cgAfter.length=0;
+  const cgl=document.getElementById('cgLayer');if(cgl){cgl.classList.remove('show');cgl.innerHTML=''}
+  const fxl=document.getElementById('fxLayer');
+  if(fxl)fxl.querySelectorAll('.deathGhost,.deathDust').forEach(n=>n.remove());
+  const lbx=document.getElementById('lineBox');if(lbx)lbx.classList.remove('show');
+  const hpx=document.getElementById('hqPulse');
+  if(hpx)hpx.classList.remove('on','hurt','lv1','lv2','lv3');
+  // 敌方手牌归属修正
+  G.a.deck.forEach(c=>c.side='a');
+  draw('p',4); draw('a',5+(D.hand||0));
+  // 开局保底：第一回合只有 1 点行动点，保证手里至少有一张打得出去的低费单位牌
+  if(!G.p.hand.some(c=>c.kind==='unit'&&c.cost<=k0)){
+    const j=G.p.deck.findIndex(c=>c.kind==='unit'&&c.cost<=k0);
+    if(j>=0){
+      const swap=G.p.deck.splice(j,1)[0];swap.side='p';
+      const out=G.p.hand.pop();if(out)G.p.deck.push(out);
+      G.p.hand.push(swap);
+    }
+  }
+  if(camp)addLog('【战役】'+ACTS[camp.act-1].name+' · '+ACTS[camp.act-1].goal+'。','good');
+  else addLog('【战报】一九五〇年冬，部队越过鸭绿江。我方先手，敌方获 +1 行动点。','good');
+  if(diff==='hell')addLog('【地狱】我方指挥部 '+hp+' 点、敌方 '+ha+' 点；敌方每回合多 2 行动点、多抽 1 张牌，我方补给断绝伤害翻倍。','hit');
+  updateSeason();
+  render();
+  maybeStartMulligan();
+}
+const enemyOf = s => s==='p'?'a':'p';
+const sideName = s => s==='p'?'我方':'敌军';
+function addLog(t,cls=''){G.log.push({t,cls,r:G.round});if(G.log.length>60)G.log.shift()}
+
+/* ============ 抽牌 / 疲劳 ============ */
+function draw(side,n){
+  const S=G[side];
+  for(let i=0;i<n;i++){
+    if(S.deck.length===0){
+      S.fatigue++;
+      const dmg=S.fatigue*((side==='p'&&G.diff==='hell')?2:1);
+      S.hq-=dmg;
+      addLog(`【战报】${sideName(side)}补给断绝，指挥部生命 -<b>${dmg}</b>！`,'hit');
+      floatAt(`hq-${side}`,'-'+dmg);hqPulse(side,dmg);
+      checkOver();
+      continue;
+    }
+    const c=S.deck.pop();c.side=side;
+    if(S.hand.length>=9){S.discard.push(c);addLog(`${sideName(side)}手牌已满，${c.name} 被弃置。`)}
+    else S.hand.push(c);
+  }
+}
+
+/* ============ 单位查询 ============ */
+function getUnit(side,line,i){return line==='s'?G[side].support[i]:(G.front[i]&&G.front[i].side===side?G.front[i]:null)}
+function allUnits(side){
+  const r=[];
+  G[side].support.forEach((u,i)=>{if(u)r.push({u,ref:`unit-${side}-s-${i}`,line:'s',i})});
+  G.front.forEach((u,i)=>{if(u&&u.side===side)r.push({u,ref:`unit-${side}-f-${i}`,line:'f',i})});
+  return r;
+}
+function refreshFront(){const f=G.front.find(Boolean);G.frontOwner=f?f.side:null}
+function canAct(u){const S=G[u.side];
+  if(!u||u.acted||u.summoning)return false;
+  return S.k>=opCost(u)}
+function isRanged(u){return u.type==='artillery'||u.type==='aircraft'}
+function legalTargets(u){
+  const en=enemyOf(u.side), out=[];
+  const foes=allUnits(en);
+  const guards=foes.filter(x=>x.u.kw.includes('guard'));
+  const frontFoes=foes.filter(x=>x.line==='f');
+  // 移动：地面单位、在支援线、前线未被敌方控制
+  if(u.type==='infantry'||u.type==='tank'){
+    const inSupport=G[u.side].support.includes(u);
+    const blocked=G.frontOwner===en && frontFoes.length>0;
+    if(inSupport&&!blocked){
+      G.front.forEach((f,i)=>{if(!f)out.push({ref:`slot-f-${i}`,kind:'move'})});
+    }
+  }
+  // 攻击目标
+  let targets=[];
+  if(guards.length){targets=guards.map(x=>({ref:x.ref,kind:'unit'}))}
+  else if(isRanged(u)){
+    targets=foes.map(x=>({ref:x.ref,kind:'unit'}));
+    targets.push({ref:`hq-${en}`,kind:'hq'});
+  }else{
+    const blocked=G.frontOwner===en && frontFoes.length>0;
+    if(blocked){targets=frontFoes.map(x=>({ref:x.ref,kind:'unit'}))}
+    else{
+      targets=foes.filter(x=>x.line==='s').map(x=>({ref:x.ref,kind:'unit'}));
+      targets.push({ref:`hq-${en}`,kind:'hq'});
+    }
+  }
+  return out.concat(targets);
+}
+function findByRef(ref){
+  const q=ref.split('-');
+  if(q[0]==='unit'){
+    const side=q[1],line=q[2],i=+q[3];
+    return {side,line,i,u:getUnit(side,line,i)};
+  }
+  if(q[0]==='slot')return {slot:true,line:q[1],i:+q[2]};
+  if(q[0]==='hq')return {side:q[1],hq:true};
+  return {};
+}
+
+/* ============ 核心动作 ============ */
+function spend(side,n){G[side].k=Math.max(0,G[side].k-n)}
+function deploy(side,handIdx,slotIdx){
+  const S=G[side],c=S.hand[handIdx];
+  if(!c||c.kind!=='unit'||S.support[slotIdx]||S.k<c.cost)return false;
+  if(side==='p'&&!G.busy)pushUndo();
+  spend(side,c.cost);
+  c.acted=false;c.summoning=!c.kw.includes('blitz');
+  c.atk=DB[c.key].atk;c.def=DB[c.key].def;
+  S.support[slotIdx]=c;
+  S.hand.splice(handIdx,1);
+  addLog(`【部署】${sideName(side)} <b>${c.name}</b> 进入阵地（消耗 ${c.cost} 行动点）。`);
+  playCardCG(c);
+  afterCG(()=>deployLine(c));
+  const landRef=`unit-${side}-s-${slotIdx}`;
+  afterCG(()=>{                       // CG 还开着时先排队，关掉后再落地演出
+    sfx('deploy');pulse(landRef);snowTrail(landRef);
+    const el=document.querySelector('[data-ref="'+landRef+'"]');
+    if(el){el.classList.remove('landing');void el.offsetWidth;el.classList.add('landing');
+      setTimeout(()=>el.classList.remove('landing'),900)}
+  });
+  render();return true;
+}
+function applySuppress(u){if(!u)return;u.suppress=1;u.suppressShow=false}
+function resolveOrder(side,handIdx,targetRef){
+  const S=G[side],c=S.hand[handIdx],e=EFFECT[c.effect];
+  if(!c||c.kind!=='order'||S.k<c.cost)return false;
+  if(side==='p'&&!G.busy)pushUndo();
+  spend(side,c.cost);
+  const en=enemyOf(side);
+  S.hand.splice(handIdx,1);S.discard.push(c);
+  addLog(`【电令】${sideName(side)}发出 <b>${c.name}</b>。`);
+  playCardCG(c);
+  afterCG(()=>sfx('order'));
+  if(c.effect==='draw2')draw(side,2);
+  else if(c.effect==='supply'){S.k+=1;draw(side,1)}
+  else if(c.effect==='strike'){
+    G[en].hq-=4;addLog(`【战报】${en==='a'?'敌':'我'}方指挥部中弹，生命 -<b>4</b>。`,'hit');
+    afterCG(()=>{flashHQ(en,4);hqPulse(en,4);floatAt(`hq-${en}`,'-4');sfx('boom')});
+  }
+  else if(c.effect==='barrage'||c.effect==='barrage3'){
+    const n=c.effect==='barrage3'?3:2;const reds=[];
+    allUnits(en).forEach(x=>{
+      const r=hurtEx(x.u,n,x.ref);fxFloat(x.ref,'-'+r.dealt);
+      if(r.red)reds.push(x.u.name+' '+r.dealt+' 点（'+r.why.join('+')+' -'+r.red+'）');
+    });
+    addLog(`【炮击】敌方所有单位（前线 + 纵深）- <b>${n}</b>，指挥部不受影响。`+
+      (reds.length?'<i class="logred">减免：'+reds.join('、')+'</i>':''),'hit');
+    afterCG(()=>sfx('boom'));
+  }
+  /* 4 单解：只能点掉炮兵 / 空军 */
+  else if(c.effect==='snipe'){
+    const t=targetRef?findByRef(targetRef):{};
+    if(t.u&&isRanged(t.u)){
+      t.u.def=0;fxFloat(targetRef,'击 毁','heal');
+      addLog(`【点名】<b>${t.u.name}</b> 被反炮兵射击直接击毁。`,'hit');
+      afterCG(()=>sfx('boom'));
+    }
+  }
+  /* 4 群解 + 2 压制：一排 or 全体，命中者下回合不能行动 */
+  else if(c.effect==='sweep'||c.effect==='jam'){
+    const one=c.effect==='sweep',n=one?2:1;
+    let list=allUnits(en);
+    if(one)list=list.filter(x=>x.line==='s');
+    const reds=[];
+    list.forEach(x=>{
+      const r=hurtEx(x.u,n,x.ref);fxFloat(x.ref,'-'+r.dealt);applySuppress(x.u);
+      if(r.red)reds.push(x.u.name+' '+r.dealt+' 点（'+r.why.join('+')+' -'+r.red+'）');
+    });
+    addLog(`【${one?'排炮':'遮断'}】${one?'敌方纵深一排':'敌方所有单位'} ${list.length} 个目标 -<b>${n}</b>，全部被压制、下回合不能行动。`+
+      (reds.length?'<i class="logred">减免：'+reds.join('、')+'</i>':''),'hit');
+    afterCG(()=>sfx('boom'));
+  }
+  else if(c.effect==='bolt'){
+    const t=findByRef(targetRef);
+    if(t.u){
+      const r=hurtEx(t.u,4,targetRef);fxFloat(targetRef,'-'+r.dealt);
+      addLog(`【点名】<b>${t.u.name}</b> 受到 ${r.dealt} 点。`+redTag(r),'hit');
+      afterCG(()=>sfx('boom'));
+    }
+  }
+  else if(c.effect==='medal'){
+    const t=findByRef(targetRef);
+    if(t.u){t.u.atk+=2;t.u.def+=1;fxFloat(targetRef,'+2/+1','heal');afterCG(()=>sfx('buff'))}
+  }
+  cleanup();render();checkOver();return true;
+}
+function moveToFront(side,supIdx,frontIdx){
+  const S=G[side],u=S.support[supIdx];
+  if(!u||G.front[frontIdx]||!canAct(u))return false;
+  if(isRanged(u))return false;
+  if(G.frontOwner===enemyOf(side))return false;
+  if(side==='p'&&!G.busy)pushUndo();
+  spend(side,opCost(u));u.acted=true;
+  S.support[supIdx]=null;G.front[frontIdx]=u;refreshFront();flashFront();snowTrail(`unit-${side}-f-${frontIdx}`);
+  addLog(`【推进】${sideName(side)} <b>${u.name}</b> 抵达前线。`);
+  sfx('move');pulse(`unit-${side}-f-${frontIdx}`);render();return true;
+}
+
+/* ===== 3 老兵 / 4 协同与掩护 ===== */
+function flankBonus(u){
+  if(!G||!u)return 0;
+  const me=allUnits(u.side).find(x=>x.u===u);if(!me)return 0;
+  const row=me.line==='s'?G[u.side].support:G.front;
+  return [row[me.i-1],row[me.i+1]].some(x=>x&&x.side===u.side)?1:0;
+}
+function coverReduction(u,ref){
+  if(!G||!u||!ref||ref.indexOf('-s-')<0)return 0;
+  return (G.frontOwner===u.side&&G.front.some(Boolean))?1:0;
+}
+function ageUnits(side){
+  if(!G)return;
+  allUnits(side).forEach(x=>{
+    const u=x.u;if(!u||u.vet)return;
+    u.turns=(u.turns||0)+1;
+    if(u.turns>=3){u.vet=true;u.atk++;u.def++;
+      addLog(`【老兵】<b>${u.name}</b> 坚守三回合，攻击与生命各 +1。`,'good');
+      fxFloat(x.ref,'+1 / +1','heal');}
+  });
+}
+/* 坑道 / 掩护减伤统一在这里算，日志和飘字都用同一份结果，避免显示与实际不符 */
+function damageInfo(u,n,ref){
+  let d=n;const why=[];
+  if(u.kw.includes('heavy')&&d>0){d=Math.max(0,d-1);why.push('坑道')}
+  if(coverReduction(u,ref)&&d>0){d=Math.max(0,d-1);why.push('掩护')}
+  return {dealt:d,red:n-d,why};
+}
+function hurtEx(u,n,ref){const r=damageInfo(u,n,ref);u.def-=r.dealt;return r}
+function hurt(u,n,ref){return hurtEx(u,n,ref).dealt}
+function redTag(r){return r&&r.red?'<i class="logred">（'+r.why.join(' + ')+' 减伤 -'+r.red+'）</i>':''}
+function attack(attRef,tgtRef){
+  const gen=G.gen;
+  const a=findByRef(attRef);const u=a.u;
+  if(!u||!canAct(u))return false;
+  if(!legalTargets(u).some(t=>t.ref===tgtRef&&t.kind!=='move'))return false;
+  if(u.side==='p'&&!G.busy)pushUndo();
+  const en=enemyOf(u.side);spend(u.side,opCost(u));u.acted=true;G.lock=true;
+  const t=findByRef(tgtRef);
+  let tgtName='',back=0,dealt=0,hqHit=false;
+  if(t.hq){
+    hqHit=true;tgtName=(en==='a'?'敌方指挥部':'我方指挥部');
+    const power=u.atk+flankBonus(u);
+    G[en].hq-=power;if(u.side==='p')G.stats.dmg+=power;dealt=power;
+    hqPulse(en,power);flashHQ(en,power);
+    addLog(`【战报】<b>${u.name}</b> 直取${en==='a'?'敌':'我'}方指挥部，生命 -<b>${power}</b>！`+(flankBonus(u)?'（协同 +1）':''),'hit');
+  }else{
+    const d=t.u,wasAlive=d.def>0;tgtName=d.name;
+    const rh=hurtEx(d,u.atk+flankBonus(u),tgtRef);dealt=rh.dealt;
+    if(u.side==='p')G.stats.dmg+=dealt;
+    addLog(`【交火】<b>${u.name}</b> → <b>${d.name}</b>，${dealt} 点。`+(flankBonus(u)?'（协同 +1）':'')+redTag(rh));
+    if(!isRanged(u)&&wasAlive){
+      const rb=hurtEx(u,d.atk+flankBonus(d),attRef);back=rb.dealt;
+      addLog(`【还击】<b>${d.name}</b> 回敬 ${back} 点。`+(flankBonus(d)?'（协同 +1）':'')+redTag(rb));
+    }
+  }
+  playClash({attRef,tgtRef,attName:u.name,tgtName,attSide:u.side,hqSide:en,
+    dealt,back,hqHit,ranged:isRanged(u)});
+  renderHUD();
+  const dur=back>0?1000:780;
+  setTimeout(()=>{
+    if(!G||G.gen!==gen)return;
+    cleanup();render();checkOver();checkActEnd();if(!G.over&&G.side==='p')G.lock=false;
+  },dur);
+  return true;
+}
+function lostNote(){const eg=unlockElegy();
+  if(eg)addLog('<span style="color:#a9c3cf">【悼词】'+eg+' · 已收入家书集</span>')}
+function cleanup(){
+  ['p','a'].forEach(s=>{
+    G[s].support.forEach((u,i)=>{if(u&&u.def<=0){deathFx(`unit-${s}-s-${i}`,u);
+      G[s].support[i]=null;G[s].discard.push(u);
+      addLog(`【伤亡】<b>${u.name}</b> 撤出战斗。`,s==='a'?'good':'hit');
+      if(s==='a')G.stats.kill++;else{G.stats.lost++;lostNote()}sfx('die')}});
+  });
+  G.front.forEach((u,i)=>{if(u&&u.def<=0){deathFx(`unit-${u.side}-f-${i}`,u);
+    G.front[i]=null;G[u.side].discard.push(u);
+    addLog(`【伤亡】<b>${u.name}</b> 撤出战斗。`,u.side==='a'?'good':'hit');
+    if(u.side==='a')G.stats.kill++;else{G.stats.lost++;lostNote()}sfx('die')}});
+  refreshFront();
+}
+function showResult(win,reason){
+  const title=document.getElementById('resultTitle');
+  document.getElementById('againBtn').textContent='再 战 一 局';
+  title.textContent=reason==='talks'?(win?'停 战 协 定':'战 线 失 守'):(win?'胜 利':'失 败');
+  title.className=win?'':'lose';
+  document.getElementById('resultNote').innerHTML=reason==='talks'
+    ? (win?'【板门店电】谈判筹码已达十点，我方掌握停战主动权。<br>雪还没化，枪声先停了。'
+          :'【战报】敌方筹码先达十点，前线被迫后移。<br>这一夜，没能等到回信。')
+    : (win?'【战报】敌方指挥部生命归零，战线就此定格。<br>把没写完的那封信，寄出去吧。'
+          :'【战报】我方指挥部生命归零。<br>风雪还在，阵地已经安静了。');
+  document.getElementById('statRound').textContent=G.round;
+  document.getElementById('statDmg').textContent=G.stats.dmg;
+  document.getElementById('statKill').textContent=G.stats.kill;
+  unlockLetter(win,reason);
+  document.getElementById('result').classList.add('show');
+  sfx(win?'win':'lose');
+}
+function checkOver(){
+  if(G.over)return;
+  if(G.campaign){checkActEnd();return}
+  if(G.a.hq<=0||G.p.hq<=0){
+    G.over=true;G.busy=true;G.endReason='hq';
+    const win=G.a.hq<=0;
+    setTimeout(()=>showResult(win,'hq'),600);
+  }
+}
+function checkTalkEnd(){
+  if(G.over)return;
+  if(G.campaign){checkActEnd();return}
+  if(G.talks.p>=G.TALK_MAX||G.talks.a>=G.TALK_MAX){
+    G.over=true;G.busy=true;G.endReason='talks';
+    const win=G.talks.p>=G.TALK_MAX;
+    setTimeout(()=>showResult(win,'talks'),600);
+  }
+}
+function startTurn(side){
+  G.side=side;G.lock=false;const S=G[side];
+  if(side==='p'){updateSeason();checkActEnd();ageUnits(side)}
+  S.maxK=Math.min(12,S.maxK+1);S.k=S.maxK;
+  const wake=u=>{
+    if(!u)return;
+    const sup=u.suppress>0;
+    u.suppressShow=sup;if(sup)u.suppress--;
+    u.acted=sup;u.summoning=false;
+  };
+  S.support.forEach(wake);
+  G.front.forEach(u=>{if(u&&u.side===side)wake(u)});
+  draw(side,1+((side==='a'&&G.diff==='hell')?1:0));
+  addLog(`【战报】第 ${G.round} 回合 · ${sideName(side)}行动。`);
+  if(G.frontOwner===side){
+    G.talks[side]++;
+    addLog(`【谈判】${sideName(side)}控制前线，筹码 +1（${G.talks[side]}/${G.TALK_MAX}）。`,side==='p'?'good':'hit');
+  }
+  render();checkTalkEnd();
+}
+function endTurn(){
+  if(G.busy||G.over||G.side!=='p')return;
+  G.sel=null;G.aim=[];G.drop=[];G.undo=[];G.busy=true;G.lock=false;render();
+  aiTurn();
+}
+
+/* ============ AI ============ */
+/* 玩家没关掉 CG 之前，AI 一步都不往下走；同时等卡牌演出队列清空 */
+async function aiPause(ms,gen){
+  const live=()=>G&&G.gen===gen&&!G.over;
+  await sleep(ms);
+  const layer=document.getElementById('cgLayer');
+  let n=0;
+  while(cgBusy||cgQueue.length||cgAfter.length||(layer&&layer.classList.contains('show'))){
+    if(!live())return false;
+    await sleep(120);
+    if(++n>600)return false;          // 安全阀：极端情况下不把回合卡死
+  }
+  return live();
+}
+async function aiTurn(){
+  const gen=G.gen;const alive=()=>G.gen===gen&&!G.over;
+  if(!await aiPause(420,gen))return;
+  startTurn('a');
+  if(!await aiPause(480,gen))return;
+  const A=G.a;
+  // 1. 指令牌
+  for(let guard=0;guard<4&&alive();guard++){
+    let idx=-1,best=null;
+    A.hand.forEach((c,i)=>{
+      if(c.kind!=='order'||c.cost>A.k)return;
+      const e=EFFECT[c.effect];
+      if(e.target==='enemyUnit'&&allUnits('p').length===0)return;
+      if(e.target==='enemyRanged'&&!allUnits('p').some(x=>isRanged(x.u)))return;
+      if(e.target==='allyUnit'&&allUnits('a').length===0)return;
+      if(c.effect==='strike'&&G.p.hq>10&&A.k<8)return;
+      const score={strike:9,bolt:8,barrage3:8,snipe:8,barrage:7,sweep:7,jam:6,medal:6,supply:5,draw2:4}[c.effect];
+      if(!best||score>best.score){best={score};idx=i}
+    });
+    if(idx<0)break;
+    const c=A.hand[idx],e=EFFECT[c.effect];
+    let tgt=null;
+    if(e.target==='enemyUnit'){
+      const ts=allUnits('p').sort((x,y)=>(y.u.atk+y.u.def)-(x.u.atk+x.u.def));
+      tgt=ts[0].ref;
+    }else if(e.target==='enemyRanged'){
+      const ts=allUnits('p').filter(x=>isRanged(x.u)).sort((x,y)=>(y.u.atk+y.u.def)-(x.u.atk+x.u.def));
+      tgt=ts[0].ref;
+    }else if(e.target==='allyUnit'){
+      const ts=allUnits('a').sort((x,y)=>y.u.atk-x.u.atk);tgt=ts[0].ref;
+    }
+    enemyRadio('order',c.key);
+    resolveOrder('a',idx,tgt);
+    if(!await aiPause(430,gen))return;
+  }
+  // 2. 部署单位（先用高费）
+  for(let guard=0;guard<8&&alive();guard++){
+    const playable=A.hand.map((c,i)=>({c,i})).filter(x=>x.c.kind==='unit'&&x.c.cost<=A.k)
+      .sort((x,y)=>y.c.cost-x.c.cost);
+    if(!playable.length)break;
+    const slot=A.support.findIndex(x=>!x);
+    if(slot<0)break;
+    enemyRadio('deploy',playable[0].c.key);
+    deploy('a',playable[0].i,slot);
+    if(!await aiPause(400,gen))return;
+  }
+  // 3. 推进前线
+  for(const x of allUnits('a').slice()){
+    if(!alive())return;
+    if(!canAct(x.u)||x.line!=='s'||isRanged(x.u))continue;
+    if(G.frontOwner==='p'&&G.front.some(f=>f))continue;
+    const empty=G.front.findIndex(f=>!f);
+    if(empty<0)break;
+    const sup=x.i;
+    if(moveToFront('a',sup,empty)){if(!await aiPause(360,gen))return}
+  }
+  // 4. 攻击
+  for(let guard=0;guard<14&&alive();guard++){
+    const actors=allUnits('a').filter(x=>canAct(x.u));
+    if(!actors.length)break;
+    let done=false;
+    for(const act of actors){
+      const ts=legalTargets(act.u).filter(t=>t.kind!=='move');
+      if(!ts.length)continue;
+      let pick=null;
+      const kill=ts.find(t=>{const q=findByRef(t.ref);return q.u&&q.u.def>0&&q.u.def<=Math.max(0,act.u.atk-(q.u.kw.includes('heavy')?1:0))});
+      const hq=ts.find(t=>t.kind==='hq');
+      if(kill)pick=kill;
+      else if(hq&&(act.u.atk>=4||G.p.hq<=act.u.atk))pick=hq;
+      else if(hq)pick=hq;
+      else pick=ts[0];
+      if(pick){
+        enemyRadio('attack',act.u.key);
+        attack(act.ref,pick.ref);
+        if(!await aiPause(1080,gen))return;
+        done=true;break;
+      }
+    }
+    if(!done)break;
+  }
+  if(!await aiPause(380,gen))return;
+  // 回到玩家
+  G.round++;
+  G.busy=false;
+  startTurn('p');
+}
+
+/* ============ 渲染 ============ */
+function kwText(c){
+  const parts=[];
+  (c.kw||[]).forEach(k=>parts.push(KW[k]));
+  if(c.kind==='order')return `<em>${EFFECT[c.effect].name}</em><br>${EFFECT[c.effect].desc}`;
+  const t=[];
+  if(c.kw.length)t.push(`<em>${parts.join(' · ')}</em>`);
+  if(isRanged(c))t.push('远程 · 不受反击');
+  else t.push('可推进至前线');
+  return t.join('<br>');
+}
+function cardHTML(c,opt={}){
+  const d=DB[c.key]||c;
+  const nat=c.nat||'pva';
+  const art=`art/unit${c.art}.webp`;
+  const isOrder=c.kind==='order';
+  let overlay='';
+  if(opt.board&&c.summoning)overlay='<div class="tired"></div>';
+  else if(opt.board&&c.suppressShow)overlay='<div class="suppressStamp"></div>';
+  else if(opt.board&&c.acted)overlay='<div class="actedStamp"></div>';
+  if(opt.board&&c.vet)overlay+='<div class="vetBadge">★ 老兵</div>';
+  const stats=isOrder?`<div class="op" style="bottom:8px">指 令</div>`:
+    `<div class="atk">${c.atk}</div><div class="def">${c.def}</div><div class="op">行动 ${opCost(c)}</div>`;
+  return `<div class="card ${isOrder?'isOrder ':''}nat-${nat} rar-${c.rar} ${c.vet?'veteran ':''}${opt.extra||''}" ${opt.ref?`data-ref="${opt.ref}"`:''} ${opt.hi?`data-hi="${opt.hi}"`:''}>
+    <div class="cost">${c.cost}</div>
+    <div class="art" style="background-image:url('${art}')"><div class="artmask"></div></div>
+    <div class="artflag">${NAT[nat].c}</div>
+    <div class="typeicon">${isOrder?'✦':TYPE[c.type].icon}</div>
+    ${isOrder?'<div class="orderflag">电 令</div>':''}
+    <div class="namebar"><span class="cname">${c.name}</span></div><div class="rar"></div>
+    <div class="textbox">${kwText(c)}</div>
+    ${stats}${overlay}
+    ${opt.sel?'<div class="selGlow"></div>':''}
+  </div>`;
+}
+function renderBoard(){
+  const rows={rowEnemy:[],rowFront:[],rowSelf:[]};
+  const mk=(ref,u,cls,extra)=>{
+    const aim=G.aim.includes(ref),drop=G.drop.includes(ref);
+    const sel=G.sel&&G.sel.ref===ref;
+    const cls2=`slot ${u?'filled':'empty-hint'} ${cls} ${aim?'aim':''} ${drop?'droppable':''} ${sel?'selected':''}`;
+    return `<div class="${cls2}" data-ref="${ref}">${u?cardHTML(u,{board:true,ref,extra:extra||'',sel}):''}</div>`;
+  };
+  for(let i=0;i<5;i++){
+    const eu=G.a.support[i];
+    rows.rowEnemy.push(mk(`unit-a-s-${i}`,eu,'hostile'));
+  }
+  for(let i=0;i<5;i++){
+    const u=G.front[i];
+    const ref=u?`unit-${u.side}-f-${i}`:`slot-f-${i}`;
+    rows.rowFront.push(mk(ref,u,u&&u.side==='a'?'hostile':'friendly'));
+  }
+  for(let i=0;i<5;i++){
+    const u=G.p.support[i];
+    const ref=u?`unit-p-s-${i}`:`slot-s-${i}`;
+    rows.rowSelf.push(mk(ref,u,'friendly'));
+  }
+  ['rowEnemy','rowFront','rowSelf'].forEach(id=>document.getElementById(id).innerHTML=rows[id].join(''));
+  // HQ 高亮：指挥部本体与整块玩家面板同时标红
+  const hqA=G.aim.includes('hq-a'),hqP=G.aim.includes('hq-p');
+  document.getElementById('enemyHQ').classList.toggle('aim',hqA);
+  document.getElementById('selfHQ').classList.toggle('aim',hqP);
+  const ep=document.getElementById('enemyPanel'),sp=document.getElementById('selfPanel');
+  if(ep){ep.classList.toggle('aim',hqA);
+    ep.classList.toggle('targetable',hqA||G.aim.some(r=>r.indexOf('unit-a-')===0))}
+  if(sp){sp.classList.toggle('aim',hqP);
+    sp.classList.toggle('targetable',hqP||G.aim.some(r=>r.indexOf('unit-p-')===0))}
+  // 前线旗
+  const ff=document.getElementById('frontFlag');
+  if(G.frontOwner==='p'){ff.textContent='▲ 我方控制前线';ff.className='frontflag player'}
+  else if(G.frontOwner==='a'){ff.textContent='▼ 敌方控制前线';ff.className='frontflag enemy'}
+  else{ff.textContent='— 三八线 · 前线无人控制 —';ff.className='frontflag'}
+  document.getElementById('frontStatus').innerHTML='前线：<b>'+
+    (G.frontOwner==='p'?'我方控制':G.frontOwner==='a'?'敌方控制':'无人控制')+'</b>';
+}
+function renderHand(){
+  const h=document.getElementById('hand');
+  h.innerHTML=G.p.hand.map((c,i)=>{
+    const dis=G.side!=='p'||G.busy||G.over||c.cost>G.p.k;
+    const picked=G.sel&&G.sel.ref===`hand-${i}`;
+    return cardHTML(c,{ref:`hand-${i}`,hi:i,extra:`${dis?'disabled':''} ${picked?'picked':''}`,sel:picked});
+  }).join('');
+  const stack=document.getElementById('enemyHandStack');
+  stack.innerHTML=Array.from({length:Math.min(5,G.a.hand.length)}).map(()=>'<div class="cardback"></div>').join('');
+  document.getElementById('enemyCount').textContent='敌方手牌 '+G.a.hand.length+' 张';
+}
+function renderHUD(){
+  const set=(id,v)=>document.getElementById(id).textContent=v;
+  document.getElementById('roundNum').textContent='第 '+G.round+' 回合';
+  const who=document.getElementById('turnWho');
+  who.textContent=G.over?'战斗结束':G.side==='p'?'你的回合':'敌军行动中…';
+  who.className=G.side==='a'?'enemy':'';
+  const ph=Math.max(0,G.p.hq),ah=Math.max(0,G.a.hq);
+  const hpMax=G.hqMax?G.hqMax.p:30,haMax=G.hqMax?G.hqMax.a:30;
+  document.getElementById('selfHP').style.width=Math.min(100,ph/hpMax*100)+'%';
+  document.getElementById('enemyHP').style.width=Math.min(100,ah/haMax*100)+'%';
+  set('selfHPNum',ph+' / '+hpMax);set('enemyHPNum',ah+' / '+haMax);
+  const sh=document.getElementById('selfHqMax');if(sh)sh.textContent=hpMax;
+  set('deckN',G.p.deck.length);set('discardN',G.p.discard.length);set('pileN',G.p.deck.length);
+  set('selfDeck',G.p.deck.length);set('selfDiscard',G.p.discard.length);
+  set('enemyDeck',G.a.deck.length);set('enemyHandN',G.a.hand.length);set('enemyK',G.a.k);
+  const k=document.getElementById('kredits');
+  k.innerHTML=Array.from({length:Math.max(G.p.maxK,G.p.k)}).map((_,i)=>`<div class="kdot ${i<G.p.k?'':'off'}"></div>`).join('')+
+    `<span id="kNum">${G.p.k}</span>`;
+  document.getElementById('talkStatus').innerHTML='谈判筹码 我方 <b>'+G.talks.p+'</b> / 敌方 <b>'+G.talks.a+
+    '</b> · 先到 <span class="cap">'+G.TALK_MAX+'</span> 触发停战';
+  renderStatusBars();
+  document.getElementById('endBtn').disabled=G.side!=='p'||G.busy||G.over;
+  document.getElementById('endBtn').textContent=G.side==='p'?'结 束 回 合':'敌 军 行 动 中';
+  renderUndoBtn();
+}
+/* 战斗记录里的卡牌名也挂上 tips：只替换文本节点，不破坏 <b>/<span> 等标签 */
+const LOG_NAME_KEYS={};
+const LOG_NAME_RE=(()=>{
+  Object.keys(DB).forEach(k=>{LOG_NAME_KEYS[DB[k].name]=k});
+  const names=Object.keys(LOG_NAME_KEYS).sort((a,b)=>b.length-a.length)
+    .map(n=>n.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'));
+  return new RegExp(names.join('|'),'g');
+})();
+function linkLogCards(html){
+  return String(html).split(/(<[^>]*>)/g).map((seg,i)=>
+    i%2?seg:seg.replace(LOG_NAME_RE,
+      n=>'<span class="logcard" data-card-key="'+LOG_NAME_KEYS[n]+'">'+n+'</span>')).join('');
+}
+function cardFromKey(key){
+  const d=DB[key];if(!d)return null;
+  return {uid:0,key,side:'p',name:d.name,nat:d.nat,type:d.type||null,kind:d.kind||'unit',
+    cost:d.cost,atk:d.atk||0,def:d.def||0,op:d.op||0,art:d.art,kw:(d.kw||[]).slice(),
+    rar:d.rar||'common',effect:d.effect||null,vet:false,turns:0};
+}
+function renderLog(){
+  // 日志内容不变时跳过整段 innerHTML 重建（render 会被高频调用）
+  const last=G.log.length?G.log[G.log.length-1]:null;
+  const sig=G.log.length+'|'+(last?last.t+'|'+last.cls+'|'+last.r:'');
+  if(renderLog._sig===sig)return;
+  renderLog._sig=sig;
+  // 最新一条固定在顶部；条目超出高度时裁掉最旧的，而不是把最新战报挤出画面
+  document.getElementById('log').innerHTML=G.log.slice(-24).reverse().map(l=>
+    `<div class="logrow ${l.cls}"><span class="rnd">R${l.r}</span>${linkLogCards(l.t)}</div>`).join('');
+}
+function render(){renderBoard();renderHand();renderHUD();renderLog()}
+
+/* ============ 特效 / 音效 ============ */
+function anim(ref,cls){
+  const el=document.querySelector(`[data-ref="${ref}"]`);
+  if(el){el.classList.add(cls);setTimeout(()=>el.classList.remove(cls),420)}
+}
+function pulse(ref){setTimeout(()=>anim(ref,'pulse'),20)}
+function floatAt(ref,txt,cls=''){
+  const el=document.querySelector(`[data-ref="${ref}"]`);
+  if(!el)return;
+  const stage=document.getElementById('stage').getBoundingClientRect();
+  const r=el.getBoundingClientRect();
+  const s=stage.width/1600;
+  spawnFloat((r.left+r.width/2-stage.left)/s,(r.top+r.height/3-stage.top)/s,txt,cls);
+}
+
+/* ===== 16 合成电台音：电报滴答 / 炮击低频 / 电台底噪 ===== */
+function radioMorse(ctx,t){
+  const seq=[0,.10,.20,.40,.50,.70];
+  seq.forEach((d,i)=>{
+    const o=ctx.createOscillator(),g=ctx.createGain();
+    o.type='square';o.frequency.setValueAtTime(620,t+d);
+    g.gain.setValueAtTime(.0001,t+d);
+    g.gain.exponentialRampToValueAtTime(.028,t+d+.008);
+    g.gain.exponentialRampToValueAtTime(.0001,t+d+(i%3===2?.14:.055));
+    o.connect(g);g.connect(ctx.destination);o.start(t+d);o.stop(t+d+.16);
+  });
+}
+function radioNoise(ctx,t,dur,freq,vol,type){
+  const len=Math.max(1,Math.floor(ctx.sampleRate*dur));
+  const buf=ctx.createBuffer(1,len,ctx.sampleRate),ch=buf.getChannelData(0);
+  for(let i=0;i<len;i++)ch[i]=(Math.random()*2-1)*Math.pow(1-i/len,2);
+  const src=ctx.createBufferSource(),f=ctx.createBiquadFilter(),g=ctx.createGain();
+  src.buffer=buf;f.type=type;f.frequency.value=freq;g.gain.value=vol;
+  src.connect(f);f.connect(g);g.connect(ctx.destination);src.start(t);
+}
+
+/* ===== 17 真实录音：与合成音叠加；浏览器拒绝播放时自动静默回退 ===== */
+const REAL_SFX={click:['sfx/click.mp3',.13],deploy:['sfx/step.mp3',.22],move:['sfx/step.mp3',.2],
+  order:['sfx/radio.mp3',.16],attack:['sfx/boom.mp3',.28],boom:['sfx/boom.mp3',.34],
+  die:['sfx/boom.mp3',.22],buff:['sfx/radio.mp3',.14],win:['sfx/radio.mp3',.18],lose:['sfx/boom.mp3',.28]};
+let windAudio=null;
+const REAL_POOL={};
+function realSfx(kind){
+  const r=REAL_SFX[kind];
+  if(!r||typeof Audio==='undefined'||document.hidden)return;
+  try{
+    let pool=REAL_POOL[r[0]];
+    if(!pool)pool=REAL_POOL[r[0]]=Array.from({length:3},()=>{
+      const a=new Audio(r[0]);a.preload='auto';return a});
+    realSfx._i=((realSfx._i||0)+1)%pool.length;
+    const a=pool[realSfx._i];
+    a.volume=r[1];try{a.currentTime=0}catch(e){}
+    const p=a.play();if(p&&p.catch)p.catch(()=>{});
+  }catch(e){}
+}
+function startWind(){
+  if(muted||windAudio||typeof Audio==='undefined')return;
+  try{windAudio=new Audio('sfx/wind_snow.mp3');windAudio.loop=true;windAudio.volume=.055;
+    const p=windAudio.play();if(p&&p.catch)p.catch(()=>{})}catch(e){}
+}
+function syncWind(){
+  if(!windAudio)return;
+  try{if(muted)windAudio.pause();else{const p=windAudio.play();if(p&&p.catch)p.catch(()=>{})}}catch(e){}
+}
+function sfx(kind){
+  if(muted)return;
+  realSfx(kind);
+  try{
+    if(!audioCtx)audioCtx=new (window.AudioContext||window.webkitAudioContext)();
+    const ctx=audioCtx,t=ctx.currentTime;
+    const o=ctx.createOscillator(),g=ctx.createGain();
+    o.connect(g);g.connect(ctx.destination);
+    const P={click:[330,'square',.05,.07],deploy:[150,'triangle',.13,.16],move:[220,'sine',.08,.1],
+      order:[440,'sine',.1,.16],attack:[110,'sawtooth',.09,.12],boom:[62,'sawtooth',.15,.3],
+      die:[90,'triangle',.1,.24],buff:[660,'sine',.1,.2],win:[520,'sine',.2,.7],lose:[120,'sawtooth',.2,.7]};
+    const p=P[kind]||P.click;
+    o.type=p[1];o.frequency.setValueAtTime(p[0],t);
+    if(kind==='boom'||kind==='attack')o.frequency.exponentialRampToValueAtTime(p[0]*.45,t+p[3]);
+    if(kind==='win')o.frequency.exponentialRampToValueAtTime(780,t+.5);
+    g.gain.setValueAtTime(.0001,t);
+    g.gain.exponentialRampToValueAtTime(p[2],t+.015);
+    g.gain.exponentialRampToValueAtTime(.0001,t+p[3]);
+    o.start(t);o.stop(t+p[3]+.02);
+    if(kind==='order')radioMorse(ctx,t+.06);
+    else if(kind==='boom')radioNoise(ctx,t,.55,110,.16,'lowpass');
+    else if(kind==='deploy')radioNoise(ctx,t,.11,1800,.05,'bandpass');
+    else if(kind==='attack')radioNoise(ctx,t,.16,420,.07,'lowpass');
+  }catch(e){}
+}
+
+/* ============ 交互 ============ */
+function clearSel(){G.sel=null;G.aim=[];G.drop=[]}
+function selectHand(i){
+  const c=G.p.hand[i];if(!c)return;
+  if(G.sel&&G.sel.ref===`hand-${i}`){clearSel();render();return}
+  clearSel();
+  if(c.cost>G.p.k){render();return}
+  if(c.kind==='unit'){
+    G.sel={ref:`hand-${i}`,kind:'hand',i};
+    G.p.support.forEach((u,j)=>{if(!u)G.drop.push(`slot-s-${j}`)});
+  }else{
+    const e=EFFECT[c.effect];
+    if(e.target===null){resolveOrder('p',i,null);sfx('click');return}
+    G.sel={ref:`hand-${i}`,kind:'order',i};
+    const list=e.target==='enemyUnit'?allUnits('a')
+      :e.target==='enemyRanged'?allUnits('a').filter(x=>isRanged(x.u))
+      :allUnits('p');
+    list.forEach(x=>G.aim.push(x.ref));
+  }
+  render();sfx('click');
+}
+function selectUnit(ref){
+  const q=findByRef(ref);if(!q.u)return;
+  if(G.sel&&G.sel.ref===ref){clearSel();render();return}
+  clearSel();
+  if(q.u.side!=='p'||!canAct(q.u)){render();sfx('click');return}
+  G.sel={ref,kind:'unit'};
+  const ts=legalTargets(q.u);
+  G.aim=ts.filter(t=>t.kind!=='move').map(t=>t.ref);
+  G.drop=ts.filter(t=>t.kind==='move').map(t=>t.ref);
+  render();sfx('click');
+}
+function onClickRef(ref){
+  if(G.busy||G.lock||G.over||G.side!=='p')return;
+  if(ref.startsWith('hand-')){selectHand(+ref.split('-')[1]);return}
+  if(ref.startsWith('hq-')){
+    if(G.sel&&G.aim.includes(ref)){
+      if(G.sel.kind==='unit'){attack(G.sel.ref,ref);clearSel()}
+      else if(G.sel.kind==='order'){resolveOrder('p',G.sel.i,ref);clearSel();render()}
+    }
+    return;
+  }
+  const q=findByRef(ref);
+  // 目标点击
+  if(G.sel&&G.aim.includes(ref)){
+    if(G.sel.kind==='unit'){attack(G.sel.ref,ref);clearSel()}
+    else if(G.sel.kind==='order'){resolveOrder('p',G.sel.i,ref);clearSel();render()}
+    return;
+  }
+  if(G.sel&&G.sel.kind==='unit'&&ref.startsWith('slot-f-')&&G.drop.includes(ref)){
+    const src=findByRef(G.sel.ref);
+    moveToFront('p',src.i,+ref.split('-')[2]);clearSel();render();return;
+  }
+  if(G.sel&&G.sel.kind==='hand'&&ref.startsWith('slot-s-')&&G.drop.includes(ref)){
+    deploy('p',G.sel.i,+ref.split('-')[2]);clearSel();render();return;
+  }
+  if(q.u&&q.u.side==='p'){selectUnit(ref);return}
+  clearSel();render();
+}
+document.getElementById('stage').addEventListener('click',e=>{
+  if(window.suppressClick)return;
+  const el=e.target.closest('[data-ref]');
+  if(el){onClickRef(el.dataset.ref);return}
+  if(e.target.closest('.tbtn')||e.target.closest('#endBtn')||e.target.closest('#startBtn')||e.target.closest('#againBtn'))return;
+});
+document.getElementById('stage').addEventListener('contextmenu',e=>{e.preventDefault();clearSel();render()});
+/* 卡牌 tips：手牌 + 战场卡牌统一绑定，见文件末尾「12」段 */
+
+document.getElementById('endBtn').addEventListener('click',()=>{sfx('click');endTurn()});
+document.getElementById('helpBtn').addEventListener('click',()=>document.getElementById('help').classList.add('show'));
+document.getElementById('closeHelp').addEventListener('click',()=>document.getElementById('help').classList.remove('show'));
+document.getElementById('soundBtn').addEventListener('click',e=>{
+  muted=!muted;e.target.textContent=muted?'♪ 音效 关':'♪ 音效 开';syncWind();if(!muted)startWind();
+});
+document.getElementById('restartBtn').addEventListener('click',()=>{
+  document.getElementById('result').classList.remove('show');clearSel();newGame();sfx('click');
+});
+document.getElementById('againBtn').addEventListener('click',()=>{
+  document.getElementById('result').classList.remove('show');clearSel();
+  if(G&&G.campaign&&G.endReason==='act'){
+    if(G.actWin){
+      if(G.campaign.act<3){G.campaign.act++;newGame();showActIntro(G.campaign.act)}
+      else{G.campaign=null;newGame()}
+    }else{newGame();showActIntro(G.campaign.act)}
+  }else{if(G)G.campaign=null;newGame()}
+  sfx('click');
+});
+document.getElementById('startBtn').addEventListener('click',()=>{
+  sfx('deploy');startWind();
+  const i=document.getElementById('intro');
+  i.style.transition='opacity .6s';i.style.opacity='0';
+  setTimeout(()=>{i.style.display='none';stopIntro();if(G)G.campaign=null;newGame()},600);
+});
+function fit(){
+  const s=Math.min(window.innerWidth/1600,window.innerHeight/900);
+  document.getElementById('stage').style.transform=`translate(-50%,-50%) scale(${s})`;
+}
+window.addEventListener('resize',fit);fit();
+
+/* 静态预览模式：?demo=1 时直接进入一个典型中局，方便截图/演示，不影响正常对局 */
+if(new URLSearchParams(location.search).has('demo')){
+  document.getElementById('intro').style.display='none';
+  newGame();
+  G.p.maxK=G.p.k=12;G.a.maxK=G.a.k=12;
+  ['a','p'].forEach(s=>{
+    const S=G[s];
+    for(let n=0;n<7;n++){
+      const j=S.deck.findIndex(c=>c.kind==='unit');
+      if(j>=0)S.hand.push(S.deck.splice(j,1)[0]);
+    }
+    for(let n=0;n<5;n++){
+      const i=S.hand.findIndex(c=>c.kind==='unit'&&c.cost<=S.k);
+      const slot=S.support.findIndex(x=>!x);
+      if(i<0||slot<0)break;
+      deploy(s,i,slot);
+      const u=S.support[slot];if(u){u.summoning=false;u.acted=false}
+    }
+  });
+  G.a.k=8;
+  for(let n=0;n<2;n++){
+    const idx=G.a.support.findIndex(u=>u&&!isRanged(u));
+    if(idx>=0)moveToFront('a',idx,n);
+    G.a.support.forEach(u=>{if(u)u.acted=false});
+  }
+  G.front.forEach(u=>{if(u&&u.side==='a'){u.acted=false;u.summoning=false}});
+  G.a.k=4;G.p.k=5;G.p.maxK=7;
+  addLog('【战报】敌方占据前线，选择部队发起反击。','hit');
+  const actor=allUnits('p').find(x=>!isRanged(x.u));
+  if(actor)selectUnit(actor.ref);
+  render();
+}
+
+/* ================= 4 动态开场 ================= */
+const INTRO_LINES=[
+  ['第一夜 · 鸭绿江','「队伍过桥时没有灯，只有雪反光。」'],
+  ['第二日 · 长津湖','「气温零下三十度，棉衣还没发齐。」'],
+  ['第三夜 · 前线','「今夜的任务：越过雪线，接上阵地。」'],
+  ['未寄出','「信等打完这一仗再写，纸先揣着。」']
+];
+let introTimer=null,snowRAF=null,introLine=0;
+function startIntro(){
+  const intro=document.getElementById('intro');
+  if(!intro||intro.dataset.live||intro.style.display==='none')return;
+  intro.dataset.live='1';
+  intro.insertAdjacentHTML('afterbegin','<canvas id="snowCanvas" width="1600" height="900"></canvas><div id="introCaption"></div>');
+  const cap=document.getElementById('introCaption');
+  const showLine=()=>{
+    if(!document.getElementById('introCaption'))return;
+    const L=INTRO_LINES[introLine%INTRO_LINES.length];introLine++;
+    cap.classList.remove('show');
+    setTimeout(()=>{
+      if(!document.getElementById('introCaption'))return;
+      cap.innerHTML='<span class="cap-tag">'+L[0]+'</span>'+L[1];
+      cap.classList.add('show');
+    },240);
+  };
+  showLine();introTimer=setInterval(showLine,7000);
+  const cv=document.getElementById('snowCanvas');
+  const cx=cv&&cv.getContext?cv.getContext('2d'):null;
+  if(!cx)return;
+  const sprite=new Image();sprite.src='art/snowflake.webp';
+  const flakes=Array.from({length:72},()=>({x:Math.random()*1600,y:Math.random()*900,
+    r:Math.random()*2.1+.5,s:Math.random()*.7+.25,d:Math.random()*2-1,cell:(Math.random()*4)|0}));
+  const tick=()=>{
+    if(document.hidden){snowRAF=requestAnimationFrame(tick);return}
+    cx.clearRect(0,0,1600,900);
+    flakes.forEach(f=>{
+      f.y+=f.s;f.x+=f.d*.35+Math.sin(f.y/60)*.25;
+      if(f.y>900){f.y=-8;f.x=Math.random()*1600}
+      if(sprite.complete&&sprite.naturalWidth){
+        const sz=f.r*3.6;cx.globalAlpha=.5+f.r*.1;
+        cx.drawImage(sprite,(f.cell%2)*128,((f.cell>>1)&1)*128,128,128,
+          f.x-sz/2,f.y-sz/2,sz,sz);
+        cx.globalAlpha=1;
+      }else{
+        cx.fillStyle='rgba(226,240,248,.72)';
+        cx.beginPath();cx.arc(f.x,f.y,f.r,0,6.283);cx.fill();
+      }
+    });
+    snowRAF=requestAnimationFrame(tick);
+  };
+  tick();
+}
+function stopIntro(){
+  if(introTimer){clearInterval(introTimer);introTimer=null}
+  if(snowRAF){cancelAnimationFrame(snowRAF);snowRAF=null}
+}
+
+/* ================= 5 战场演出 ================= */
+/* 6 指挥部受击分轻 / 重 / 濒死三档：看伤害绝对值，也看剩余生命比例 */
+function hqLevel(side,dmg){
+  if(!G||!G.hqMax)return 1;
+  const cur=Math.max(0,G[side].hq),max=G.hqMax[side]||30,r=cur/max;
+  if(r<=.25||dmg>=5)return 3;
+  if(r<=.55||dmg>=3)return 2;
+  return 1;
+}
+function flashHQ(side,dmg){
+  const el=document.getElementById(side==='p'?'selfHQ':'enemyHQ');
+  if(!el)return;
+  const lv=hqLevel(side,dmg||1),cls=lv===3?'hq-hit3':lv===2?'hq-hit2':'hq-hit';
+  el.classList.remove('hq-hit','hq-hit2','hq-hit3');void el.offsetWidth;el.classList.add(cls);
+  setTimeout(()=>el.classList.remove(cls),lv===3?900:lv===2?700:520);
+}
+function hqPulse(side,dmg){
+  let el=document.getElementById('hqPulse');
+  if(!el){el=document.createElement('div');el.id='hqPulse';
+    const st=document.getElementById('stage');if(st)st.appendChild(el)}
+  if(!el)return;
+  const lv=hqLevel(side,dmg||1);
+  el.className=(side==='p'?'hurt ':'')+'lv'+lv;void el.offsetWidth;el.classList.add('on');
+  clearTimeout(hqPulse._t);
+  hqPulse._t=setTimeout(()=>el.classList.remove('on'),lv===3?1150:lv===2?860:700);
+}
+/* 7 单位撤出战斗：立绘转剪影后淡出，并撒一层雪尘 */
+function deathFx(ref,u){
+  const fx=document.getElementById('fxLayer'),el=document.querySelector('[data-ref="'+ref+'"]');
+  if(!fx||!el||!u)return;
+  const st=document.getElementById('stage').getBoundingClientRect(),k=st.width/1600||1;
+  const r=el.getBoundingClientRect();
+  const x=(r.left-st.left)/k,y=(r.top-st.top)/k,w=r.width/k,h=r.height/k;
+  const g=document.createElement('div');g.className='deathGhost';
+  g.style.cssText='left:'+x+'px;top:'+y+'px;width:'+w+'px;height:'+h+'px;'+
+    "background-image:url('art/unit"+u.art+".webp')";
+  fx.appendChild(g);
+  const dust=[];
+  for(let i=0;i<9;i++){
+    const d=document.createElement('div');d.className='deathDust';
+    d.style.left=(x+Math.random()*w)+'px';
+    d.style.top=(y+h*(.3+Math.random()*.4))+'px';
+    d.style.setProperty('--dx',((Math.random()-.5)*70).toFixed(0)+'px');
+    d.style.animationDelay=(Math.random()*.25).toFixed(2)+'s';
+    d.style.backgroundPosition=['0 0','100% 0','0 100%','100% 100%'][(Math.random()*4)|0];
+    fx.appendChild(d);dust.push(d);
+  }
+  setTimeout(()=>{g.remove();dust.forEach(n=>n.remove())},1200);
+}
+function flashFront(){
+  let el=document.getElementById('frontFlash');
+  if(!el){el=document.createElement('div');el.id='frontFlash';
+    const f=document.getElementById('field');if(f)f.appendChild(el)}
+  if(!el)return;el.classList.remove('on');void el.offsetWidth;el.classList.add('on');
+}
+function snowTrail(ref){
+  setTimeout(()=>{
+    const el=document.querySelector('[data-ref="'+ref+'"]');
+    if(!el)return;
+    const d=document.createElement('div');d.className='snowpuff';el.appendChild(d);
+    setTimeout(()=>d.remove(),720);
+  },40);
+}
+function tracer(aRef,bRef,variant){
+  const A=document.querySelector('[data-ref="'+aRef+'"]'),B=document.querySelector('[data-ref="'+bRef+'"]');
+  if(!A||!B)return;
+  const st=stageEl.getBoundingClientRect(),k=st.width/1600;
+  const ra=A.getBoundingClientRect(),rb=B.getBoundingClientRect();
+  const x1=(ra.left+ra.width/2-st.left)/k,y1=(ra.top+ra.height/2-st.top)/k;
+  const x2=(rb.left+rb.width/2-st.left)/k,y2=(rb.top+rb.height/2-st.top)/k;
+  const len=Math.hypot(x2-x1,y2-y1),ang=Math.atan2(y2-y1,x2-x1)*180/Math.PI;
+  const d=document.createElement('div');d.className='tracer'+(variant?' '+variant:'');
+  d.style.left=x1+'px';d.style.top=y1+'px';d.style.width=len+'px';d.style.transform='rotate('+ang+'deg)';
+  const fx=document.getElementById('fxLayer');
+  if(fx){fx.appendChild(d);
+    const m=document.createElement('div');m.className='muzzleFlash';
+    m.style.left=(x1-19)+'px';m.style.top=(y1-19)+'px';
+    fx.appendChild(m);setTimeout(()=>m.remove(),430);}
+  setTimeout(()=>d.remove(),320);
+}
+
+/* ================= 8 撤销 ================= */
+function pushUndo(){
+  if(!G||G.side!=='p'||G.busy||G.over)return;
+  try{
+    G.undo.push(JSON.stringify({p:G.p,a:G.a,front:G.front,frontOwner:G.frontOwner,
+      talks:G.talks,stats:G.stats,logs:G.log.length,round:G.round,gen:G.gen,cgSeen:G.cgSeen}));
+    if(G.undo.length>24)G.undo.shift();
+  }catch(e){}
+  renderUndoBtn();
+}
+function renderUndoBtn(){
+  const b=document.getElementById('undoBtn');if(!b)return;
+  const ok=!!(G&&G.side==='p'&&!G.busy&&!G.over&&G.undo&&G.undo.length);
+  b.disabled=!ok;b.classList.toggle('armed',ok);
+}
+function undo(){
+  if(!G||G.side!=='p'||G.busy||G.over||!G.undo.length)return;
+  try{
+    const sn=JSON.parse(G.undo.pop());
+    G.p=sn.p;G.a=sn.a;G.front=sn.front;G.frontOwner=sn.frontOwner;
+    G.talks=sn.talks;G.stats=sn.stats;G.log.length=Math.min(G.log.length,sn.logs);
+    G.round=sn.round;if(sn.cgSeen)G.cgSeen=sn.cgSeen;G.sel=null;G.aim=[];G.drop=[];G.lock=false;
+    addLog('【整备】撤回上一步行动。');
+    render();sfx('click');renderUndoBtn();
+  }catch(e){}
+}
+
+/* ================= 10 风味文本 / 家书集 ================= */
+const FLAVORS={
+  pva_rifle:'「一排人，一条雪路，谁也没说话。」',
+  pva_infil:'「绕过去，别惊动那盏灯。」',
+  pva_tunnel:'「山肚子里，还留着半截蜡烛。」',
+  pva_assault:'「口令是：不点灯。」',
+  pva_mortar:'「炮弹不多，先量好距离。」',
+  pva_aa:'「天亮前，把网撑起来。」',
+  pva_mig:'「云缝里有一道白线，追上去。」',
+  kpa_rifle:'「雪化了又冻，鞋底硬得像铁。」',
+  kpa_t34:'「履带冻住了，用开水浇。」',
+  kpa_bm13:'「齐射只有几秒，山谷亮了一整夜。」',
+  o_nightraid:'「今晚没有月亮，正好赶路。」',
+  o_friedflour:'「一把炒面一把雪，够了。」',
+  o_tunnelsupply:'「坑道里分到一壶热水。」',
+  o_aafire:'「听声音，先别看天。」',
+  us_rifle:'「电台说，天亮前要抵达山脊。」',
+  us_marine:'「冻土挖不动，工事只能堆石头。」',
+  us_pershing:'「引擎整夜没熄，怕再点不着。」',
+  us_sherman:'「路面结冰，车队拉开了距离。」',
+  us_155:'「炮弹按吨算，不按发算。」',
+  us_f86:'「云层很低，只能贴着山脊飞。」',
+  us_b29:'「编队过山时，影子盖住了整条谷。」',
+  rok_rifle:'「山那边的风，比这边更冷。」',
+  rok_capital:'「阵地上重新码了一遍石头。」',
+  o_vanfleet:'「弹药清单又加了一页。」',
+  o_airinterdict:'「桥断了，路还得走。」',
+  o_prep:'「观测所报：坐标已定。」',
+  o_recon:'「雾散了十分钟，拍到一张。」',
+
+  pva_sniper:'「一枪之后，换个地方。」',
+  pva_engineer:'「再往里挖三十米，人就暖了。」',
+  kpa_guerrilla:'「河面冻得住，脚印藏不住。」',
+  kpa_su100:'「履带压过雪壳，声音传得远。」',
+  pva_fieldgun:'「一门炮，八个人，一段山路。」',
+  pva_il10:'「云底太低，只能顺着谷走。」',
+  o_wintercoat:'「棉衣先给最前头那个班。」',
+  us_ranger:'「电台说，天亮前要抵达山脊。」',
+  rok_mountain:'「石头又码了一遍，风还是灌进来。」',
+  us_m41:'「链条装上，路面全是冰。」',
+  us_8inch:'「坐标不变，再来一轮。」',
+  us_f80:'「云缝只有一分钟。」',
+  o_airsupport:'「地面报了两次坐标，第三次才听清。」',
+  o_snipe:'「先把那门炮的位置记下来。」',
+  o_sweep:'「一排一排地犁过去，别急着抬头。」',
+  o_jam:'「电台里只剩杂音，谁也别动。」'
+};
+
+/* ===== 14 战史小注：中性的编制 / 装备 / 地形说明 ===== */
+const HISTORY={
+ pva_rifle:'轻步兵班是当时最常见的编制单位，夜行军与近战接敌较为普遍。',
+ pva_infil:'穿插与迂回是山地作战中常见的机动方式，依赖夜间与地形隐蔽。',
+ pva_tunnel:'坑道工事由山体掘进、交通壕与掩蔽部构成，主要用于防护炮火。',
+ pva_assault:'夜袭以短促突然的接敌为主，强调静默与班组协同。',
+ pva_mortar:'82 毫米迫击炮便于拆解驮运，适合山地伴随支援。',
+ pva_aa:'高射炮阵地多布设在交通线与渡口附近，用于对抗低空空袭。',
+ pva_mig:'米格-15 是 1950 年代初期投入使用的后掠翼喷气战斗机。',
+ kpa_rifle:'步兵联队为当时常见的团级编制，山地作战中常分散配置。',
+ kpa_t34:'T-34-85 为二战末期定型的苏制中型坦克，战后仍在多国服役。',
+ kpa_bm13:'BM-13 为多管火箭炮，齐射时间短、覆盖面积大。',
+ o_nightraid:'夜战在朝鲜战场较为常见，照明与通信条件限制了白昼式机动。',
+ o_friedflour:'炒面是炒熟的小麦粉，便于携带、无需生火，是常见野战口粮。',
+ o_tunnelsupply:'坑道内补给依赖人力搬运，弹药、饮水与药品优先。',
+ o_aafire:'野战防空以高射机枪与高射炮为主，多部署于纵队与桥梁附近。',
+ us_rifle:'步兵班通常配属步枪、自动步枪与轻机枪，依地形编组。',
+ us_marine:'陆战一师为美海军陆战队师级单位，1950 年冬曾在东线活动。',
+ us_pershing:'M26 潘兴为二战末期列装的重型坦克，战后逐步被改进型取代。',
+ us_sherman:'M4A3E8 是 M4 系列的改进型，采用水平螺旋弹簧悬挂。',
+ us_155:'155 毫米榴弹炮为师级支援火炮，射程与弹药投送量较大。',
+ us_f86:'F-86 佩刀为第一代后掠翼喷气战斗机，1950 年代投入使用。',
+ us_b29:'B-29 为二战时期设计的四发远程轰炸机，战后继续服役。',
+ rok_rifle:'山地步兵常依托棱线构筑阵地，补给依赖人力与驮运。',
+ rok_capital:'首都师为韩军师级单位，1950 年代初期在东线活动。',
+ o_vanfleet:'「范弗里特弹药量」指一段时间内高密度炮火消耗的作战方式。',
+ o_airinterdict:'空中封锁以切断铁路、公路与桥梁为目标，属于交通线作战。',
+ o_prep:'炮火准备指进攻前对预定区域实施的集中射击。',
+ o_recon:'航空侦察在云层低、能见度差的山地受限明显。',
+ pva_sniper:'冷枪作战以单兵或小哨组隐蔽潜伏、精确射击为主。',
+ pva_engineer:'工兵承担坑道掘进、道路抢修、布雷与排雷等任务。',
+ kpa_guerrilla:'敌后小分队多以侦察、袭扰与交通破坏为主要任务。',
+ kpa_su100:'SU-100 为二战末期定型的苏制自行火炮，装 100 毫米炮。',
+ pva_fieldgun:'山炮可拆解由骡马或人力驮运，适合无路山地。',
+ pva_il10:'伊尔-10 为二战末期定型的活塞式强击机，用于对地支援。',
+ o_wintercoat:'冬季被装（棉衣、棉帽、防寒鞋）是寒区作战的关键补给。',
+ us_ranger:'游骑兵为轻装步兵单位，常执行侦察、突袭与纵深渗透。',
+ rok_mountain:'山地阵地多以石块、沙袋与交通壕构筑，依托棱线配置火力。',
+ us_m41:'M41 为 1950 年代初列装的轻型坦克，装 76 毫米炮。',
+ us_8inch:'8 英寸（203 毫米）榴弹炮属军级重炮，用于远程火力支援。',
+ us_f80:'F-80 流星为美制早期喷气战斗机，亦用于对地攻击。',
+ o_airsupport:'近距离空中支援需与地面观测、无线电引导协同。',
+ o_snipe:'反炮兵射击以侦测敌方炮位并实施反击，是对付远程火力的专门手段。',
+ o_sweep:'排炮覆盖按纵深逐排射击，只覆盖一条战线上的目标。',
+ o_jam:'火力遮断以持续低强度射击限制敌方机动与观察，使其暂时无法行动。'
+};
+const LETTER_MAP={
+  lh_win:{t:'第一封 · 阵地安静之后',c:'击溃敌方指挥部获胜',b:'娘：\n雪停了，阵地这边也安静了。\n班里几个人凑在一盏灯下，谁也没提以后的事。\n等路通了，我把这封信寄出去。'},
+  lh_lose:{t:'第二封 · 没写完的一页',c:'指挥部失守落败',b:'妹：\n纸被风打湿了，字有点糊。\n这里的夜很长，我们把能带的都带上了。\n下回再写，别惦记。'},
+  lt_win:{t:'第三封 · 板门店来电',c:'靠谈判筹码停战获胜',b:'同志：\n今天不用再报坐标了。\n桌上那张地图，卷起来收好就行。\n回家路上，替我看看江边的雪。'},
+  lt_lose:{t:'第四封 · 后移的前线',c:'敌方先达成停战',b:'连长：\n阵地往后挪了三里，东西都还在。\n电台一直开着，没人先说话。\n等天亮，再清点一次。'},
+  fast_win:{t:'第五封 · 十天之内',c:'10 回合内取胜',b:'娘：\n没等到第二场雪，事情就办完了。\n班里都在收拾东西，反倒没人说话。\n我先替他们把信塞进挎包。'},
+  comeback:{t:'第六封 · 从雪里爬回来',c:'我方生命不高于 10 时取胜',b:'老班长：\n卫生员说我这封信得趁早写。\n山头还在，人也还在，就是名单短了一截。\n别告诉家里具体数字。'},
+  long_game:{t:'第七封 · 打到开春',c:'打满 20 回合以上',b:'妹：\n这边雪化过一回，又冻上了。\n日历撕到最后几页，的字还是那几个字。\n等路通了，一次性都寄给你。'},
+  flawless:{t:'第八封 · 一个都没少',c:'获胜且我方无单位撤出战斗',b:'连长：\n清点过了，一个都没少。\n有人把这句话在电台里报了三遍，值夜的都笑了。\n这封信我写得慢，想多留一会儿。'}
+};
+/* 14 阵亡悼词：己方单位撤出战斗时按序收录，白描、不渲染悲情；每局最多 3 条 */
+const ELEGY=[
+  '名单上划掉一个名字，铅笔头又钝了一点。',
+  '他的水壶还挂在掩体边，没人去取。',
+  '夜里点名，第三班少答了一声。',
+  '那封信没写完，夹在地图夹层里。',
+  '担架走过之后，雪面重新平了。',
+  '班里把那个位置留着，先没让人补。',
+  '电台照常呼叫，回应的少了半个班。',
+  '天亮清点，东西都还在，人没齐。'
+];
+function unlockElegy(){
+  if(!G||G.elegyThisGame>=3)return null;
+  let n=0;try{n=parseInt(localStorage.getItem('kards38_elegy'),10)||0}catch(e){}
+  if(n>=ELEGY.length)return null;
+  n++;G.elegyThisGame++;
+  try{localStorage.setItem('kards38_elegy',String(n))}catch(e){}
+  return ELEGY[n-1];
+}
+const LETTER_KEYS=['lh_win','lh_lose','lt_win','lt_lose','fast_win','comeback','long_game','flawless'];
+function unlockLetter(win,reason){
+  const base=reason==='talks'?(win?'lt_win':'lt_lose'):(win?'lh_win':'lh_lose');
+  const keys=[base];
+  if(win&&G.round<=10)keys.push('fast_win');
+  if(win&&G.p.hq<=10)keys.push('comeback');
+  if(G.round>=20)keys.push('long_game');
+  if(win&&G.stats.lost===0)keys.push('flawless');
+  let arr=[];
+  try{arr=JSON.parse(localStorage.getItem('kards38_letters')||'[]')}catch(e){}
+  const fresh=keys.filter(k=>LETTER_MAP[k]&&!arr.includes(k));
+  fresh.forEach(k=>arr.push(k));
+  if(fresh.length){try{localStorage.setItem('kards38_letters',JSON.stringify(arr))}catch(e){}}
+  const note=document.getElementById('resultNote');
+  if(!note)return;
+  const titles=keys.map(k=>LETTER_MAP[k].t);
+  note.innerHTML+='<div class="letterUnlock"><span>本次收录 '+(fresh.length?fresh.length+' 封新家书 · ':'家书集 · ')+
+    '</span><b>'+titles.join(' ／ ')+'</b><br><span class="luText">'+
+    LETTER_MAP[keys[0]].b.replace(/\n/g,'<br>')+'</span></div>';
+}
+function openLetters(){
+  const el=document.getElementById('letters');if(!el)return;
+  let arr=[];try{arr=JSON.parse(localStorage.getItem('kards38_letters')||'[]')}catch(e){}
+  const keys=LETTER_KEYS;
+  const html=keys.map(k=>{
+    const L=LETTER_MAP[k],unlocked=arr.includes(k);
+    return '<div class="letter '+(unlocked?'':'locked')+'"><div class="lt">'+
+      (unlocked?L.t:'未拆封 · 待收录')+'</div><div class="lb">'+
+      (unlocked?L.b:'收录条件：'+L.c).replace(/\n/g,'<br>')+'</div></div>';
+  }).join('');
+  let en=0;try{en=Math.min(ELEGY.length,parseInt(localStorage.getItem('kards38_elegy'),10)||0)}catch(e){}
+  const elegies='<div class="elegyHead">阵 亡 悼 词 · 共 '+ELEGY.length+' 条</div>'+
+    ELEGY.map((t,i)=>'<div class="letter '+(i<en?'':'locked')+'"><div class="lt">'+
+      (i<en?'悼词 · 第 '+(i+1)+' 条':'未拆封 · 待收录')+'</div><div class="lb">'+
+      (i<en?t:'收录条件：己方单位撤出战斗')+'</div></div>').join('');
+  document.getElementById('lettersBody').innerHTML=html+elegies+
+    '<div style="text-align:center;margin-top:18px"><button class="gbtn" id="lettersClose">合 上</button></div>';
+  el.classList.add('show');
+  document.getElementById('lettersClose').addEventListener('click',()=>el.classList.remove('show'));
+}
+
+/* ================= 11 敌方视角电文 ================= */
+const RADIO={
+  order:['第七师电：请求炮火覆盖，坐标已发。','观察所：正面发现运动，请求照明。',
+    '后勤：弹药按吨前送，今夜不停。','炮兵观测：标尺已修正，等候口令。',
+    '通信班：把这条直接送指挥所，别转译。','值班参谋：计划不变，按第二方案走。'],
+  deploy:['通报：新锐部队进入阵地。','前线电：装甲分队已展开。','电台：增援抵达，工事加固。',
+    '调度：第二批车队已过桥。','宪兵：路口清空，让装甲先走。','观测哨：对面山脊有新的火光。'],
+  attack:['指挥所：火力准备完毕，开始压制。','电台：前线当面，正在实施突击。','航空兵：目标区云层已散。',
+    '炮群：第一轮齐射，报告弹着点。','前沿：接触，重复，接触。','营部：不要恋战，打完就撤。']
+};
+const RADIO_CARD={
+  us_pershing:'装甲营：潘兴已抵前沿，冻土能承重。',
+  us_b29:'轰炸机群：编队过山，云层比预报薄。',
+  us_f86:'佩刀中队：米格在高处，别脱离僚机。',
+  us_marine:'陆战一师：路被封了，我们绕南边。',
+  us_155:'榴弹炮营：按吨算，不按发算。',
+  o_vanfleet:'弹药处：清单又加了一页，照发。',
+  o_airinterdict:'航空兵：桥断了，路还得走。',
+  rok_capital:'首都师：石头工事重新码了一遍。',
+  o_prep:'观测所：坐标已定，等第一发。',
+  o_recon:'侦察机：雾散了十分钟，拍到一张。',
+  o_jam:'火力遮断：整条线静一静，谁也别动。'
+};
+const RADIO_MOOD={
+  push:['（急电 · 战况有利）','（催办 · 速回）','（加急 · 立即执行）'],
+  urgent:['（求援 · 伤亡上报）','（急电 · 请求后撤许可）','（通信不稳 · 重复一次）'],
+  calm:['（例行通报）','（抄送 · 存档）','（无补充）']
+};
+let radioLast=0;
+function enemyRadio(kind,key){
+  if(!G||G.over)return;
+  const now=Date.now();if(now-radioLast<1600)return;radioLast=now;
+  const mood=G.p.hq<=12?'push':G.a.hq<=12?'urgent':'calm';
+  const spec=key&&RADIO_CARD[key];
+  const txt=spec||rnd(RADIO[kind]||RADIO.deploy);
+  const tail=spec?'':rnd(RADIO_MOOD[mood]);
+  const r=document.getElementById('radio');
+  if(r){
+    r.textContent=txt+tail;r.className='mood-'+mood;void r.offsetWidth;r.classList.add('show');
+    clearTimeout(enemyRadio._t);
+    enemyRadio._t=setTimeout(()=>r.classList.remove('show'),2600);
+  }
+  addLog('<span style="color:#d8a894">【敌台】'+txt+tail+'</span>');
+}
+
+/* ================= 7 拖拽出牌与目标连线 ================= */
+const stageEl=document.getElementById('stage');
+window.suppressClick=false;
+let dragState=null;
+function stageXY(cx,cy){const r=stageEl.getBoundingClientRect(),k=r.width/1600;
+  return {x:(cx-r.left)/k,y:(cy-r.top)/k}}
+function centerOf(ref){
+  const el=document.querySelector('[data-ref="'+ref+'"]');if(!el)return null;
+  const r=el.getBoundingClientRect(),st=stageEl.getBoundingClientRect(),k=st.width/1600;
+  return {x:(r.left+r.width/2-st.left)/k,y:(r.top+r.height/2-st.top)/k};
+}
+stageEl.insertAdjacentHTML('beforeend',
+  '<svg id="linkLayer" viewBox="0 0 1600 900" preserveAspectRatio="none">'+
+  '<defs><marker id="arrowHead" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">'+
+  '<path d="M0,0 L8,3 L0,6 Z" fill="#e8cf92"/></marker></defs>'+
+  '<path id="linkPath" marker-end="url(#arrowHead)"></path></svg>'+
+  '<div id="linkLabel"></div>');
+function beginDrag(ref){
+  clearSel();
+  let label='';
+  if(ref.startsWith('hand-')){
+    const c=G.p.hand[+ref.split('-')[1]];if(!c)return;
+    label=c.name;selectHand(+ref.split('-')[1]);
+  }else{
+    const q=findByRef(ref);if(!q.u)return;
+    label=q.u.name;selectUnit(ref);
+  }
+  const g=document.createElement('div');g.id='dragGhost';g.textContent=label;
+  stageEl.appendChild(g);
+}
+stageEl.addEventListener('pointerdown',e=>{
+  if(!G||G.busy||G.lock||G.over||G.side!=='p')return;
+  if(e.target.closest('#guide')||e.target.closest('.overlay'))return;
+  const card=e.target.closest('.card');if(!card||!card.dataset.ref)return;
+  const ref=card.dataset.ref;
+  if(!(ref.startsWith('hand-')||ref.startsWith('unit-p-')))return;
+  if(ref.startsWith('hand-')){
+    const c=G.p.hand[+ref.split('-')[1]];
+    if(c&&c.kind==='order'&&EFFECT[c.effect].target===null)return;
+  }
+  dragState={ref,x:e.clientX,y:e.clientY,moved:false};
+});
+const dragMove=throttleRAF(e=>{
+  if(!dragState)return;
+  if(!dragState.moved&&Math.hypot(e.clientX-dragState.x,e.clientY-dragState.y)>9){
+    dragState.moved=true;beginDrag(dragState.ref);
+  }
+  if(dragState.moved){
+    const p=stageXY(e.clientX,e.clientY),s=centerOf(dragState.ref)||{x:p.x,y:p.y};
+    const path=document.getElementById('linkPath');
+    if(path){const mx=(s.x+p.x)/2,my=Math.min(s.y,p.y)-46;
+      path.setAttribute('d','M'+s.x+','+s.y+' Q'+mx+','+my+' '+p.x+','+p.y)}
+    const g=document.getElementById('dragGhost');
+    if(g){g.style.left=(p.x+14)+'px';g.style.top=(p.y+14)+'px'}
+    /* 10 连线旁直接给出预计伤害与反击结果 */
+    const lbl=document.getElementById('linkLabel');
+    if(lbl){
+      const hovered=document.elementFromPoint(e.clientX,e.clientY);
+      const tEl=hovered&&hovered.closest?hovered.closest('[data-ref]'):null;
+      const tref=tEl?tEl.dataset.ref:null;
+      let txt='';
+      if(G&&G.sel&&tref&&G.aim.includes(tref)){
+        if(G.sel.kind==='unit')txt=strikeShort(G.sel.ref,tref);
+        else if(G.sel.kind==='order'){
+          const oc=G.p.hand[G.sel.i];if(oc)txt='指定目标 · '+EFFECT[oc.effect].name;
+        }
+      }
+      if(txt){lbl.textContent=txt;lbl.style.display='block';
+        lbl.style.left=Math.min(1380,p.x+18)+'px';
+        lbl.style.top=Math.max(8,Math.min(848,p.y-42))+'px'}
+      else lbl.style.display='none';
+    }
+  }
+});
+document.addEventListener('pointermove',e=>{
+  if(!dragState)return;
+  if(dragState.moved)e.preventDefault();
+  dragMove(e);
+});
+document.addEventListener('pointerup',e=>{
+  if(!dragState)return;
+  const d=dragState;dragState=null;
+  const path=document.getElementById('linkPath');if(path)path.setAttribute('d','');
+  const lbl=document.getElementById('linkLabel');if(lbl)lbl.style.display='none';
+  const g=document.getElementById('dragGhost');if(g)g.remove();
+  if(!d.moved)return;
+  window.suppressClick=true;setTimeout(()=>window.suppressClick=false,90);
+  const el=document.elementFromPoint(e.clientX,e.clientY);
+  const tgt=el&&el.closest('[data-ref]');
+  if(tgt&&!G.busy&&!G.over&&G.side==='p'){
+    clearSel();onClickRef(d.ref);onClickRef(tgt.dataset.ref);
+  }else{clearSel();render()}
+});
+
+/* 10 连线预告用的短句，与伤害预览同一套公式 */
+function strikeShort(attRef,tgtRef){
+  if(!G)return '';
+  const a=findByRef(attRef),u=a.u;if(!u)return '';
+  const t=findByRef(tgtRef),power=u.atk+flankBonus(u);
+  if(t.hq)return '直取指挥部 -'+power+' 点 · 不还击';
+  if(!t.u)return '';
+  const d=t.u,red=(d.kw.includes('heavy')?1:0)+coverReduction(d,tgtRef);
+  const dealt=Math.max(0,power-red);
+  const back=isRanged(u)?0:Math.max(0,d.atk+flankBonus(d)
+    -(u.kw.includes('heavy')?1:0)-coverReduction(u,attRef));
+  return '预计 '+dealt+' 点'+(back?' · 还击 '+back+' 点':' · 不受反击')
+    +(dealt>=d.def?' · 击毁':'');
+}
+/* 高频指针事件合并到每帧一次；内容不变时不写 innerHTML */
+function throttleRAF(fn){
+  let last=null,raf=0,tid=0;
+  const run=()=>{
+    if(raf){cancelAnimationFrame(raf);raf=0}
+    if(tid){clearTimeout(tid);tid=0}
+    if(last){const e=last;last=null;fn(e)}
+  };
+  return function(e){
+    last=e;
+    if(raf||tid)return;
+    raf=requestAnimationFrame(run);
+    tid=setTimeout(run,34);   // 低帧率 / 后台限速时仍能响应
+  };
+}
+/* ================= 8 伤害预览 ================= */
+const previewTip=document.createElement('div');previewTip.id='previewTip';stageEl.appendChild(previewTip);
+stageEl.addEventListener('mousemove',throttleRAF(e=>{
+  if(!G||!G.sel||G.busy||G.over||G.side!=='p'){previewTip.style.display='none';return}
+  const el=e.target.closest('[data-ref]'),ref=el&&el.dataset.ref;
+  if(!ref||!G.aim.includes(ref)){previewTip.style.display='none';return}
+  let html='';
+  if(G.sel.kind==='unit'){
+    const q=findByRef(G.sel.ref),u=q.u;
+    if(!u){previewTip.style.display='none';return}
+    const t=findByRef(ref),power=u.atk+flankBonus(u);
+    const guards=allUnits(enemyOf(u.side)).filter(x=>x.u.kw.includes('guard'));
+    const notes=[];
+    if(flankBonus(u))notes.push('协同 <b>+1</b>');
+    if(t.hq){
+      html='<b>直取敌方指挥部</b><br>造成 <b>'+power+'</b> 点 · 指挥部不还击'+
+        (notes.length?'<br><span class="pvnote">'+notes.join(' · ')+'</span>':'')+
+        (guards.length?'<div class="pvwarn">⚠ 阵地单位须优先清除</div>':'')+
+        '<br>结果：指挥部剩余 '+Math.max(0,G[enemyOf(u.side)].hq-power)+' 点生命';
+    }else if(t.u){
+      const d=t.u,red=(d.kw.includes('heavy')?1:0)+coverReduction(d,ref);
+      const dealt=Math.max(0,power-red);
+      const backPower=isRanged(u)?0:d.atk+flankBonus(d);
+      const back=Math.max(0,backPower-(u.kw.includes('heavy')?1:0)-coverReduction(u,G.sel.ref));
+      if(red)notes.push('防护 <b>-'+red+'</b>');
+      html='<b>'+u.name+'</b> → <b>'+d.name+'</b><br>造成 <b>'+dealt+'</b> 点'+
+        (back?' · 反击 <b>'+back+'</b> 点':' · 不受反击')+
+        (notes.length?'<br><span class="pvnote">'+notes.join(' · ')+'</span>':'')+
+        (guards.length&&!d.kw.includes('guard')?'<div class="pvwarn">⚠ 阵地单位「'+guards[0].u.name+'」须优先清除</div>':'')+
+        '<br>结果：'+(dealt>=d.def?'<b>敌方被击毁</b>':'敌方存活 '+(d.def-dealt)+' 点')+
+        (back>=u.def?' · <b>我方被击毁</b>':'')+
+        '<br>预计消耗行动点 <b>'+opCost(u)+'</b>';
+    }
+  }else if(G.sel.kind==='order'){
+    const c=G.p.hand[G.sel.i];
+    if(c)html='<b>'+c.name+'</b><br>'+EFFECT[c.effect].name;
+    else{previewTip.style.display='none';return}
+  }
+  if(!html){previewTip.style.display='none';return}
+  const p=stageXY(e.clientX,e.clientY);
+  if(html!==previewTip._last){previewTip.innerHTML=html;previewTip._last=html}
+  previewTip.style.display='block';
+  previewTip.style.left=Math.min(1370,p.x+18)+'px';
+  previewTip.style.top=Math.min(760,p.y+18)+'px';
+}));
+
+/* ================= 9 首局引导 ================= */
+const GUIDE_STEPS=[
+ {sel:'#hand',t:'一 · 行动点与手牌',d:'每回合行动点增长。点一张手牌，再点我方纵深空位即可部署；也可以直接把卡牌拖过去。'},
+ {sel:'#rowSelf',t:'二 · 部署与行动',d:'新抵达的单位「待命中」，下回合才能行动。点己方单位看高亮目标，推进前线或攻击都要花行动费用；悬停目标可先看到伤害预览。'},
+ {sel:'#rowFront',t:'三 · 前线与停战',d:'夺取前线才能直取敌方指挥部，并每回合积累 1 点谈判筹码；先到 10 点即可停战取胜。顶栏「撤销」可撤回本回合操作。'}
+];
+let guideStep=0;
+function renderGuide(){
+  const spot=document.getElementById('guideSpot');
+  const st=GUIDE_STEPS[guideStep],tgt=document.querySelector(st.sel);
+  if(!spot||!tgt)return;
+  const r=tgt.getBoundingClientRect(),base=stageEl.getBoundingClientRect(),k=base.width/1600,pad=9;
+  spot.style.left=((r.left-base.left)/k-pad)+'px';
+  spot.style.top=((r.top-base.top)/k-pad)+'px';
+  spot.style.width=(r.width/k+pad*2)+'px';
+  spot.style.height=(r.height/k+pad*2)+'px';
+  document.getElementById('guideStep').textContent='引导 '+(guideStep+1)+' / '+GUIDE_STEPS.length;
+  document.getElementById('guideTitle').textContent=st.t;
+  document.getElementById('guideText').textContent=st.d;
+  document.getElementById('guideNext').textContent=guideStep===GUIDE_STEPS.length-1?'开 始 行 动':'下 一 步';
+}
+function showGuide(){const g=document.getElementById('guide');if(!g)return;g.classList.add('show');guideStep=0;renderGuide()}
+function closeGuide(){const g=document.getElementById('guide');if(g)g.classList.remove('show');
+  try{sessionStorage.setItem('kards38_guide','1');localStorage.removeItem('kards38_guide')}catch(e){}}
+function maybeGuide(){
+  if(new URLSearchParams(location.search).has('demo'))return;
+  try{if(!sessionStorage.getItem('kards38_guide'))showGuide()}catch(e){}
+}
+/* 封面「新手引导」：不受「只看一次」标记影响，随时强制重看三步教学 */
+function startGuideFromCover(){
+  sfx('deploy');startWind();stopIntro();
+  const i=document.getElementById('intro');
+  if(i){i.style.transition='none';i.style.opacity='0';i.style.display='none'}
+  const mg=document.getElementById('mulligan');
+  if(mg){mg.classList.remove('show');mg.innerHTML=''}
+  const ai=document.getElementById('actIntro');if(ai)ai.classList.remove('show');
+  if(!G){window.__skipMulligan=true;newGame();window.__skipMulligan=false}
+  showGuide();
+}
+
+/* ================= 注入通用 UI ================= */
+document.getElementById('field').insertAdjacentHTML('afterbegin','<div id="contour"></div>');
+stageEl.insertAdjacentHTML('beforeend','<div id="radio"></div>');
+stageEl.insertAdjacentHTML('beforeend',
+  '<div id="guide"><div id="guideSpot"></div><div id="guideCard">'+
+  '<div class="gstep" id="guideStep"></div><h4 id="guideTitle"></h4><p id="guideText"></p>'+
+  '<div id="guideBtns"><button class="gbtn" id="guideSkip">跳过引导</button>'+
+  '<button class="gbtn primary" id="guideNext">下一步</button></div></div></div>');
+stageEl.insertAdjacentHTML('beforeend',
+  '<div id="letters"><div class="letterswrap"><h3>家 书 集</h3>'+
+  '<div class="lsub">按战绩收录 · 家书 8 封 + 悼词 8 条</div><div id="lettersBody"></div></div></div>');
+document.querySelector('.topright').insertAdjacentHTML('afterbegin',
+  '<button class="tbtn" id="undoBtn">↶ 撤销</button>'+
+  '<button class="tbtn" id="lettersBtn">✉ 家书</button>'+
+  '<button class="tbtn" id="guideBtn" title="随时重看三步新手引导">? 引导</button>'+
+  '<button class="tbtn" id="campaignBtn" title="进入三幕战役；战役中点击可随时重看本幕任务">⚑ 三幕战役</button>');
+document.getElementById('undoBtn').addEventListener('click',()=>undo());
+document.getElementById('lettersBtn').addEventListener('click',openLetters);
+document.getElementById('guideBtn').addEventListener('click',showGuide);
+document.getElementById('guideNext').addEventListener('click',()=>{
+  if(guideStep<GUIDE_STEPS.length-1){guideStep++;renderGuide()}else closeGuide()});
+document.getElementById('guideSkip').addEventListener('click',closeGuide);
+window.addEventListener('resize',()=>{const g=document.getElementById('guide');if(g&&g.classList.contains('show'))renderGuide()});
+startIntro();
+document.addEventListener('visibilitychange',()=>{
+  stageEl.classList.toggle('paused',document.hidden);
+  if(document.hidden)syncWind();else if(!muted&&windAudio)syncWind();
+});
+renderUndoBtn();
+if(new URLSearchParams(location.search).has('guide')){
+  stopIntro();
+  const i=document.getElementById('intro');if(i)i.style.display='none';
+  if(!G)newGame();
+  showGuide();
+}
+
+/* ================= 12 卡牌 tips / 攻击分段演出 / 首次登卡 CG ================= */
+stageEl.insertAdjacentHTML('beforeend','<div id="cgLayer"></div>');
+const cgLayerEl=document.getElementById('cgLayer');
+cgLayerEl.addEventListener('click',e=>{e.stopPropagation();e.preventDefault();closeCG()});
+
+/* --- 12.1 手牌 + 战场卡牌统一 tips --- */
+function cardTipHTML(c,ref){
+  const t=c.kind==='order'
+    ? EFFECT[c.effect].name+'：'+EFFECT[c.effect].desc
+    : TYPE[c.type].label+' · '+TYPE[c.type].text;
+  const kw=(c.kw||[]).map(k=>`<div class="kwline"><b>${KW[k]}</b>：${KW_DESC[k]||''}</div>`).join('');
+  const fl=FLAVORS[c.key]||(c.kind==='order'?(DB[c.key].fl||EFFECT[c.effect].desc):(DB[c.key].fl||TYPE[c.type].flavor));
+  const st=c.kind==='unit'?`<span class="tipstat">攻击 ${c.atk} · 生命 ${c.def} · 行动费用 ${opCost(c)}</span>`:'';
+  const blk=ref?whyBlocked(ref):'';
+  const hist=HISTORY[c.key]?'<div class="tiphist">史 注 · '+HISTORY[c.key]+'</div>':'';
+  const vet=c.vet?'<div class="tipvet">★ 老兵 · 攻击与生命各 +1</div>':'';
+  const sup=c.suppressShow?'<div class="tipvet">⊘ 压制 · 本回合不能行动</div>':'';
+  return `<b>${c.name}</b> · ${NAT[c.nat].n} · 消耗 ${c.cost} 行动点<br>${t}${st}`+
+    (kw?'<div class="kwbox">'+kw+'</div>':'')+(fl?`<br><span class="tipflavor">${fl}</span>`:'')+
+    hist+vet+sup+(blk?'<div class="tipblock">⚠ 无法攻击 · '+blk+'</div>':'');
+}
+function cardByRef(ref){
+  if(!G||!ref)return null;
+  if(ref.indexOf('hand-')===0)return G.p.hand[+ref.split('-')[1]]||null;
+  if(ref.indexOf('unit-')===0){const q=findByRef(ref);return q.u||null}
+  return null;
+}
+const cardTipEl=document.getElementById('tooltip');
+stageEl.addEventListener('mousemove',throttleRAF(e=>{
+  // 战斗记录里的卡牌名：按 DB 定义显示完整卡牌说明，不附带「无法攻击」判断
+  const keyEl=e.target&&e.target.closest&&e.target.closest('[data-card-key]');
+  if(keyEl){
+    const lc=cardFromKey(keyEl.dataset.cardKey);
+    if(lc){
+      const lh=cardTipHTML(lc,null)+'<div class="tiplog">战 斗 记 录 · 卡 牌 详 情</div>';
+      if(lh!==cardTipEl._last){cardTipEl.innerHTML=lh;cardTipEl._last=lh}
+      const st=stageEl.getBoundingClientRect(),k=st.width/1600,r=keyEl.getBoundingClientRect();
+      cardTipEl.style.display='block';
+      cardTipEl.style.left='220px';
+      cardTipEl.style.top=Math.max(64,Math.min(600,(r.top-st.top)/k-26))+'px';
+      return;
+    }
+  }
+  const el=e.target&&e.target.closest&&e.target.closest('[data-ref]');
+  const ref=el&&el.dataset.ref;
+  if(!ref){cardTipEl.style.display='none';return}
+  if(G&&G.sel&&G.aim.includes(ref)){cardTipEl.style.display='none';return}
+  let html='';
+  if(ref.indexOf('hq-')===0){
+    const sd=ref==='hq-a'?'a':'p';
+    const blk=whyBlocked(ref);
+    html='<b>'+(sd==='a'?'美韩联合指挥部':'志愿军联合指挥部')+'</b> · 生命 <b>'+
+      Math.max(0,G[sd].hq)+'</b> / '+(G.hqMax?G.hqMax[sd]:30)+
+      (blk?'<div class="tipblock">⚠ 无法攻击 · '+blk+'</div>':'');
+  }else{
+    const c=cardByRef(ref);if(!c){cardTipEl.style.display='none';return}
+    html=cardTipHTML(c,ref);
+  }
+  if(html!==cardTipEl._last){cardTipEl.innerHTML=html;cardTipEl._last=html}
+  const st=stageEl.getBoundingClientRect(),k=st.width/1600,r=el.getBoundingClientRect();
+  const cx=(r.left+r.width/2-st.left)/k,top=(r.top-st.top)/k;
+  const right=(r.right-st.left)/k,leftEdge=(r.left-st.left)/k;
+  cardTipEl.style.display='block';
+  if(ref.indexOf('hand-')===0){
+    cardTipEl.style.left=Math.max(8,Math.min(1600-278,cx-134))+'px';
+    cardTipEl.style.top=Math.max(8,top-176)+'px';
+  }else{
+    cardTipEl.style.left=((right+14+268<=1350)?right+14:Math.max(8,leftEdge-268-14))+'px';
+    cardTipEl.style.top=Math.max(64,Math.min(560,top-6))+'px';
+  }
+}));
+stageEl.addEventListener('mouseleave',()=>cardTipEl.style.display='none');
+
+/* --- 12.2 攻击分段演出：① 出击 ② 命中 ③ 还击 --- */
+function fxPos(ref){
+  const el=document.querySelector('[data-ref="'+ref+'"]');if(!el)return null;
+  const st=stageEl.getBoundingClientRect(),k=st.width/1600,r=el.getBoundingClientRect();
+  return {x:(r.left+r.width/2-st.left)/k,top:(r.top-st.top)/k,
+    bottom:(r.bottom-st.top)/k,h:r.height/k};
+}
+function fxTag(x,y,txt,cls){
+  const d=document.createElement('div');d.className='fxTag '+cls;d.textContent=txt;
+  d.style.left=x+'px';d.style.top=y+'px';
+  const fx=document.getElementById('fxLayer');if(fx)fx.appendChild(d);
+  setTimeout(()=>d.remove(),760);
+}
+function fxDmg(x,y,txt){
+  const d=document.createElement('div');d.className='floatdmg';d.textContent=txt;
+  d.style.left=x+'px';d.style.top=y+'px';
+  const fx=document.getElementById('fxLayer');if(fx)fx.appendChild(d);
+  setTimeout(()=>d.remove(),900);
+}
+function playClash(o){
+  const A=fxPos(o.attRef),B=fxPos(o.tgtRef);
+  let banner=document.getElementById('clashBanner');
+  if(!banner){
+    banner=document.createElement('div');banner.id='clashBanner';stageEl.appendChild(banner);
+  }
+  clearTimeout(playClash._t1);clearTimeout(playClash._t2);clearTimeout(playClash._t3);
+  banner.className='show '+(o.attSide==='p'?'ours':'theirs');
+  banner.innerHTML='<span class="cb-tag">'+(o.attSide==='p'?'我 军 出 击':'敌 军 出 击')+'</span>'+
+    '<span class="cb-line"><b>'+o.attName+'</b><i>➜</i><b>'+o.tgtName+'</b></span>'+
+    '<span class="cb-sub">射击诸元装定中</span>';
+  // ① 出击：攻击者名牌 + 正向曳光 + 攻击者跃出
+  sfx('attack');anim(o.attRef,'attacking');tracer(o.attRef,o.tgtRef,'out');
+  if(A)fxTag(A.x,A.top-6,(o.attSide==='p'?'▲ 我方 · ':'▲ 敌方 · ')+o.attName,'tag-att');
+  // ② 命中：防守者名牌 + 红色曳光 + 伤害数字
+  playClash._t1=setTimeout(()=>{
+    anim(o.tgtRef,'hit');tracer(o.attRef,o.tgtRef,'impact');sfx('boom');
+    if(B){fxDmg(B.x,B.top+B.h/3,'-'+o.dealt);fxTag(B.x,B.top-6,'◆ 受击 · '+o.tgtName,'tag-hit')}
+    if(o.hqHit)flashHQ(o.hqSide,o.dealt);
+    banner.classList.add('impact');
+    const sub=banner.querySelector('.cb-sub');
+    if(sub)sub.textContent='命中 '+o.dealt+' 点'+(o.hqHit?' · 指挥部':'');
+  },230);
+  // ③ 还击：方向反转，攻击者改名牌为受击方
+  playClash._t2=setTimeout(()=>{
+    if(o.back>0){
+      tracer(o.tgtRef,o.attRef,'back');anim(o.attRef,'hit');sfx('boom');
+      if(A){fxDmg(A.x,A.top+A.h/3,'-'+o.back);fxTag(A.x,A.top-34,'↩ 还击 · '+o.tgtName,'tag-back')}
+      banner.classList.remove('impact');banner.classList.add('counter');
+      const tag=banner.querySelector('.cb-tag'),line=banner.querySelector('.cb-line'),sub=banner.querySelector('.cb-sub');
+      if(tag)tag.textContent='防 守 方 还 击';
+      if(line)line.innerHTML='<b>'+o.tgtName+'</b><i>➜</i><b>'+o.attName+'</b>';
+      if(sub)sub.textContent='回敬 '+o.back+' 点';
+    }else{
+      const sub=banner.querySelector('.cb-sub');
+      if(sub)sub.textContent='命中 '+o.dealt+' 点 · '+(o.ranged?'远程不受反击':(o.hqHit?'指挥部不还击':'对方未还击'));
+    }
+  },520);
+  playClash._t3=setTimeout(()=>banner.classList.remove('show','impact','counter'),o.back>0?980:800);
+}
+
+/* --- 12.3 每种卡牌每局首次打出的 CG --- */
+function playCardCG(c){
+  if(!G||!c||!G.cgSeen)return;
+  if(new URLSearchParams(location.search).has('demo'))return;
+  if(G.cgSeen[c.key])return;
+  G.cgSeen[c.key]=true;
+  cgQueue.push(c.key);
+  if(cgQueue.length>4)cgQueue.shift();
+  pumpCG();
+}
+function pumpCG(){
+  if(cgBusy)return;
+  const key=cgQueue.shift();if(!key)return;
+  const c=DB[key];if(!c){pumpCG();return}
+  const layer=document.getElementById('cgLayer');if(!layer)return;
+  cgBusy=true;
+  const cn=(c.nat==='pva'||c.nat==='kpa');
+  const isOrder=c.kind==='order';
+  const ranged=c.type==='artillery'||c.type==='aircraft';
+  const kwDesc=(c.kw||[]).map(k=>'<b>'+KW[k]+'</b> · '+KW_DESC[k]).join('<br>');
+  const stats=isOrder
+    ? '<div class="cgStats"><span class="cgStat"><i>指 令</i><b>'+EFFECT[c.effect].name+'</b></span></div>'
+    : '<div class="cgStats"><span class="cgStat"><i>攻 击</i><b>'+c.atk+'</b></span>'+
+      '<span class="cgStat"><i>生 命</i><b>'+c.def+'</b></span>'+
+      '<span class="cgStat"><i>行动费用</i><b>'+c.op+'</b></span></div>';
+  const rule=isOrder?EFFECT[c.effect].name+'：'+EFFECT[c.effect].desc
+    : TYPE[c.type].label+' · '+(ranged?'远程 · 越过前线，不受反击':'可推进至前线');
+  const meta=NAT[c.nat].n+' · '+(isOrder?'电令':TYPE[c.type].label)+' · 消耗 '+c.cost+' 行动点';
+  const more=cgQueue.length;
+  const particles=Array.from({length:16},(_,i)=>
+    '<i style="left:'+(3+Math.random()*94).toFixed(1)+'%;animation-delay:'+(Math.random()*5).toFixed(1)+
+    's;animation-duration:'+(3.6+Math.random()*3).toFixed(1)+'s"></i>').join('');
+  layer.className='show side-'+(cn?'cn':'us');
+  layer.innerHTML='<div class="cgFrame">'+
+    '<div class="cgArt" style="background-image:url(\'art/unit'+c.art+'.webp\')"></div>'+
+    '<div class="cgCopy"><div class="cgTag">首 次 投 入 战 场 · CARD DEBUT</div>'+
+    '<div class="cgName">'+c.name+'</div><div class="cgMeta">'+meta+'</div>'+
+    stats+'<div class="cgRules">'+rule+(kwDesc?'<br>'+kwDesc:'')+'</div>'+
+    '<div class="cgFlavor">'+(FLAVORS[key]||c.fl||'')+'</div></div>'+
+    '<div class="cgParticles">'+particles+'</div><div class="cgScan"></div>'+
+    '<div class="cgHint">点 击 任 意 处 继 续 · 随 后 播 放 演 出'+(more?' · 还有 '+more+' 张':'')+'</div></div>';
+}
+function closeCG(){
+  const layer=document.getElementById('cgLayer');
+  if(!layer||!layer.classList.contains('show'))return;
+  layer.classList.remove('show');
+  closeCG._tok=(closeCG._tok||0)+1;const tok=closeCG._tok;
+  setTimeout(()=>{
+    if(tok!==closeCG._tok)return;
+    layer.innerHTML='';cgBusy=false;pumpCG();
+    if(!cgBusy&&!cgQueue.length)flushCG();   // 最后一张 CG 关掉，才继续卡牌演出
+  },280);
+}
+
+/* --- 12.4 CG 关闭后才继续的卡牌演出队列 --- */
+function afterCG(fn){
+  const l=document.getElementById('cgLayer');
+  if(cgBusy||cgQueue.length||(l&&l.classList.contains('show'))){cgAfter.push(fn);return}
+  fn();
+}
+function flushCG(){
+  if(cgBusy||cgQueue.length)return;
+  const q=cgAfter.splice(0);q.forEach(f=>{try{f()}catch(e){}});
+}
+function spawnFloat(x,y,txt,cls){
+  const d=document.createElement('div');d.className='floatdmg '+(cls||'');d.textContent=txt;
+  d.style.left=x+'px';d.style.top=y+'px';
+  const fx=document.getElementById('fxLayer');if(fx)fx.appendChild(d);
+  setTimeout(()=>d.remove(),900);
+}
+function fxFloat(ref,txt,cls){
+  // 先记下坐标：阵亡单位可能在本帧被 cleanup 移出 DOM，关闭 CG 后仍要能看到伤害数字
+  const el=document.querySelector('[data-ref="'+ref+'"]');
+  const st=document.getElementById('stage').getBoundingClientRect(),k=st.width/1600;
+  const r=el&&el.getBoundingClientRect();
+  const x=r?(r.left+r.width/2-st.left)/k:null,y=r?(r.top+r.height/3-st.top)/k:null;
+  afterCG(()=>{if(x!=null)spawnFloat(x,y,txt,cls);else floatAt(ref,txt,cls)});
+}
+
+
+/* ===== 1 起手调度 ===== */
+function maybeStartMulligan(){
+  if(window.__skipMulligan){window.__skipMulligan=false;return}
+  const q=new URLSearchParams(location.search);
+  if(q.has('demo')||q.has('guide')||!G||G.campaign)return;
+  let el=document.getElementById('mulligan');
+  if(!el){el=document.createElement('div');el.id='mulligan';stageEl.appendChild(el)}
+  const picks=new Set();
+  const paint=()=>{
+    el.innerHTML='<div class="mgWrap"><div class="mgTag">起 手 调 度 · OPENING HAND</div>'+
+      '<h3>替换起手牌</h3><p>点选想换掉的牌（可不选），确认后从牌库等量补回。本局仅一次。</p>'+
+      '<div class="mgCards">'+G.p.hand.map((c,i)=>
+        '<div class="mgCard '+(picks.has(i)?'picked':'')+'" data-i="'+i+'">'+cardHTML(c,{})+'</div>').join('')+'</div>'+
+      '<div class="mgBtns"><button class="gbtn" id="mgAll">全 部 更 换</button>'+
+      '<button class="gbtn primary" id="mgOk">确 认 起 手</button></div></div>';
+    el.classList.add('show');
+    el.querySelectorAll('.mgCard').forEach(x=>x.addEventListener('click',()=>{
+      const i=+x.dataset.i;if(picks.has(i))picks.delete(i);else picks.add(i);paint()}));
+    el.querySelector('#mgAll').addEventListener('click',()=>{
+      G.p.hand.forEach((_,i)=>picks.add(i));paint()});
+    el.querySelector('#mgOk').addEventListener('click',finish);
+  };
+  const finish=()=>{
+    const idx=[...picks].sort((a,b)=>b-a),n=idx.length;
+    idx.forEach(i=>{const old=G.p.hand.splice(i,1)[0];if(old){old.side='p';G.p.deck.push(old)}});
+    shuffle(G.p.deck);
+    for(let i=0;i<n;i++){const c=G.p.deck.pop();if(c){c.side='p';G.p.hand.push(c)}}
+    el.classList.remove('show');el.innerHTML='';
+    addLog('【整备】起手调度：替换 '+n+' 张。');
+    render();maybeGuide();
+  };
+  paint();
+}
+
+/* ================= 7 季节推进 / 15 三幕战役 ================= */
+function updateSeason(){
+  const n=seasonOf();
+  const ft=document.getElementById('fieldTex');if(ft)ft.className='season-'+n;
+  const bg=document.getElementById('bg');
+  if(bg)bg.style.filter=[
+    'brightness(.92) saturate(1.02) contrast(1.04)',
+    'brightness(.86) saturate(.86) sepia(.22) hue-rotate(-12deg) contrast(1.08)',
+    'brightness(1.02) saturate(1.04) hue-rotate(8deg) contrast(1.02)'
+  ][n-1];
+  const tint=document.getElementById('seasonTint'),fx=document.getElementById('seasonFx');
+  if(tint)tint.className='season-'+n;
+  if(fx){
+    fx.className='season-'+n;
+    if(!fx.children.length)fx.innerHTML=Array.from({length:14},()=>
+      '<i style="left:'+(Math.random()*100).toFixed(1)+'%;animation-delay:'+(Math.random()*9).toFixed(1)+
+      's;animation-duration:'+(6+Math.random()*5).toFixed(1)+'s"></i>').join('');
+  }
+  const mk=document.getElementById('markA');if(mk)mk.textContent=SEASON_NAMES[n-1];
+  const st=document.getElementById('seasonTag');if(st)st.textContent=SEASON_NAMES[n-1];
+}
+function renderStatusBars(){
+  const ab=document.getElementById('actBar');if(!ab)return;
+  ab.style.top='60px';
+  const D=DIFFS[G.diff]||DIFFS.historic;
+  const badge=D.tag?'<span class="hellTag">'+D.tag+'</span>':'';
+  if(G.campaign){
+    const A=ACTS[G.campaign.act-1];let prog='';
+    if(A.kind==='survive')prog=Math.min(A.target,G.round-1)+' / '+A.target+' 回合';
+    else if(A.kind==='kill')prog=G.stats.kill+' / '+A.target+' 击溃';
+    else prog=G.talks.p+' / '+A.target+' 筹码';
+    ab.className='on'+(D.tag?' hellMode':'');
+    ab.innerHTML=badge+'⚑ '+A.name+' · '+A.goal+'（'+prog+'）';
+  }else{
+    ab.className=D.tag?'on hellMode':'';
+    ab.innerHTML=badge+(D.tag?'敌方资源与耐久全面占优 · 我方补给断绝伤害翻倍':'');
+  }
+}
+function checkActEnd(){
+  if(!G||!G.campaign||G.over)return;
+  const A=ACTS[G.campaign.act-1];
+  let win=false,done=false;
+  if(G.p.hq<=0){win=false;done=true}
+  else if(G.a.hq<=0){win=true;done=true}
+  else if(A.kind==='survive'){if(G.round>A.target){win=true;done=true}}
+  else if(A.kind==='kill'){if(G.stats.kill>=A.target){win=true;done=true}}
+  else if(A.kind==='talk'){
+    if(G.talks.p>=A.target){win=true;done=true}
+    else if(G.talks.a>=A.target){win=false;done=true}
+  }
+  if(!done)return;
+  G.over=true;G.busy=true;G.endReason='act';G.actWin=win;
+  const gen=G.gen;
+  setTimeout(()=>{
+    if(G.gen!==gen)return;
+    if(win&&G.campaign&&G.campaign.act<3)showActCut(win,A,()=>showActResult(win,A));
+    else showActResult(win,A);
+  },520);
+}
+/* 19 幕间过场：3 张分镜 + 一句电文，点击可提前结束 */
+function showActCut(win,A,then){
+  const gen=G.gen,n=G.campaign.act,N=ACTS[n];
+  let el=document.getElementById('actCut'),done=false;
+  const frames=[
+    {no:'01 / 03',ttl:'收 拢',sub:'RELIEF · 重新点名',
+     txt:'雪线上的脚印被新雪盖住，队伍按建制重新点过一遍名。',bg:'art/cover_final.jpg',pos:'50% 44%'},
+    {no:'02 / 03',ttl:'转 进',sub:'MARCH · 换防',
+     txt:'地图折出一道新的痕迹，下一处高地已经用铅笔圈好。',bg:'art/field_autumn.webp',pos:'50% 52%'},
+    {no:'03 / 03',ttl:'展 开',sub:N.name+' · '+N.sub,
+     txt:'电台重新架起来，耳机里只有风声和一句「到了」。',bg:'art/field_spring.webp',pos:'50% 50%'}
+  ];
+  const wire='【电台】「'+(n===1?'第二幕：山头还在，弹药按箱算。':'第三幕：谈判桌摆好了，阵地先别丢。')+'」';
+  const fin=()=>{if(done)return;done=true;clearTimeout(showActCut._t);
+    el.classList.remove('show');if(then)then()};
+  if(!el){el=document.createElement('div');el.id='actCut';stageEl.appendChild(el);
+    el.addEventListener('click',()=>fin())}
+  let i=0;
+  const step=()=>{
+    if(!G||G.gen!==gen){el.classList.remove('show');return}
+    if(i>=frames.length){fin();return}
+    const f=frames[i++];
+    el.innerHTML='<div class="cutBg" style="background-image:url('+f.bg+');background-position:'+f.pos+'"></div>'+
+      '<div class="cutShade"></div><div class="cutNo">CAMPAIGN · INTERLUDE · '+f.no+'</div>'+
+      '<div class="cutTitle">'+f.ttl+'</div><div class="cutSub">'+f.sub+'</div>'+
+      '<div class="cutText">'+f.txt+'</div><div class="cutWire">'+wire+'</div>'+
+      '<div class="cutHint">点 击 任 意 处 跳 过</div>';
+    el.classList.add('show');
+    showActCut._t=setTimeout(step,1350);
+  };
+  step();
+}
+function showActResult(win,A){
+  const r=document.getElementById('result');
+  if(!r)return;
+  document.getElementById('resultTitle').textContent=win?(G.campaign.act>=3?'战 役 完 成':'幕 间'):'阵 地 失 守';
+  document.getElementById('resultTitle').className=win?'':'lose';
+  document.getElementById('statRound').textContent=G.round;
+  document.getElementById('statDmg').textContent=G.stats.dmg;
+  document.getElementById('statKill').textContent=G.stats.kill;
+  const last=G.campaign&&G.campaign.act>=3;
+  document.getElementById('resultNote').innerHTML=win
+    ? '【战报】'+A.name+' · '+A.goal+'，目标达成。<br>'+
+      (last?'三幕走完，雪化了，枪声也停了。':'队伍就地整补，下一幕即刻展开。')
+    : '【战报】'+A.name+' 未能完成目标。<br>地图还摊在桌上，再走一遍。<br>'+
+      '<span style="color:#a9c3cf">本幕进度保留，从第 1 回合重新开始，不需要重打前面几幕。</span>';
+  document.getElementById('againBtn').textContent=win?(last?'返 回 单 局':'进 入 下 一 幕'):'重 整 本 幕';
+  if(win&&G.campaign.act<3)saveCamp(G.campaign.act+1);
+  unlockLetter(win,G.campaign&&G.campaign.act===3?'talks':'hq');
+  r.classList.add('show');
+  sfx(win?'win':'lose');
+}
+/* 16 每幕开局 3 秒任务卡：写明目标、失败条件、难度与重整规则，点击可提前关闭 */
+function showActIntro(n){
+  const A=ACTS[n-1],D=DIFFS[loadDiff()]||DIFFS.historic;
+  let el=document.getElementById('actIntro');
+  if(!el){el=document.createElement('div');el.id='actIntro';stageEl.appendChild(el);
+    el.addEventListener('click',()=>{clearTimeout(showActIntro._t);el.classList.remove('show')})}
+  el.innerHTML='<div class="aiWrap"><div class="aiNo">CAMPAIGN · 0'+n+' / 03 · '+D.name+'难度'+
+    (D.tag?' · '+D.tag:'')+'</div>'+
+    '<div class="aiName">'+A.name+'</div><div class="aiSub">'+A.sub+'</div>'+
+    '<div class="aiGoal">本幕任务：'+A.goal+'</div>'+
+    '<div class="aiRule">指挥部失守即败 · 达成目标进入下一幕 · 失败只重整本幕</div>'+
+    '<div class="aiClose">点 击 任 意 处 关 闭</div></div>';
+  el.classList.add('show');
+  clearTimeout(showActIntro._t);
+  showActIntro._t=setTimeout(()=>el.classList.remove('show'),3000);
+}
+function startCampaign(act){
+  if(!G)newGame();
+  G.campaign={act:Math.min(3,Math.max(1,act||1))};
+  const i=document.getElementById('intro');if(i)i.style.display='none';
+  try{stopIntro()}catch(e){}
+  document.getElementById('result').classList.remove('show');
+  const ac=document.getElementById('actCut');if(ac){clearTimeout(showActCut._t);ac.classList.remove('show')}
+  clearSel();newGame();showActIntro(G.campaign.act);saveCamp(G.campaign.act);sfx('deploy');
+}
+const campBtn=document.getElementById('campaignBtn');
+
+/* ===== 23 一键导出战报长图 ===== */
+function exportReport(){
+  try{
+    const W=900,H=1240,c=document.createElement('canvas');c.width=W;c.height=H;
+    const x=c.getContext('2d');
+    const g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,'#0e1e27');g.addColorStop(1,'#060d13');
+    x.fillStyle=g;x.fillRect(0,0,W,H);
+    x.strokeStyle='rgba(159,184,196,.32)';x.lineWidth=2;x.strokeRect(38,38,W-76,H-76);
+    x.strokeStyle='rgba(232,207,146,.55)';x.lineWidth=1;x.beginPath();x.moveTo(80,186);x.lineTo(W-80,186);x.stroke();
+    x.textAlign='center';x.fillStyle='#e6f1f5';x.font='bold 54px "Microsoft YaHei",sans-serif';
+    x.fillText('三 八 线 · 战 报',W/2,124);
+    x.fillStyle='#9fb8c4';x.font='16px sans-serif';
+    x.fillText('THE 38TH PARALLEL · 1950—1953',W/2,158);
+    const title=document.getElementById('resultTitle').textContent||'战 报';
+    x.fillStyle='#e8d39a';x.font='bold 34px "Microsoft YaHei",sans-serif';x.fillText(title,W/2,256);
+    const stats=[['相持回合',G.round],['战线压力',G.stats.dmg],['击溃敌军',G.stats.kill],['我方损失',G.stats.lost]];
+    stats.forEach((it,i)=>{
+      const cx=180+i*180;
+      x.fillStyle='#8faebb';x.font='14px "Microsoft YaHei",sans-serif';x.fillText(it[0],cx,326);
+      x.fillStyle='#f0e7cd';x.font='bold 40px Impact,sans-serif';x.fillText(String(it[1]),cx,378);
+    });
+    x.strokeStyle='rgba(159,184,196,.25)';x.beginPath();x.moveTo(80,412);x.lineTo(W-80,412);x.stroke();
+    x.textAlign='left';x.fillStyle='#c9d8de';x.font='bold 17px "Microsoft YaHei",sans-serif';
+    x.fillText('战 斗 记 录',80,456);
+    const strip=t=>String(t).replace(/<[^>]+>/g,'').replace(/&nbsp;/g,' ');
+    const logs=G.log.slice(-14).map(e=>strip(e.t));
+    x.font='14px "Microsoft YaHei",sans-serif';
+    logs.forEach((t,i)=>{
+      const y=496+i*40;
+      x.fillStyle='rgba(159,184,196,.5)';x.fillText('·',82,y);
+      x.fillStyle=i%2?'#aebfc7':'#d6e2e7';
+      x.fillText(t.length>42?t.slice(0,41)+'…':t,100,y);
+    });
+    x.strokeStyle='rgba(159,184,196,.25)';x.beginPath();x.moveTo(80,1090);x.lineTo(W-80,1090);x.stroke();
+    x.textAlign='center';x.fillStyle='#7f95a0';x.font='12px "Microsoft YaHei",sans-serif';
+    x.fillText('历史题材 · 人文视角 · 不使用旗帜与政治标识',W/2,1130);
+    x.fillText('难度：'+(DIFFS[G.diff]||DIFFS.historic).name+'   ·   生成于本机',W/2,1156);
+    const a=document.createElement('a');a.download='三八线_战报.png';a.href=c.toDataURL('image/png');
+    document.body.appendChild(a);a.click();a.remove();sfx('click');
+  }catch(e){addLog('【提示】战报导出失败。')}
+}
+const expBtn=document.getElementById('exportBtn');
+if(expBtn)expBtn.addEventListener('click',exportReport);
+/* 战役进行中点它只重看本幕任务，不再把进度打回第一幕 */
+if(campBtn)campBtn.addEventListener('click',()=>{
+  if(G&&G.campaign&&!G.over){showActIntro(G.campaign.act);sfx('click')}
+  else startCampaign(1);
+});
+const campStart=document.getElementById('campStartBtn');
+if(campStart)campStart.addEventListener('click',()=>{sfx('deploy');startWind();startCampaign(1)});
+const guideStart=document.getElementById('guideStartBtn');
+if(guideStart)guideStart.addEventListener('click',startGuideFromCover);
+document.querySelectorAll('.dbtn[data-diff]').forEach(b=>b.addEventListener('click',()=>{
+  saveDiff(b.dataset.diff);
+  document.querySelectorAll('.dbtn[data-diff]').forEach(x=>x.classList.toggle('on',x===b));
+  sfx('click');
+}));
+(function(){
+  const cur=loadDiff();
+  document.querySelectorAll('.dbtn[data-diff]').forEach(x=>x.classList.toggle('on',x.dataset.diff===cur));
+  const cb=document.getElementById('continueBtn');
+  if(cb&&loadCamp()>1){cb.style.display='inline-block';cb.textContent='继 续 战 役 · 第 '+loadCamp()+' 幕';
+    cb.addEventListener('click',()=>startCampaign(loadCamp()))}
+})();
+</script>
+</body>
+</html>

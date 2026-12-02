@@ -858,6 +858,10 @@ body{letter-spacing:var(--ls-l)}
 #stage.paused #cgLayer .cgHint{animation-play-state:paused!important}
 #intro::before{backface-visibility:hidden}
 
+/* 竖屏横版提示（位于 stage 之外，不随画面旋转） */
+#rotateTip{position:absolute;left:50%;top:16px;z-index:200;transform:translateX(-50%);padding:8px 16px;border:1px solid rgba(232,207,146,.42);border-radius:18px;background:rgba(8,14,12,.86);color:#e8cf92;font-size:14px;line-height:1.4;letter-spacing:.05em;white-space:nowrap;opacity:0;pointer-events:none}
+#rotateTip.show{animation:tipFade 4.2s ease forwards}
+@keyframes tipFade{0%{opacity:0}12%{opacity:1}72%{opacity:1}100%{opacity:0}}
 </style>
 </head>
 <body>
@@ -1828,8 +1832,8 @@ function pulse(ref){setTimeout(()=>anim(ref,'pulse'),20)}
 function floatAt(ref,txt,cls=''){
   const el=document.querySelector(`[data-ref="${ref}"]`);
   if(!el)return;
-  const stage=document.getElementById('stage').getBoundingClientRect();
-  const r=el.getBoundingClientRect();
+  const stage=_rect(document.getElementById('stage'));
+  const r=_rect(el);
   const s=stage.width/1600;
   spawnFloat((r.left+r.width/2-stage.left)/s,(r.top+r.height/3-stage.top)/s,txt,cls);
 }
@@ -2002,11 +2006,40 @@ document.getElementById('startBtn').addEventListener('click',()=>{
   i.style.transition='opacity .6s';i.style.opacity='0';
   setTimeout(()=>{i.style.display='none';stopIntro();if(G)G.campaign=null;newGame()},600);
 });
-function fit(){
-  const s=Math.min(window.innerWidth/1600,window.innerHeight/900);
-  document.getElementById('stage').style.transform=`translate(-50%,-50%) scale(${s})`;
+/* ===== 手机竖屏自动横版：把 16:9 战场旋转 90° 铺满屏幕 ===== */
+const _nativeRect=Element.prototype.getBoundingClientRect;
+let ROT=0,RS=1;
+function _rect(el){
+  if(!ROT)return _nativeRect.call(el);
+  const r=_nativeRect.call(el),W=window.innerWidth,H=window.innerHeight,s=RS;
+  const cx=800+(r.top+r.height/2-H/2)/s;
+  const cy=450-(r.left+r.width/2-W/2)/s;
+  const w=r.height/s,h=r.width/s;
+  const L=(cx-w/2)*s,T=(cy-h/2)*s;
+  return {left:L,top:T,width:w*s,height:h*s,right:L+w*s,bottom:T+h*s,x:L,y:T};
 }
-window.addEventListener('resize',fit);fit();
+function _screen(cx,cy){
+  if(!ROT){const r=_nativeRect.call(stageEl),k=r.width/1600;return {x:(cx-r.left)/k,y:(cy-r.top)/k}}
+  return {x:800+(cy-window.innerHeight/2)/RS,y:450-(cx-window.innerWidth/2)/RS};
+}
+function fit(){
+  const W=window.innerWidth,H=window.innerHeight;
+  ROT=(H>W&&W<=820)?1:0;
+  const s=ROT?Math.min(H/1600,W/900):Math.min(W/1600,H/900);
+  RS=s;
+  document.getElementById('stage').style.transform=
+    `translate(-50%,-50%) ${ROT?'rotate(90deg) ':''}scale(${s})`;
+  const tip=document.getElementById('rotateTip');
+  if(tip){tip.classList.remove('show');void tip.offsetWidth;if(ROT)tip.classList.add('show')}
+  try{if(ROT&&screen.orientation&&screen.orientation.lock)screen.orientation.lock('landscape').catch(()=>{})}catch(e){}
+}
+window.addEventListener('resize',fit);
+window.addEventListener('orientationchange',()=>setTimeout(fit,150));
+if(!document.getElementById('rotateTip')){
+  const t=document.createElement('div');t.id='rotateTip';
+  t.textContent='把手机横过来，画面就正了';document.body.appendChild(t);
+}
+fit();
 
 /* 静态预览模式：?demo=1 时直接进入一个典型中局，方便截图/演示，不影响正常对局 */
 if(new URLSearchParams(location.search).has('demo')){
@@ -2127,8 +2160,8 @@ function hqPulse(side,dmg){
 function deathFx(ref,u){
   const fx=document.getElementById('fxLayer'),el=document.querySelector('[data-ref="'+ref+'"]');
   if(!fx||!el||!u)return;
-  const st=document.getElementById('stage').getBoundingClientRect(),k=st.width/1600||1;
-  const r=el.getBoundingClientRect();
+  const st=_rect(document.getElementById('stage')),k=st.width/1600||1;
+  const r=_rect(el);
   const x=(r.left-st.left)/k,y=(r.top-st.top)/k,w=r.width/k,h=r.height/k;
   const g=document.createElement('div');g.className='deathGhost';
   g.style.cssText='left:'+x+'px;top:'+y+'px;width:'+w+'px;height:'+h+'px;'+
@@ -2163,8 +2196,8 @@ function snowTrail(ref){
 function tracer(aRef,bRef,variant){
   const A=document.querySelector('[data-ref="'+aRef+'"]'),B=document.querySelector('[data-ref="'+bRef+'"]');
   if(!A||!B)return;
-  const st=stageEl.getBoundingClientRect(),k=st.width/1600;
-  const ra=A.getBoundingClientRect(),rb=B.getBoundingClientRect();
+  const st=_rect(stageEl),k=st.width/1600;
+  const ra=_rect(A),rb=_rect(B);
   const x1=(ra.left+ra.width/2-st.left)/k,y1=(ra.top+ra.height/2-st.top)/k;
   const x2=(rb.left+rb.width/2-st.left)/k,y2=(rb.top+rb.height/2-st.top)/k;
   const len=Math.hypot(x2-x1,y2-y1),ang=Math.atan2(y2-y1,x2-x1)*180/Math.PI;
@@ -2418,11 +2451,10 @@ function enemyRadio(kind,key){
 const stageEl=document.getElementById('stage');
 window.suppressClick=false;
 let dragState=null;
-function stageXY(cx,cy){const r=stageEl.getBoundingClientRect(),k=r.width/1600;
-  return {x:(cx-r.left)/k,y:(cy-r.top)/k}}
+function stageXY(cx,cy){return _screen(cx,cy)}
 function centerOf(ref){
   const el=document.querySelector('[data-ref="'+ref+'"]');if(!el)return null;
-  const r=el.getBoundingClientRect(),st=stageEl.getBoundingClientRect(),k=st.width/1600;
+  const r=_rect(el),st=_rect(stageEl),k=st.width/1600;
   return {x:(r.left+r.width/2-st.left)/k,y:(r.top+r.height/2-st.top)/k};
 }
 stageEl.insertAdjacentHTML('beforeend',
@@ -2594,7 +2626,7 @@ function renderGuide(){
   const spot=document.getElementById('guideSpot');
   const st=GUIDE_STEPS[guideStep],tgt=document.querySelector(st.sel);
   if(!spot||!tgt)return;
-  const r=tgt.getBoundingClientRect(),base=stageEl.getBoundingClientRect(),k=base.width/1600,pad=9;
+  const r=_rect(tgt),base=_rect(stageEl),k=base.width/1600,pad=9;
   spot.style.left=((r.left-base.left)/k-pad)+'px';
   spot.style.top=((r.top-base.top)/k-pad)+'px';
   spot.style.width=(r.width/k+pad*2)+'px';
@@ -2695,7 +2727,7 @@ stageEl.addEventListener('mousemove',throttleRAF(e=>{
     if(lc){
       const lh=cardTipHTML(lc,null)+'<div class="tiplog">战 斗 记 录 · 卡 牌 详 情</div>';
       if(lh!==cardTipEl._last){cardTipEl.innerHTML=lh;cardTipEl._last=lh}
-      const st=stageEl.getBoundingClientRect(),k=st.width/1600,r=keyEl.getBoundingClientRect();
+      const st=_rect(stageEl),k=st.width/1600,r=_rect(keyEl);
       cardTipEl.style.display='block';
       cardTipEl.style.left='220px';
       cardTipEl.style.top=Math.max(64,Math.min(600,(r.top-st.top)/k-26))+'px';
@@ -2718,7 +2750,7 @@ stageEl.addEventListener('mousemove',throttleRAF(e=>{
     html=cardTipHTML(c,ref);
   }
   if(html!==cardTipEl._last){cardTipEl.innerHTML=html;cardTipEl._last=html}
-  const st=stageEl.getBoundingClientRect(),k=st.width/1600,r=el.getBoundingClientRect();
+  const st=_rect(stageEl),k=st.width/1600,r=_rect(el);
   const cx=(r.left+r.width/2-st.left)/k,top=(r.top-st.top)/k;
   const right=(r.right-st.left)/k,leftEdge=(r.left-st.left)/k;
   cardTipEl.style.display='block';
@@ -2735,7 +2767,7 @@ stageEl.addEventListener('mouseleave',()=>cardTipEl.style.display='none');
 /* --- 12.2 攻击分段演出：① 出击 ② 命中 ③ 还击 --- */
 function fxPos(ref){
   const el=document.querySelector('[data-ref="'+ref+'"]');if(!el)return null;
-  const st=stageEl.getBoundingClientRect(),k=st.width/1600,r=el.getBoundingClientRect();
+  const st=_rect(stageEl),k=st.width/1600,r=_rect(el);
   return {x:(r.left+r.width/2-st.left)/k,top:(r.top-st.top)/k,
     bottom:(r.bottom-st.top)/k,h:r.height/k};
 }
@@ -2865,8 +2897,8 @@ function spawnFloat(x,y,txt,cls){
 function fxFloat(ref,txt,cls){
   // 先记下坐标：阵亡单位可能在本帧被 cleanup 移出 DOM，关闭 CG 后仍要能看到伤害数字
   const el=document.querySelector('[data-ref="'+ref+'"]');
-  const st=document.getElementById('stage').getBoundingClientRect(),k=st.width/1600;
-  const r=el&&el.getBoundingClientRect();
+  const st=_rect(document.getElementById('stage')),k=st.width/1600;
+  const r=el&&_rect(el);
   const x=r?(r.left+r.width/2-st.left)/k:null,y=r?(r.top+r.height/3-st.top)/k:null;
   afterCG(()=>{if(x!=null)spawnFloat(x,y,txt,cls);else floatAt(ref,txt,cls)});
 }
